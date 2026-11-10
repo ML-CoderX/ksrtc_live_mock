@@ -1,0 +1,457 @@
+{
+  "attribution": "© OpenStreetMap contributors, ODbL 1.0",
+  "candidates": [
+    {
+      "code": "C01",
+      "label": "Bhatkal KSRTC stand",
+      "kind": "exact-bus-station",
+      "lat": 13.994226,
+      "lng": 74.5498678,
+      "osmType": "node",
+      "osmId": 1722528729,
+      "sourceUrl": "https://www.openstreetmap.org/node/1722528729",
+      "tags": {
+        "amenity": "bus_station",
+        "is_in": "Bhatkal",
+        "name": "KSRTC Bus Station",
+        "name:kn": "ಬಸ್ ನಿಲ್ದಾಣ"
+      },
+      "coordinateMethod": "osm-node",
+      "fetchedAt": "2026-11-05T12:39:01.386Z",
+      "rawSource": "sources/overpass-corridor.json"
+    },
+    {
+      "code": "C02",
+      "label": "Unnamed bus stop south of Bhatkal",
+      "kind": "unnamed-bus-stop",
+      "lat": 13.9694123,
+      "lng": 74.5742529,
+      "osmType": "node",
+      "osmId": 11034254375,
+      "sourceUrl": "https://www.openstreetmap.org/node/11034254375",
+      "tags": {
+        "highway": "bus_stop"
+      },
+      "coordinateMethod": "osm-node",
+      "fetchedAt": "2026-11-05T12:39:01.386Z",
+      "rawSource": "sources/overpass-corridor.json"
+    },
+    {
+      "code": "C03",
+      "label": "Unnamed health subcentre south of Bhatkal",
+      "kind": "context-only",
+      "lat": 13.975958,
+      "lng": 74.5673847,
+      "osmType": "node",
+      "osmId": 6190470722,
+      "sourceUrl": "https://www.openstreetmap.org/node/6190470722",
+      "tags": {
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Health Subcentre",
+        "name:kn": "ಆರೋಗ್ಯ ಉಪಕೇಂದ್ರ",
+        "postal_code": "581320"
+      },
+      "coordinateMethod": "osm-node",
+      "fetchedAt": "2026-11-05T12:41:19.830Z",
+      "rawSource": "sources/overpass-northern-landmarks.json"
+    },
+    {
+      "code": "C04",
+      "label": "Belake village reference",
+      "kind": "context-only",
+      "lat": 13.9554785,
+      "lng": 74.5778351,
+      "osmType": "node",
+      "osmId": 3463574001,
+      "sourceUrl": "https://www.openstreetmap.org/node/3463574001",
+      "tags": {
+        "name": "Belake",
+        "name:kn": "ಬೆಳಕೆ",
+        "name:kn:iso15919": "Beḷake",
+        "place": "village"
+      },
+      "coordinateMethod": "osm-node",
+      "fetchedAt": "2026-11-05T12:39:01.386Z",
+      "rawSource": "sources/overpass-corridor.json"
+    },
+    {
+      "code": "C05",
+      "label": "Shiroor Check Post (post office)",
+      "kind": "context-only",
+      "lat": 13.9395899,
+      "lng": 74.5953793,
+      "osmType": "node",
+      "osmId": 6398561093,
+      "sourceUrl": "https://www.openstreetmap.org/node/6398561093",
+      "tags": {
+        "amenity": "post_office",
+        "name": "Shiroor Check Post"
+      },
+      "coordinateMethod": "osm-node",
+      "fetchedAt": "2026-11-05T12:39:01.386Z",
+      "rawSource": "sources/overpass-corridor.json"
+    },
+    {
+      "code": "C06",
+      "label": "Unnamed toll booth, east carriageway",
+      "kind": "toll-booth",
+      "lat": 13.9335543,
+      "lng": 74.5966852,
+      "osmType": "node",
+      "osmId": 7822994904,
+      "sourceUrl": "https://www.openstreetmap.org/node/7822994904",
+      "tags": {
+        "barrier": "toll_booth"
+      },
+      "coordinateMethod": "osm-node",
+      "fetchedAt": "2026-11-05T12:39:01.386Z",
+      "rawSource": "sources/overpass-corridor.json"
+    },
+    {
+      "code": "C07",
+      "label": "Unnamed toll booth, west carriageway",
+      "kind": "toll-booth",
+      "lat": 13.9335622,
+      "lng": 74.596433,
+      "osmType": "node",
+      "osmId": 7822994993,
+      "sourceUrl": "https://www.openstreetmap.org/node/7822994993",
+      "tags": {
+        "barrier": "toll_booth"
+      },
+      "coordinateMethod": "osm-node",
+      "fetchedAt": "2026-11-05T12:39:01.386Z",
+      "rawSource": "sources/overpass-corridor.json"
+    },
+    {
+      "code": "C08",
+      "label": "Shiroor village reference",
+      "kind": "village-reference",
+      "lat": 13.9131173,
+      "lng": 74.600754,
+      "osmType": "node",
+      "osmId": 245625418,
+      "sourceUrl": "https://www.openstreetmap.org/node/245625418",
+      "tags": {
+        "alt_name": "Shiruru",
+        "name": "Shiroor",
+        "name:kn": "ಶಿರೂರು",
+        "name:ml": "ശിരൂർ",
+        "place": "village",
+        "population": "5000",
+        "postal_code": "576228"
+      },
+      "coordinateMethod": "osm-node",
+      "fetchedAt": "2026-11-05T12:39:01.386Z",
+      "rawSource": "sources/overpass-corridor.json"
+    },
+    {
+      "code": "C09",
+      "label": "Grama Panchatayath Office, Shiroor",
+      "kind": "landmark-reference",
+      "lat": 13.9145807,
+      "lng": 74.6023824,
+      "osmType": "node",
+      "osmId": 2789984079,
+      "sourceUrl": "https://www.openstreetmap.org/node/2789984079",
+      "tags": {
+        "name": "Grama Panchatayath Office, Shiroor",
+        "name:kn": "ಗ್ರಾಮ ಪಂಚಾಯಿತಿ ಕಾರ್ಯಾಲಯ",
+        "office": "government"
+      },
+      "coordinateMethod": "osm-node",
+      "fetchedAt": "2026-11-05T12:39:01.386Z",
+      "rawSource": "sources/overpass-corridor.json"
+    },
+    {
+      "code": "C10",
+      "label": "Pete Shri Venkataramana Temple",
+      "kind": "landmark-reference",
+      "lat": 13.9114004,
+      "lng": 74.6027654,
+      "osmType": "node",
+      "osmId": 11003121237,
+      "sourceUrl": "https://www.openstreetmap.org/node/11003121237",
+      "tags": {
+        "amenity": "place_of_worship",
+        "name": "Pete Shri Venkataramana Temple",
+        "religion": "hindu"
+      },
+      "coordinateMethod": "osm-node",
+      "fetchedAt": "2026-11-05T12:41:19.830Z",
+      "rawSource": "sources/overpass-northern-landmarks.json"
+    },
+    {
+      "code": "C11",
+      "label": "Unnamed bus stop south of Shiroor village reference",
+      "kind": "unnamed-bus-stop",
+      "lat": 13.9068213,
+      "lng": 74.6065044,
+      "osmType": "node",
+      "osmId": 11034230600,
+      "sourceUrl": "https://www.openstreetmap.org/node/11034230600",
+      "tags": {
+        "highway": "bus_stop"
+      },
+      "coordinateMethod": "osm-node",
+      "fetchedAt": "2026-11-05T12:39:01.386Z",
+      "rawSource": "sources/overpass-corridor.json"
+    },
+    {
+      "code": "C12",
+      "label": "Unnamed bus stop north of Byndoor",
+      "kind": "unnamed-bus-stop",
+      "lat": 13.883325,
+      "lng": 74.619466,
+      "osmType": "node",
+      "osmId": 11034167040,
+      "sourceUrl": "https://www.openstreetmap.org/node/11034167040",
+      "tags": {
+        "highway": "bus_stop"
+      },
+      "coordinateMethod": "osm-node",
+      "fetchedAt": "2026-11-05T12:39:01.386Z",
+      "rawSource": "sources/overpass-corridor.json"
+    },
+    {
+      "code": "C13",
+      "label": "Unnamed bus stop near northern Yedthare school area",
+      "kind": "unnamed-bus-stop",
+      "lat": 13.87574,
+      "lng": 74.6281916,
+      "osmType": "node",
+      "osmId": 11034251559,
+      "sourceUrl": "https://www.openstreetmap.org/node/11034251559",
+      "tags": {
+        "highway": "bus_stop"
+      },
+      "coordinateMethod": "osm-node",
+      "fetchedAt": "2026-11-05T12:39:01.386Z",
+      "rawSource": "sources/overpass-corridor.json"
+    },
+    {
+      "code": "C14",
+      "label": "Government Model Higher Primary School, Byndoor, Yedthare",
+      "kind": "landmark-reference",
+      "lat": 13.8734495,
+      "lng": 74.6252188,
+      "osmType": "node",
+      "osmId": 2790759327,
+      "sourceUrl": "https://www.openstreetmap.org/node/2790759327",
+      "tags": {
+        "amenity": "school",
+        "name": "Government Model Higher Primary School, Byndoor, Yedthare",
+        "name:kn": "ಸರ್ಕಾರಿ ಮಾದರಿ ಹಿರಿಯ ಪ್ರಾಥಮಿಕ ಶಾಲೆ"
+      },
+      "coordinateMethod": "osm-node",
+      "fetchedAt": "2026-11-05T12:39:01.386Z",
+      "rawSource": "sources/overpass-corridor.json"
+    },
+    {
+      "code": "C15",
+      "label": "Government Higher Primary School Yedthere, Byndoor",
+      "kind": "landmark-reference",
+      "lat": 13.851674,
+      "lng": 74.6299987,
+      "osmType": "node",
+      "osmId": 2790766757,
+      "sourceUrl": "https://www.openstreetmap.org/node/2790766757",
+      "tags": {
+        "amenity": "school",
+        "name": "Government Higher Primary School Yedthere, Byndoor",
+        "name:kn": "ಸರ್ಕಾರಿ ಹಿರಿಯ ಪ್ರಾಥಮಿಕ ಶಾಲೆ"
+      },
+      "coordinateMethod": "osm-node",
+      "fetchedAt": "2026-11-05T12:39:01.386Z",
+      "rawSource": "sources/overpass-corridor.json"
+    },
+    {
+      "code": "C16",
+      "label": "Unnamed bus stop beside southern Yedthere school",
+      "kind": "unnamed-bus-stop",
+      "lat": 13.8516979,
+      "lng": 74.6305985,
+      "osmType": "node",
+      "osmId": 11034230601,
+      "sourceUrl": "https://www.openstreetmap.org/node/11034230601",
+      "tags": {
+        "highway": "bus_stop"
+      },
+      "coordinateMethod": "osm-node",
+      "fetchedAt": "2026-11-05T12:39:01.386Z",
+      "rawSource": "sources/overpass-corridor.json"
+    },
+    {
+      "code": "C17",
+      "label": "Bainduru town reference",
+      "kind": "town-reference",
+      "lat": 13.8662536,
+      "lng": 74.6270036,
+      "osmType": "node",
+      "osmId": 245625219,
+      "sourceUrl": "https://www.openstreetmap.org/node/245625219",
+      "tags": {
+        "alt_name": "Byndoor",
+        "name": "Bainduru",
+        "name:kn": "ಬೈಂದೂರು",
+        "name:ml": "ബൈന്ദൂർ",
+        "place": "town",
+        "postal_code": "576214",
+        "wikidata": "Q3595293",
+        "wikipedia": "en:Byndoor"
+      },
+      "coordinateMethod": "osm-node",
+      "fetchedAt": "2026-11-05T12:39:01.386Z",
+      "rawSource": "sources/overpass-corridor.json"
+    },
+    {
+      "code": "C18",
+      "label": "Unnamed bus stop south of Byndoor town reference",
+      "kind": "unnamed-bus-stop",
+      "lat": 13.8560809,
+      "lng": 74.6299216,
+      "osmType": "node",
+      "osmId": 11034195147,
+      "sourceUrl": "https://www.openstreetmap.org/node/11034195147",
+      "tags": {
+        "highway": "bus_stop"
+      },
+      "coordinateMethod": "osm-node",
+      "fetchedAt": "2026-11-05T12:39:01.386Z",
+      "rawSource": "sources/overpass-corridor.json"
+    },
+    {
+      "code": "C19",
+      "label": "Unnamed bus stop near Uppunda",
+      "kind": "unnamed-bus-stop",
+      "lat": 13.8342518,
+      "lng": 74.6332132,
+      "osmType": "node",
+      "osmId": 11034266194,
+      "sourceUrl": "https://www.openstreetmap.org/node/11034266194",
+      "tags": {
+        "highway": "bus_stop"
+      },
+      "coordinateMethod": "osm-node",
+      "fetchedAt": "2026-11-05T12:39:01.386Z",
+      "rawSource": "sources/overpass-corridor.json"
+    },
+    {
+      "code": "C20",
+      "label": "Uppunda village reference",
+      "kind": "village-reference",
+      "lat": 13.8313398,
+      "lng": 74.6223048,
+      "osmType": "node",
+      "osmId": 4035322445,
+      "sourceUrl": "https://www.openstreetmap.org/node/4035322445",
+      "tags": {
+        "name": "Uppunda",
+        "name:kn": "ಉಪ್ಪುಂದ",
+        "name:kn:iso15919": "Uppunda",
+        "place": "village"
+      },
+      "coordinateMethod": "osm-node",
+      "fetchedAt": "2026-11-05T12:39:01.386Z",
+      "rawSource": "sources/overpass-corridor.json"
+    },
+    {
+      "code": "C21",
+      "label": "Maravante village reference",
+      "kind": "village-reference",
+      "lat": 13.7300105,
+      "lng": 74.6447662,
+      "osmType": "node",
+      "osmId": 2794825397,
+      "sourceUrl": "https://www.openstreetmap.org/node/2794825397",
+      "tags": {
+        "name": "Maravante",
+        "name:kn": "ಮರವಂತೆ",
+        "name:kn:iso15919": "Maravante",
+        "place": "village"
+      },
+      "coordinateMethod": "osm-node",
+      "fetchedAt": "2026-11-05T12:39:01.386Z",
+      "rawSource": "sources/overpass-corridor.json"
+    },
+    {
+      "code": "C22",
+      "label": "Maravanthe Beach viewpoint",
+      "kind": "landmark-reference",
+      "lat": 13.7088543,
+      "lng": 74.6418646,
+      "osmType": "node",
+      "osmId": 3824546661,
+      "sourceUrl": "https://www.openstreetmap.org/node/3824546661",
+      "tags": {
+        "name": "Maravanthe Beach",
+        "name:kn": "ಮರವಂತೆ ಸಮುದ್ರ ತೀರ",
+        "tourism": "viewpoint",
+        "wikidata": "Q6755087",
+        "wikimedia_commons": "Category:Maravanthe",
+        "wikipedia": "en:Maravanthe"
+      },
+      "coordinateMethod": "osm-node",
+      "fetchedAt": "2026-11-05T12:39:01.386Z",
+      "rawSource": "sources/overpass-corridor.json"
+    },
+    {
+      "code": "C23",
+      "label": "Trasi village reference",
+      "kind": "village-reference",
+      "lat": 13.6899769,
+      "lng": 74.6520586,
+      "osmType": "node",
+      "osmId": 1990744367,
+      "sourceUrl": "https://www.openstreetmap.org/node/1990744367",
+      "tags": {
+        "name": "Trasi",
+        "name:kn": "ತ್ರಸಿ",
+        "place": "village"
+      },
+      "coordinateMethod": "osm-node",
+      "fetchedAt": "2026-11-05T12:39:01.386Z",
+      "rawSource": "sources/overpass-corridor.json"
+    },
+    {
+      "code": "C24",
+      "label": "Kundapur KSRTC stand (OSM area center)",
+      "kind": "exact-bus-station",
+      "lat": 13.6269549,
+      "lng": 74.6953395,
+      "osmType": "way",
+      "osmId": 188446896,
+      "sourceUrl": "https://www.openstreetmap.org/way/188446896",
+      "tags": {
+        "amenity": "bus_station",
+        "name": "KSRTC Bus Station",
+        "name:kn": "ಕ.ರಾ.ರ.ಸಾ.ನಿ. ಬಸ್ ನಿಲ್ದಾಣ"
+      },
+      "coordinateMethod": "overpass-bounding-box-center",
+      "fetchedAt": "2026-11-05T12:39:01.386Z",
+      "rawSource": "sources/overpass-corridor.json"
+    },
+    {
+      "code": "C25",
+      "label": "New Kundapur Bus Terminal — different from KSRTC stand",
+      "kind": "different-terminal",
+      "lat": 13.6360236,
+      "lng": 74.6895419,
+      "osmType": "node",
+      "osmId": 1993275325,
+      "sourceUrl": "https://www.openstreetmap.org/node/1993275325",
+      "tags": {
+        "amenity": "bus_station",
+        "bus": "yes",
+        "internet_access": "no",
+        "name": "New Kundapur Bus Terminal",
+        "name:kn": "ಹೊಸ ಬಸ್ ನಿಲ್ದಾಣ",
+        "public_transport": "station"
+      },
+      "coordinateMethod": "osm-node",
+      "fetchedAt": "2026-11-05T12:39:01.386Z",
+      "rawSource": "sources/overpass-corridor.json"
+    }
+  ]
+}

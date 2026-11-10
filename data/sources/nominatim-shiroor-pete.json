@@ -1,0 +1,25 @@
+{
+  "fetchedAt": "2026-11-05T12:39:17.241Z",
+  "sourceUrl": "https://nominatim.openstreetmap.org/search?q=Shiroor+pete&format=json&countrycodes=in&limit=8&viewbox=74.50%2C14.03%2C74.75%2C13.58&bounded=1&namedetails=1",
+  "results": [
+    {
+      "place_id": 253227433,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 11003121237,
+      "lat": "13.9114004",
+      "lon": "74.6027654",
+      "class": "amenity",
+      "type": "place_of_worship",
+      "place_rank": 30,
+      "importance": 0.00003929732204161162,
+      "addresstype": "amenity",
+      "name": "Pete Shri Venkataramana Temple",
+      "display_name": "Pete Shri Venkataramana Temple, NH66, Hadavinakone, Shiroor, Bainduru taluku, Udupi, Karnataka, 576228, India",
+      "namedetails": {
+        "name": "Pete Shri Venkataramana Temple"
+      },
+      "boundingbox": ["13.9113504", "13.9114504", "74.6027154", "74.6028154"]
+    }
+  ]
+}

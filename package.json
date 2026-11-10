@@ -1,0 +1,40 @@
+{
+  "name": "karavali-bus-tracker",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "predev": "node scripts/predev.mjs",
+    "dev": "node scripts/dev.mjs",
+    "build": "npm run build -w frontend",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "db:local": "node scripts/local-postgres.mjs start",
+    "db:stop": "node scripts/local-postgres.mjs stop",
+    "migrate": "node backend/src/db/migrate.js",
+    "seed": "node backend/src/db/seed.js",
+    "db:status": "node backend/src/db/status.js",
+    "fleet:status": "node scripts/fleet-status.mjs",
+    "test": "node --test backend/test/*.test.js frontend/test/*.test.js",
+    "test:db": "node --test backend/test/*.integration.js",
+    "gps:status": "node scripts/gps-status.mjs"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.0",
+    "concurrently": "^9.2.1",
+    "eslint": "^9.39.0",
+    "eslint-plugin-react-hooks": "^7.0.1",
+    "eslint-plugin-react-refresh": "^0.4.24",
+    "globals": "^16.5.0",
+    "lighthouse": "^13.6.0",
+    "prettier": "^3.6.2"
+  }
+}

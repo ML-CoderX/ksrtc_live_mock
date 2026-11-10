@@ -1,0 +1,3 @@
+Continuous fleet Stage 1: `config.js` is the single timing/fleet configuration source; `random.js` provides seeded streams; `fleet.js` defines buses, steady phases and recovery; `route.js` loads source-backed geometry and measured stops; `profile.js` allocates travel and dwell; `engine.js` advances a monotonic simulation clock and emits snapshots/transitions.
+
+Run `npm run fleet:preview` from the repo root for a network-free review. Current route data is explicitly a two-town preview until intermediate coordinates are approved. No frontend sample distances are consumed. Incidents, runtime presenter controls and ETA are later stages.

@@ -1,0 +1,295 @@
+{
+  "routeId": "bhatkal-kundapur",
+  "status": "provisional",
+  "provenance": "auto-selected, provisional",
+  "stops": [
+    {
+      "id": "bhatkal-ksrtc",
+      "name": "Bhatkal Bus Stand (KSRTC stand)",
+      "sequence": 1,
+      "direction": "SOUTHBOUND",
+      "lat": 13.994226,
+      "lng": 74.5498678,
+      "distance_from_start_km": 0,
+      "projection": {
+        "lat": 13.987273,
+        "lng": 74.554155,
+        "offsetKm": 0.9009544512154919,
+        "distanceKm": 0
+      },
+      "provenance": {
+        "provider": "OpenStreetMap",
+        "selection": "auto-selected",
+        "provisional": true,
+        "description": "auto-selected, provisional",
+        "candidateCode": "C01",
+        "sourceUrl": "https://www.openstreetmap.org/node/1722528729",
+        "osmType": "node",
+        "osmId": 1722528729,
+        "fetchedAt": "2026-11-05T12:39:01.386Z",
+        "coordinateMethod": "osm-node"
+      },
+      "distance_from_previous_km": 0,
+      "direction_distances_from_start_km": {
+        "SOUTHBOUND": 0,
+        "NORTHBOUND": 49.69119149860682
+      }
+    },
+    {
+      "id": "purvarga",
+      "name": "Purvarga",
+      "sequence": 2,
+      "direction": "SOUTHBOUND",
+      "lat": 13.9694123,
+      "lng": 74.5742529,
+      "distance_from_start_km": 3.307748925880224,
+      "projection": {
+        "lat": 13.969390780111024,
+        "lng": 74.57407711858556,
+        "offsetKm": 0.01911829342900142,
+        "distanceKm": 3.307748925880224
+      },
+      "provenance": {
+        "provider": "OpenStreetMap",
+        "selection": "auto-selected",
+        "provisional": true,
+        "description": "auto-selected, provisional",
+        "candidateCode": "C02",
+        "sourceUrl": "https://www.openstreetmap.org/node/11034254375",
+        "osmType": "node",
+        "osmId": 11034254375,
+        "fetchedAt": "2026-11-05T12:39:01.386Z",
+        "coordinateMethod": "osm-node"
+      },
+      "distance_from_previous_km": 3.307748925880224,
+      "direction_distances_from_start_km": {
+        "SOUTHBOUND": 3.307748925880224,
+        "NORTHBOUND": 46.383442572726594
+      }
+    },
+    {
+      "id": "shiroor",
+      "name": "Shiroor",
+      "sequence": 3,
+      "direction": "SOUTHBOUND",
+      "lat": 13.9068213,
+      "lng": 74.6065044,
+      "distance_from_start_km": 11.464629261027511,
+      "projection": {
+        "lat": 13.906792476764013,
+        "lng": 74.60648124602712,
+        "offsetKm": 0.004064202603631547,
+        "distanceKm": 11.464629261027511
+      },
+      "provenance": {
+        "provider": "OpenStreetMap",
+        "selection": "auto-selected",
+        "provisional": true,
+        "description": "auto-selected, provisional",
+        "candidateCode": "C11",
+        "sourceUrl": "https://www.openstreetmap.org/node/11034230600",
+        "osmType": "node",
+        "osmId": 11034230600,
+        "fetchedAt": "2026-11-05T12:39:01.386Z",
+        "coordinateMethod": "osm-node"
+      },
+      "distance_from_previous_km": 8.156880335147287,
+      "direction_distances_from_start_km": {
+        "SOUTHBOUND": 11.464629261027511,
+        "NORTHBOUND": 38.22656223757931
+      }
+    },
+    {
+      "id": "yedthere",
+      "name": "Yedthere",
+      "sequence": 4,
+      "direction": "SOUTHBOUND",
+      "lat": 13.87574,
+      "lng": 74.6281916,
+      "distance_from_start_km": 16.299799308092798,
+      "projection": {
+        "lat": 13.875690857803082,
+        "lng": 74.62809988220783,
+        "offsetKm": 0.011308768820656508,
+        "distanceKm": 16.299799308092798
+      },
+      "provenance": {
+        "provider": "OpenStreetMap",
+        "selection": "auto-selected",
+        "provisional": true,
+        "description": "auto-selected, provisional",
+        "candidateCode": "C13",
+        "sourceUrl": "https://www.openstreetmap.org/node/11034251559",
+        "osmType": "node",
+        "osmId": 11034251559,
+        "fetchedAt": "2026-11-05T12:39:01.386Z",
+        "coordinateMethod": "osm-node"
+      },
+      "distance_from_previous_km": 4.8351700470652865,
+      "direction_distances_from_start_km": {
+        "SOUTHBOUND": 16.299799308092798,
+        "NORTHBOUND": 33.391392190514026
+      }
+    },
+    {
+      "id": "byndoor",
+      "name": "Byndoor",
+      "sequence": 5,
+      "direction": "SOUTHBOUND",
+      "lat": 13.8560809,
+      "lng": 74.6299216,
+      "distance_from_start_km": 18.494007076327755,
+      "projection": {
+        "lat": 13.856063040002272,
+        "lng": 74.62977832585761,
+        "offsetKm": 0.015594751417591634,
+        "distanceKm": 18.494007076327755
+      },
+      "provenance": {
+        "provider": "OpenStreetMap",
+        "selection": "auto-selected",
+        "provisional": true,
+        "description": "auto-selected, provisional",
+        "candidateCode": "C18",
+        "sourceUrl": "https://www.openstreetmap.org/node/11034195147",
+        "osmType": "node",
+        "osmId": 11034195147,
+        "fetchedAt": "2026-11-05T12:39:01.386Z",
+        "coordinateMethod": "osm-node"
+      },
+      "distance_from_previous_km": 2.194207768234957,
+      "direction_distances_from_start_km": {
+        "SOUTHBOUND": 18.494007076327755,
+        "NORTHBOUND": 31.197184422279065
+      }
+    },
+    {
+      "id": "uppunda",
+      "name": "Uppunda",
+      "sequence": 6,
+      "direction": "SOUTHBOUND",
+      "lat": 13.8342518,
+      "lng": 74.6332132,
+      "distance_from_start_km": 20.961179231615258,
+      "projection": {
+        "lat": 13.834267728499132,
+        "lng": 74.63314524255983,
+        "offsetKm": 0.007548075566652388,
+        "distanceKm": 20.961179231615258
+      },
+      "provenance": {
+        "provider": "OpenStreetMap",
+        "selection": "auto-selected",
+        "provisional": true,
+        "description": "auto-selected, provisional",
+        "candidateCode": "C19",
+        "sourceUrl": "https://www.openstreetmap.org/node/11034266194",
+        "osmType": "node",
+        "osmId": 11034266194,
+        "fetchedAt": "2026-11-05T12:39:01.386Z",
+        "coordinateMethod": "osm-node"
+      },
+      "distance_from_previous_km": 2.4671721552875034,
+      "direction_distances_from_start_km": {
+        "SOUTHBOUND": 20.961179231615258,
+        "NORTHBOUND": 28.73001226699156
+      }
+    },
+    {
+      "id": "maravanthe",
+      "name": "Maravanthe",
+      "sequence": 7,
+      "direction": "SOUTHBOUND",
+      "lat": 13.7300105,
+      "lng": 74.6447662,
+      "distance_from_start_km": 32.901816257479226,
+      "projection": {
+        "lat": 13.729103945707818,
+        "lng": 74.64191120931862,
+        "offsetKm": 0.32444713585444956,
+        "distanceKm": 32.901816257479226
+      },
+      "provenance": {
+        "provider": "OpenStreetMap",
+        "selection": "auto-selected",
+        "provisional": true,
+        "description": "auto-selected, provisional",
+        "candidateCode": "C21",
+        "sourceUrl": "https://www.openstreetmap.org/node/2794825397",
+        "osmType": "node",
+        "osmId": 2794825397,
+        "fetchedAt": "2026-11-05T12:39:01.386Z",
+        "coordinateMethod": "osm-node"
+      },
+      "distance_from_previous_km": 11.940637025863968,
+      "direction_distances_from_start_km": {
+        "SOUTHBOUND": 32.901816257479226,
+        "NORTHBOUND": 16.789375241127594
+      }
+    },
+    {
+      "id": "trasi",
+      "name": "Trasi",
+      "sequence": 8,
+      "direction": "SOUTHBOUND",
+      "lat": 13.6899769,
+      "lng": 74.6520586,
+      "distance_from_start_km": 37.79505341731181,
+      "projection": {
+        "lat": 13.69019949678491,
+        "lng": 74.652233087859,
+        "offsetKm": 0.031112768440961728,
+        "distanceKm": 37.79505341731181
+      },
+      "provenance": {
+        "provider": "OpenStreetMap",
+        "selection": "auto-selected",
+        "provisional": true,
+        "description": "auto-selected, provisional",
+        "candidateCode": "C23",
+        "sourceUrl": "https://www.openstreetmap.org/node/1990744367",
+        "osmType": "node",
+        "osmId": 1990744367,
+        "fetchedAt": "2026-11-05T12:39:01.386Z",
+        "coordinateMethod": "osm-node"
+      },
+      "distance_from_previous_km": 4.893237159832587,
+      "direction_distances_from_start_km": {
+        "SOUTHBOUND": 37.79505341731181,
+        "NORTHBOUND": 11.896138081295007
+      }
+    },
+    {
+      "id": "kundapur-ksrtc",
+      "name": "Kundapur Bus Stand (KSRTC stand)",
+      "sequence": 9,
+      "direction": "SOUTHBOUND",
+      "lat": 13.6269549,
+      "lng": 74.6953395,
+      "distance_from_start_km": 49.69119149860682,
+      "projection": {
+        "lat": 13.627099393570461,
+        "lng": 74.69518416305384,
+        "offsetKm": 0.023236468581831506,
+        "distanceKm": 49.69119149860682
+      },
+      "provenance": {
+        "provider": "OpenStreetMap",
+        "selection": "auto-selected",
+        "provisional": true,
+        "description": "auto-selected, provisional",
+        "candidateCode": "C24",
+        "sourceUrl": "https://www.openstreetmap.org/way/188446896",
+        "osmType": "way",
+        "osmId": 188446896,
+        "fetchedAt": "2026-11-05T12:39:01.386Z",
+        "coordinateMethod": "overpass-bounding-box-center"
+      },
+      "distance_from_previous_km": 11.896138081295007,
+      "direction_distances_from_start_km": {
+        "SOUTHBOUND": 49.69119149860682,
+        "NORTHBOUND": 0
+      }
+    }
+  ]
+}
