@@ -1,4 +1,4 @@
-import { t, passengerTime } from '../i18n.js';
+import { useI18n } from '../i18n.js';
 
 export default function StopRow({
   stop,
@@ -11,6 +11,7 @@ export default function StopRow({
   outsideJourney,
   journeyRole,
 }) {
+  const { t, passengerTime, stopName } = useI18n();
   const showEstimate =
     !passed &&
     freshness.state !== 'Stale' &&
@@ -54,7 +55,9 @@ export default function StopRow({
         <span className="next-ring" />
       </span>
       <div className="stop-copy">
-        <h3 title={stop.name}>{stop.displayName || stop.name}</h3>
+        <h3 title={stopName(stop.name)}>
+          {stopName(stop.displayName || stop.name)}
+        </h3>
         <span className={`state-chip chip-${state}`}>{t(state)}</span>
         {journeyRole && (
           <span className="journey-stop-label">{t(journeyRole)}</span>

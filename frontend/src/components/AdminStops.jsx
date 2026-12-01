@@ -4,9 +4,10 @@ import {
   prepareGeometry,
   projectPoint,
 } from '../../../backend/src/simulation/geometry.js';
-import { t } from '../i18n.js';
+import { useI18n } from '../i18n.js';
 
 export default function AdminStops({ stops, coordinates, command }) {
+  const { t, stopName } = useI18n();
   const [name, setName] = useState(''),
     [index, setIndex] = useState(0),
     [offset, setOffset] = useState('1'),
@@ -67,7 +68,7 @@ export default function AdminStops({ stops, coordinates, command }) {
           >
             {stops.slice(0, -1).map((s, i) => (
               <option key={s.id} value={i}>
-                {s.name} → {stops[i + 1].name}
+                {stopName(s.name)} → {stopName(stops[i + 1].name)}
               </option>
             ))}
           </select>
@@ -99,9 +100,11 @@ export default function AdminStops({ stops, coordinates, command }) {
           </select>
         </label>
         <p>
-          {km.toFixed(3)} km ·{' '}
+          {t('legDistance', { distance: km.toFixed(3) })} ·{' '}
           {valid
-            ? stops[start].name + ' → ' + stops[start + 1].name
+            ? stopName(stops[start].name) +
+              ' → ' +
+              stopName(stops[start + 1].name)
             : t('stopSpacing')}
         </p>
         <button disabled={!valid}>{t('saveStop')}</button>
@@ -110,7 +113,7 @@ export default function AdminStops({ stops, coordinates, command }) {
         .filter((s) => s.is_custom)
         .map((s) => (
           <div key={s.id}>
-            {s.name} · {t('custom')}{' '}
+            {stopName(s.name)} · {t('custom')}{' '}
             <button onClick={() => command('delete-stop', { id: s.id })}>
               {t('remove')}
             </button>

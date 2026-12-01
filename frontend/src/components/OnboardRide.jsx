@@ -1,4 +1,4 @@
-import { t } from '../i18n.js';
+import { useI18n } from '../i18n.js';
 
 export default function OnboardRide({
   ride,
@@ -9,6 +9,7 @@ export default function OnboardRide({
   onEnable,
   onEnd,
 }) {
+  const { t } = useI18n();
   const finished = progress.state === 'arrived' || progress.state === 'ended';
   const riding = progress.state === 'riding';
   const stop =

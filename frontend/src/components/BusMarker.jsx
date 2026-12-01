@@ -1,5 +1,5 @@
 import { Bus } from 'lucide-react';
-import { t } from '../i18n.js';
+import { useI18n } from '../i18n.js';
 import { STOP_PITCH } from '../lib/journey.js';
 
 export default function BusMarker({
@@ -9,6 +9,7 @@ export default function BusMarker({
   freshness,
   markerRef,
 }) {
+  const { t } = useI18n();
   if (!projection) return null;
   const stale = freshness.state === 'Stale';
   const localY = projection.markerY - 18 - projection.lastIndex * STOP_PITCH;

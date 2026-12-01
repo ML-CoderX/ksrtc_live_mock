@@ -9,7 +9,7 @@ import {
 import CorridorDiagram from './CorridorDiagram.jsx';
 import FreshnessChip from './FreshnessChip.jsx';
 import { getFreshness } from '../lib/journey.js';
-import { passengerTime, passengerTimeRange, t } from '../i18n.js';
+import { useI18n } from '../i18n.js';
 
 const indiaClock = new Intl.DateTimeFormat('en-GB', {
   timeZone: 'Asia/Kolkata',
@@ -48,6 +48,7 @@ export default function TripPlanner({
   missedTripIds,
   onMissedBus,
 }) {
+  const { passengerTime, passengerTimeRange, t, stopName } = useI18n();
   const { reminders, message, busy, arm, cancel } = reminderActions;
   const { key, response } = plan;
   const boarding = reminders.filter(
@@ -117,7 +118,9 @@ export default function TripPlanner({
     onChange(nextFields);
   }
 
-  function changeStop(field, value) {
+  function changeStop(field, input) {
+    const value =
+      stops.find((stop) => stopName(stop.name) === input)?.name ?? input;
     const nextFields = { ...fields, [field]: value };
     if (field === 'from') {
       changeOrigin(nextFields);
@@ -160,14 +163,14 @@ export default function TripPlanner({
                   autoComplete="off"
                   disabled={!stops.length}
                   placeholder={t('chooseStop')}
-                  value={fields[field]}
+                  value={stopName(fields[field])}
                   onChange={(event) => changeStop(field, event.target.value)}
                 />
               </div>
             ))}
             <datalist id="planner-stops">
               {stops.map((stop) => (
-                <option key={stop.id} value={stop.name} />
+                <option key={stop.id} value={stopName(stop.name)} />
               ))}
             </datalist>
             <button

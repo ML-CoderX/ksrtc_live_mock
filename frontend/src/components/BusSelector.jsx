@@ -1,9 +1,10 @@
 import { useRef } from 'react';
 import { Bus, ChevronDown, CircleCheck, Clock3, WifiOff } from 'lucide-react';
 import FreshnessChip from './FreshnessChip.jsx';
-import { t } from '../i18n.js';
+import { useI18n } from '../i18n.js';
 
 export function OperatorChip() {
+  const { t } = useI18n();
   return (
     <span className="operator-chip ksrtc">
       <Bus size={16} aria-hidden="true" />
@@ -12,6 +13,7 @@ export function OperatorChip() {
   );
 }
 export default function BusSelector({ buses, selected, freshness, onSelect }) {
+  const { t } = useI18n();
   const disclosure = useRef(null);
   function choose(bus) {
     onSelect(bus.busId);

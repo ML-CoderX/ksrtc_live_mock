@@ -12,11 +12,17 @@ test('Web Push displays one tagged notification and opens the selected trip on c
   const listeners = new Map();
   const notifications = [];
   const opened = [];
+  let savedLanguage = 'en';
   runInNewContext(script, {
     URL,
     URLSearchParams,
     self: {
       location: { origin },
+      caches: {
+        open: async () => ({
+          match: async () => ({ text: async () => savedLanguage }),
+        }),
+      },
       addEventListener: (name, listener) => listeners.set(name, listener),
       registration: {
         showNotification: async (title, options) =>
@@ -65,4 +71,14 @@ test('Web Push displays one tagged notification and opens the selected trip on c
   assert.equal(target.origin, origin);
   for (const name of ['from', 'to', 'busId', 'tripId'])
     assert.equal(target.searchParams.get(name), payload[name]);
+  savedLanguage = 'kn';
+  const kn = { title: 'ಬಸ್ ಹತ್ತುವ ಜ್ಞಾಪನೆ', body: 'ಶಿರೂರು ನಿಲ್ದಾಣಕ್ಕೆ ಬನ್ನಿ.' };
+  listeners.get('push')({
+    data: { json: () => ({ ...payload, kn }) },
+    waitUntil,
+  });
+  await task;
+  assert.equal(notifications[1].lang, 'kn');
+  assert.equal(notifications[1].body, kn.body);
+  assert.equal(notifications[1].data.path, notification.data.path);
 });

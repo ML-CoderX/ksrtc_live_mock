@@ -43,7 +43,7 @@ Optional accessibility audit against a running development server: npx lighthous
 - **PostgreSQL unavailable:** start your PostgreSQL instance and check DATABASE_URL. If you use the workspace cluster, run npm run db:local before restarting the app.
 - **Port occupied:** use the existing Karavali instance, or stop the process you started before launching again. If you change PORT, update VITE_API_PROXY_TARGET and restart Vite too.
 - **No fresh positions:** use Retry after restoring the API. Run npm run gps:status to check the provider, and check that Vite forwards /api and /socket.io to the backend.
-- **Kannada:** the language control uses an English fallback until the translation is reviewed.
+- **Kannada:** EN / ಕನ್ನಡ switches the passenger and admin screens and saves the choice on this browser. The Kannada copy is a draft pending review by a Kannada speaker. Stop names in the planner and reminder text use the selected language. Bus identifiers, custom stop names and custom incident descriptions retain their original spelling.
 
 ## User and Admin dashboards
 

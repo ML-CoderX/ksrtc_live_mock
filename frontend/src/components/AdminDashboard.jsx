@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import AdminControls, { Choice } from './AdminControls.jsx';
 import AdminStops from './AdminStops.jsx';
-import { t } from '../i18n.js';
+import { useI18n } from '../i18n.js';
 
 async function request(path, data, signal) {
   const response = await fetch('/api/admin/' + path, {
@@ -13,7 +13,7 @@ async function request(path, data, signal) {
   const result = await response.json();
   if (!response.ok)
     throw new Error(
-      typeof result.error === 'string' ? result.error : t('apiError'),
+      typeof result.error === 'string' ? result.error : 'apiError',
     );
   return result;
 }
@@ -32,8 +32,8 @@ export default function AdminDashboard({
   now,
   initialBusId,
   coordinates,
-  language,
 }) {
+  const { t, stopName, incidentReason } = useI18n();
   const [state, setState] = useState(),
     [error, setError] = useState(''),
     [loadError, setLoadError] = useState(''),
@@ -116,9 +116,9 @@ export default function AdminDashboard({
         ),
         speed: Math.round(b.speedKmh),
         age,
-        nearest: nearest.name,
+        nearest: stopName(nearest.name),
         delay: Math.round(b.delayMinutes),
-        reason: b.incident?.reason ?? '—',
+        reason: incidentReason(b.incident?.reason) ?? '—',
       };
     })
     .filter((r) =>
@@ -136,8 +136,13 @@ export default function AdminDashboard({
   return (
     <main className="passenger-shell admin-shell">
       <h1>{t('adminDashboard')}</h1>
-      {language === 'kn' && <p>{t('translationPending')}</p>}
-      {(error || loadError) && <p role="alert">{error || loadError}</p>}
+      {(error || loadError) && (
+        <p role="alert">
+          {(error || loadError) === 'apiError'
+            ? t('apiError')
+            : error || loadError}
+        </p>
+      )}
       {(!bus || !state) && !loadError && <p>{t('adminLoading')}</p>}
       {bus && state && (
         <fieldset className="admin-grid" disabled={busy}>
@@ -291,7 +296,7 @@ export default function AdminDashboard({
             <ol className="overview-line">
               {stops.map((s, i) => (
                 <li key={s.id}>
-                  <strong>{s.name}</strong>
+                  <strong>{stopName(s.name)}</strong>
                   <div className="admin-actions">
                     {buses
                       .filter((b) => {

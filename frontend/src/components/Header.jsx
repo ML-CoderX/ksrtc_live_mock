@@ -1,5 +1,5 @@
 import { BusFront, Clock3, Map, Route } from 'lucide-react';
-import { passengerTime, t } from '../i18n.js';
+import { useI18n } from '../i18n.js';
 
 const simClock = new Intl.DateTimeFormat('en-GB', {
   timeZone: 'Asia/Kolkata',
@@ -14,6 +14,7 @@ export default function Header({
   language,
   onLanguageChange,
 }) {
+  const { passengerTime, t } = useI18n();
   const { simulatedAt, speedMultiplier } = fleet ?? {};
   const clock =
     simulatedAt &&
@@ -48,6 +49,7 @@ export default function Header({
       </p>
       <div className="language-control" role="group" aria-label={t('language')}>
         <button
+          lang="en"
           aria-pressed={language === 'en'}
           onClick={() => onLanguageChange('en')}
         >
@@ -66,6 +68,7 @@ export default function Header({
 }
 
 export function PassengerTabs({ view, onViewChange }) {
+  const { t } = useI18n();
   function navigate(event) {
     if (!['ArrowLeft', 'ArrowRight', 'Home', 'End'].includes(event.key)) return;
     event.preventDefault();

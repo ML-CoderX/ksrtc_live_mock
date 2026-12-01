@@ -83,6 +83,27 @@ summary svg {
 [lang='kn'] {
   font-family: var(--font-kannada);
 }
+html:lang(kn) body {
+  font-family: var(--font-kannada);
+}
+.draft-notice {
+  text-align: center;
+  color: var(--ink-600);
+  padding: var(--space-8) var(--space-16);
+}
+html:lang(kn) .sim-banner {
+  flex-wrap: wrap;
+  gap: 0 var(--space-8);
+}
+@media (max-width: 599px) {
+  html:lang(kn) {
+    --banner-height: 52px;
+    --time-column: 78px;
+  }
+  html:lang(kn) .sim-banner span:lang(kn) {
+    flex-basis: 100%;
+  }
+}
 .sr-only {
   position: absolute;
   width: 1px;

@@ -7,7 +7,7 @@ import {
 } from './fixtures/sampleData.js';
 import { projectSnapshot, stopState } from '../src/lib/lineView.js';
 import { getFreshness } from '../src/lib/journey.js';
-import { messages, passengerTime, t } from '../src/i18n.js';
+import { messages, passengerTime, t } from '../../shared/i18n.js';
 
 test('three explicit KSRTC samples cover Fresh, Delayed and Stale', () => {
   assert.equal(sampleBuses.length, 3);
@@ -89,17 +89,31 @@ test('stale fixtures never move across sample frames or expose ETA ranges', () =
       fresh.maxMinutes - fresh.minMinutes,
   );
 });
-test('Kannada keys remain reviewed-translation placeholders, with safe English fallback', () => {
-  assert.deepEqual(Object.keys(messages.kn), Object.keys(messages.en));
-  assert.ok(
-    Object.values(messages.kn).every(
-      (value) => value === 'TODO: reviewed translation',
-    ),
+test('draft Kannada covers the catalog and keeps the same interpolation fields', () => {
+  assert.deepEqual(
+    Object.keys(messages.kn).sort(),
+    Object.keys(messages.en).sort(),
   );
+  const variables = (copy) =>
+    [...copy.matchAll(/\{(\w+)\}/g)].map((match) => match[1]).sort();
+  for (const [key, english] of Object.entries(messages.en)) {
+    assert.ok(messages.kn[key] && !messages.kn[key].includes('TODO'), key);
+    assert.deepEqual(variables(messages.kn[key]), variables(english), key);
+  }
+  assert.match(t('plannerHeading', {}, 'kn'), /[\u0C80-\u0CFF]/);
   assert.equal(
-    t('simulationBanner', {}, 'kn'),
-    'Simulated GPS - college demonstration',
+    t('onboardArrived', { stop: 'Shiroor' }, 'kn'),
+    'ಶಿರೂರು ನಿಲ್ದಾಣವನ್ನು ತಲುಪಿದ್ದೀರಿ.',
   );
+  assert.match(
+    t('incidentDelay', { reason: 'Road blockage ahead' }, 'kn'),
+    /ಮುಂದೆ/,
+  );
+  assert.match(
+    t('incidentDelay', { reason: 'Custom incident' }, 'kn'),
+    /Custom incident/,
+  );
+  assert.equal(passengerTime('13:05', true, 'kn'), '1:05 ಅಪರಾಹ್ನ');
   assert.equal(passengerTime('13:05'), '1:05 pm');
   assert.equal(passengerTime('00:00'), '12:00 am');
 });

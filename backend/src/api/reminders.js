@@ -4,6 +4,7 @@ import { generateVAPIDKeys, sendNotification } from 'web-push';
 import { freshness } from '../gps/ingestion.js';
 import { planJourney } from './plan.js';
 import { rideProgress } from '../../../shared/ride.js';
+import { t } from '../../../shared/i18n.js';
 
 const leadMinutes = 10;
 const ownerPattern = /^[0-9a-f-]{36}$/i;
@@ -92,25 +93,36 @@ function reminderDecision(snapshot, reminder) {
     : boardingDecision(snapshot, reminder);
 }
 
-function notification(decision, reminder, speed) {
+function notification(decision, reminder, speed, language = 'en') {
   if (reminder.kind === 'alighting') {
     const { bus, ride } = decision;
     const minutes =
       bus.stopTimes?.[ride.destination.id]?.etaRange?.minMinutes ?? 0;
     return {
-      title: 'Karavali get-off reminder',
-      body: `${ride.destination.displayName || ride.destination.name} is next. Get ready to get off. Simulated GPS.`,
+      title: t('alightingPushTitle', {}, language),
+      body: t(
+        'alightingPushBody',
+        { stop: ride.destination.displayName || ride.destination.name },
+        language,
+      ),
       ttl: Math.min(60, Math.floor((minutes * 60) / speed)),
     };
   }
   const { option, fromName, toName } = decision;
   const { minMinutes, maxMinutes } = option.pickup;
   return {
-    title: 'Karavali boarding reminder',
-    body:
-      option.state === 'AT_STOP'
-        ? `Bus ${option.number} to ${toName} is at ${fromName} now. Simulated GPS.`
-        : `Head to ${fromName}. Bus ${option.number} to ${toName} arrives in ${minMinutes}–${maxMinutes} simulated min.`,
+    title: t('boardingPushTitle', {}, language),
+    body: t(
+      option.state === 'AT_STOP' ? 'boardingPushHere' : 'boardingPushComing',
+      {
+        number: option.number,
+        from: fromName,
+        to: toName,
+        minMinutes,
+        maxMinutes,
+      },
+      language,
+    ),
     ttl: Math.max(5, Math.ceil((maxMinutes * 60) / speed)),
   };
 }
@@ -279,6 +291,12 @@ export function reminderWorker({
             reminder,
             snapshot.speedMultiplier,
           );
+          const kannada = notification(
+            decision,
+            reminder,
+            snapshot.speedMultiplier,
+            'kn',
+          );
           try {
             await send(
               reminder.subscription,
@@ -290,6 +308,7 @@ export function reminderWorker({
                 tripId: reminder.tripId,
                 title,
                 body,
+                kn: { title: kannada.title, body: kannada.body },
               }),
               {
                 ...options,

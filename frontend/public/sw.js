@@ -4,14 +4,29 @@ self.addEventListener('install', (event) => {
 
 self.addEventListener('push', (event) => {
   if (!event.data) return;
-  const { id, title, body, from, to, busId, tripId } = event.data.json();
+  const payload = event.data.json();
+  const { id, from, to, busId, tripId } = payload;
   const query = new URLSearchParams({ from, to, busId, tripId });
   event.waitUntil(
-    self.registration.showNotification(title, {
-      body,
-      tag: id,
-      data: { path: '/?' + query + '#/user' },
-    }),
+    (async () => {
+      let language = 'en';
+      if (payload.kn && self.caches) {
+        try {
+          const cache = await self.caches.open('karavali-preferences');
+          const saved = await cache.match('/language');
+          if (saved && (await saved.text()) === 'kn') language = 'kn';
+        } catch {
+          /* Display the default payload when storage is unavailable. */
+        }
+      }
+      const { title, body } = language === 'kn' ? payload.kn : payload;
+      await self.registration.showNotification(title, {
+        body,
+        lang: language,
+        tag: id,
+        data: { path: '/?' + query + '#/user' },
+      });
+    })(),
   );
 });
 

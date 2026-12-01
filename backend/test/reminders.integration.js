@@ -142,6 +142,7 @@ test('boarding reminders are browser scoped, follow the selected trip and send o
     assert.equal(sends[0].tripId, bus.tripId);
     assert.equal(sends[0].ttl, 14);
     assert.match(sends[0].body, /Shiroor.*Kundapur.*10–14 simulated min/);
+    assert.match(sends[0].kn.body, /ಶಿರೂರು.*ಕುಂದಾಪುರ.*10–14/);
     assert.equal((await list())[0].status, 'sent');
     assert.equal(
       (await fetch(url + '/' + id, { method: 'DELETE', headers })).status,
@@ -176,6 +177,7 @@ test('boarding reminders are browser scoped, follow the selected trip and send o
     assert.equal((await save()).status, 201);
     await worker.tick();
     assert.match(sends[1].body, /is at Shiroor now/);
+    assert.match(sends[1].kn.body, /ಈಗ ಶಿರೂರು/);
     assert.equal(sends[1].ttl, 5);
 
     bus.tripId = 'fleet-01:2:1';
@@ -222,6 +224,7 @@ test('boarding reminders are browser scoped, follow the selected trip and send o
     assert.equal(sends.length, 3);
     assert.equal(sends[2].title, 'Karavali get-off reminder');
     assert.match(sends[2].body, /Kundapur is next/);
+    assert.match(sends[2].kn.body, /ಮುಂದಿನ ನಿಲ್ದಾಣ ಕುಂದಾಪುರ/);
     assert.equal(sends[2].tripId, bus.tripId);
 
     bus.tripId = 'fleet-01:2:3';

@@ -1,8 +1,9 @@
 import { MoveHorizontal } from 'lucide-react';
-import { t } from '../i18n.js';
+import { useI18n } from '../i18n.js';
 
 // A schematic of the corridor. Horizontal spacing follows route kilometres.
 export default function CorridorDiagram({ stops, fields }) {
+  const { t, stopName } = useI18n();
   const total = stops.at(-1)?.distance_from_start_km;
   if (!(total > 0) || stops.length < 2) return null;
   const x = (stop) => 8 + (304 * stop.distance_from_start_km) / total;
@@ -43,7 +44,7 @@ export default function CorridorDiagram({ stops, fields }) {
               key={stop.id}
               className={position >= low && position <= high ? 'in-trip' : ''}
             >
-              <title>{stop.name}</title>
+              <title>{stopName(stop.name)}</title>
               <circle
                 cx={position}
                 cy={y(position)}
@@ -55,7 +56,7 @@ export default function CorridorDiagram({ stops, fields }) {
                   y={y(position) + (stop.id === 'trasi' ? 22 : -12)}
                   textAnchor="middle"
                 >
-                  {stop.displayName || stop.name}
+                  {stopName(stop.displayName || stop.name)}
                 </text>
               )}
             </g>

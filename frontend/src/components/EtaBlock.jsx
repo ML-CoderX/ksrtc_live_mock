@@ -1,7 +1,8 @@
 import { MapPin, WifiOff } from 'lucide-react';
-import { t } from '../i18n.js';
+import { useI18n } from '../i18n.js';
 
 export default function EtaBlock({ snapshot, freshness }) {
+  const { t, stopName } = useI18n();
   if (freshness.state === 'Stale')
     return (
       <div className="eta-block last-known">
@@ -9,7 +10,9 @@ export default function EtaBlock({ snapshot, freshness }) {
           <WifiOff size={20} aria-hidden="true" />
           {t('lastKnownPosition')}
         </span>
-        <span className="eta-destination">{snapshot.lastStop.name}</span>
+        <span className="eta-destination">
+          {stopName(snapshot.lastStop.name)}
+        </span>
       </div>
     );
   if (!snapshot.etaRange)
@@ -22,7 +25,9 @@ export default function EtaBlock({ snapshot, freshness }) {
               : 'estimateUnavailable',
           )}
         </span>
-        <span className="eta-destination">{snapshot.nextStop.name}</span>
+        <span className="eta-destination">
+          {stopName(snapshot.nextStop.name)}
+        </span>
       </div>
     );
   return (

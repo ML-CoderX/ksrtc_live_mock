@@ -1,9 +1,10 @@
 import { useEffect, useRef, useState } from 'react';
 import L from 'leaflet';
 import 'leaflet/dist/leaflet.css';
-import { t } from '../i18n.js';
+import { useI18n } from '../i18n.js';
 
 export default function RouteMap({ coordinates, stops, bus, onPick, onLine }) {
+  const { t, stopName } = useI18n();
   const host = useRef(null),
     layers = useRef(null),
     pick = useRef(null),
@@ -65,9 +66,9 @@ export default function RouteMap({ coordinates, stops, bus, onPick, onLine }) {
         .bindTooltip(text)
         .addTo(group);
     };
-    for (const s of stops) mark(s.lat, s.lng, s.name, false);
+    for (const s of stops) mark(s.lat, s.lng, stopName(s.name), false);
     if (bus) mark(bus.lat, bus.lng, bus.number, true);
-  }, [coordinates, stops, bus]);
+  }, [coordinates, stops, bus, stopName]);
   return (
     <>
       <div className="route-map" ref={host} aria-label={t('mapReference')} />

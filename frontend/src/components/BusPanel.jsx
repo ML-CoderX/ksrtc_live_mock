@@ -4,7 +4,7 @@ import { OperatorChip } from './BusSelector.jsx';
 import EtaBlock from './EtaBlock.jsx';
 import FreshnessChip from './FreshnessChip.jsx';
 import useMediaQuery from '../hooks/useMediaQuery.js';
-import { t, passengerTime, passengerTimeRange } from '../i18n.js';
+import { useI18n } from '../i18n.js';
 
 export default function BusPanel({
   bus,
@@ -13,6 +13,7 @@ export default function BusPanel({
   freshness,
   destination,
 }) {
+  const { t, passengerTime, passengerTimeRange, stopName } = useI18n();
   const desktop = useMediaQuery('(min-width: 1024px)');
   const [expanded, setExpanded] = useState(false);
   const toggle = useRef(null);
@@ -48,7 +49,7 @@ export default function BusPanel({
             <span>
               {freshness.state === 'Stale'
                 ? t('lastKnownPosition')
-                : snapshot.nextStop.name}
+                : stopName(snapshot.nextStop.name)}
             </span>
           </span>
           <span className="sheet-quick-eta">
@@ -122,8 +123,8 @@ export default function BusPanel({
             })}
           />
           <div className="progress-terminals">
-            <span>{stops[0].displayName || stops[0].name}</span>
-            <span>{terminal.displayName || terminal.name}</span>
+            <span>{stopName(stops[0].displayName || stops[0].name)}</span>
+            <span>{stopName(terminal.displayName || terminal.name)}</span>
           </div>
           <p>{t('remaining', { distance: snapshot.remainingKm.toFixed(1) })}</p>
         </div>

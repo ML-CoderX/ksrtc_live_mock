@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import RouteMap from './components/RouteMap.jsx';
 import { Info } from 'lucide-react';
 import SimBanner from './components/SimBanner.jsx';
@@ -16,7 +16,12 @@ import useDashboardRoute from './hooks/useDashboardRoute.js';
 import useTripPlan from './hooks/useTripPlan.js';
 import { fleetBuses, lineSnapshot } from './lib/liveFleet.js';
 import { getFreshness } from './lib/journey.js';
-import { t } from './i18n.js';
+import {
+  LanguageContext,
+  preferenceKey,
+  readLanguage,
+  useI18n,
+} from './i18n.js';
 import { rideProgress } from '../../shared/ride.js';
 
 const rideKey = 'karavali.onboard-ride';
@@ -47,6 +52,44 @@ function trackedProgress(fleet, currentBus, ride, connected, now) {
 }
 
 export default function App() {
+  const [language, setLanguage] = useState(readLanguage);
+  const preferenceWrite = useRef(Promise.resolve());
+  useEffect(() => {
+    document.documentElement.lang = language;
+    // The push worker can read this preference even when the dashboard is closed.
+    preferenceWrite.current = preferenceWrite.current
+      .then(async () => {
+        if (!window.caches) return;
+        const cache = await caches.open('karavali-preferences');
+        await cache.put('/language', new Response(language));
+      })
+      .catch(() => {});
+  }, [language]);
+  useEffect(() => {
+    const sync = (event) => {
+      if (event.key === preferenceKey || event.key === null)
+        setLanguage(readLanguage());
+    };
+    window.addEventListener('storage', sync);
+    return () => window.removeEventListener('storage', sync);
+  }, []);
+  function chooseLanguage(next) {
+    try {
+      localStorage.setItem(preferenceKey, next);
+    } catch {
+      /* Keep the choice in this tab. */
+    }
+    setLanguage(next);
+  }
+  return (
+    <LanguageContext.Provider value={language}>
+      <Dashboard onLanguageChange={chooseLanguage} />
+    </LanguageContext.Provider>
+  );
+}
+
+function Dashboard({ onLanguageChange }) {
+  const { t, language } = useI18n();
   const { fleet, error, connected, now, retry } = useFleet();
   const dashboard = useDashboardRoute();
   const reminderActions = useBoardingReminders(dashboard === 'user');
@@ -84,7 +127,6 @@ export default function App() {
   const [filter, setFilter] = useState('all');
   const [view, setView] = useState('line');
   const [tileFailure, setTileFailure] = useState(false);
-  const [language, setLanguage] = useState('en');
   const [editedFields, setEditedFields] = useState(null);
   const [reminderLink] = useState(() => {
     const params = new URLSearchParams(window.location.search);
@@ -299,8 +341,13 @@ export default function App() {
         dashboard={dashboard}
         fleet={fleet}
         language={language}
-        onLanguageChange={setLanguage}
+        onLanguageChange={onLanguageChange}
       />
+      {language === 'kn' && (
+        <p className="translation-notice draft-notice">
+          {t('translationPending')}
+        </p>
+      )}
       {dashboard === 'admin' && (
         <AdminDashboard
           fleet={fleet}
@@ -310,7 +357,6 @@ export default function App() {
           connected={connected}
           error={error}
           retry={retry}
-          language={language}
         />
       )}
       <main className="passenger-shell" hidden={dashboard !== 'user'}>
@@ -463,11 +509,6 @@ export default function App() {
               </p>
             )}
           </div>
-        )}
-        {language === 'kn' && (
-          <p className="translation-notice" lang="en">
-            {t('translationPending')}
-          </p>
         )}
         {snapshot?.incident && (
           <p className="route-notice">

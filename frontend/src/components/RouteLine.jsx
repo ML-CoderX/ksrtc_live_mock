@@ -3,7 +3,7 @@ import { LocateFixed } from 'lucide-react';
 import StopRow from './StopRow.jsx';
 import BusMarker from './BusMarker.jsx';
 import { stopState, STOP_PITCH, STOP_ORIGIN } from '../lib/lineView.js';
-import { t } from '../i18n.js';
+import { useI18n } from '../i18n.js';
 import { visibleRoute, projectVisibleSnapshot } from '../lib/liveFleet.js';
 
 export default function RouteLine({
@@ -13,6 +13,7 @@ export default function RouteLine({
   freshness,
   journey,
 }) {
+  const { t } = useI18n();
   const viewport = useRef(null);
   const marker = useRef(null);
   const initial = useRef(true);

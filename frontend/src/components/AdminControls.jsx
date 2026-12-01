@@ -1,7 +1,8 @@
 import { useState } from 'react';
-import { t } from '../i18n.js';
+import { useI18n } from '../i18n.js';
 
 export function Choice({ label, value, onChange, items }) {
+  const { t } = useI18n();
   return (
     <label>
       {t(label)}
@@ -16,6 +17,7 @@ export function Choice({ label, value, onChange, items }) {
   );
 }
 export function Field({ label, type = 'number', ...props }) {
+  const { t } = useI18n();
   return (
     <label>
       {t(label)}
@@ -33,6 +35,7 @@ const types = {
   CUSTOM: 0,
 };
 export default function AdminControls({ state, bus, stops, command }) {
+  const { t, stopName, incidentReason, language } = useI18n();
   const [scope, setScope] = useState('bus'),
     [type, setType] = useState('PUNCTURE'),
     [factor, setFactor] = useState('0'),
@@ -40,7 +43,7 @@ export default function AdminControls({ state, bus, stops, command }) {
   const [start, setStart] = useState(''),
     [a, setA] = useState(stops[0].id),
     [b, setB] = useState(stops[1].id);
-  const stopItems = stops.map((s) => [s.id, s.name]);
+  const stopItems = stops.map((s) => [s.id, stopName(s.name)]);
   function submit(fn) {
     return (e) => {
       e.preventDefault();
@@ -214,11 +217,14 @@ export default function AdminControls({ state, bus, stops, command }) {
         {state.delays.length === 0 && <p>{t('noDelays')}</p>}
         {state.delays.map((d) => (
           <div key={d.id}>
-            {d.busId} · {t(d.state)} · {d.reason}{' '}
+            {d.busId} · {t(d.state)} · {incidentReason(d.reason)}{' '}
             {d.since &&
-              new Date(d.since).toLocaleTimeString('en-IN', {
-                timeZone: 'Asia/Kolkata',
-              })}{' '}
+              new Date(d.since).toLocaleTimeString(
+                language === 'kn' ? 'kn-IN' : 'en-IN',
+                {
+                  timeZone: 'Asia/Kolkata',
+                },
+              )}{' '}
             <button onClick={() => command('clear', { id: d.id })}>
               {t('clear')}
             </button>

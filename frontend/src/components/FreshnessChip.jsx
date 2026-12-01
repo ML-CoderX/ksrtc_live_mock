@@ -1,7 +1,8 @@
 import { CircleCheck, Clock3, WifiOff } from 'lucide-react';
-import { t } from '../i18n.js';
+import { useI18n } from '../i18n.js';
 
 export default function FreshnessChip({ freshness }) {
+  const { t } = useI18n();
   const { state, ageSeconds } = freshness;
   const Icon =
     state === 'Fresh' ? CircleCheck : state === 'Delayed' ? Clock3 : WifiOff;

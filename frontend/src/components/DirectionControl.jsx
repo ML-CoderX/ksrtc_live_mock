@@ -1,7 +1,8 @@
 import { ArrowLeftRight } from 'lucide-react';
-import { t } from '../i18n.js';
+import { useI18n } from '../i18n.js';
 
 export default function DirectionControl({ direction, onSwap }) {
+  const { t } = useI18n();
   const from = t(direction === 'SOUTHBOUND' ? 'fromTown' : 'toTown');
   const to = t(direction === 'SOUTHBOUND' ? 'toTown' : 'fromTown');
   return (
