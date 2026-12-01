@@ -1,4 +1,4 @@
-import { Bus, Clock3 } from 'lucide-react';
+import { BusFront, Clock3, Map, Route } from 'lucide-react';
 import { passengerTime, t } from '../i18n.js';
 
 const simClock = new Intl.DateTimeFormat('en-GB', {
@@ -28,7 +28,7 @@ export default function Header({
   return (
     <header className="karavali-header">
       <a className="karavali-wordmark" href="#/user">
-        <Bus size={24} strokeWidth={2} aria-hidden="true" />
+        <BusFront size={25} strokeWidth={1.8} aria-hidden="true" />
         {t('brand')}
       </a>
       <nav className="dashboard-switch" aria-label={t('dashboards')}>
@@ -97,6 +97,11 @@ export function PassengerTabs({ view, onViewChange }) {
           tabIndex={view === id ? 0 : -1}
           onClick={() => onViewChange(id)}
         >
+          {id === 'line' ? (
+            <Route size={16} aria-hidden="true" />
+          ) : (
+            <Map size={16} aria-hidden="true" />
+          )}
           {t(id)}
         </button>
       ))}

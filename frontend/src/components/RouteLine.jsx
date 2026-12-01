@@ -74,7 +74,7 @@ export default function RouteLine({
       aria-label={t('routeLine')}
     >
       <div className="route-card-heading">
-        <h2>{t('line')}</h2>
+        <h2>{t('routeLine')}</h2>
         <span>{t('stops', { count: stops.length })}</span>
       </div>
       {hasJourney && (

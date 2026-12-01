@@ -1,5 +1,12 @@
 import { useRef, useState } from 'react';
-import { ArrowLeftRight, Bell, LocateFixed } from 'lucide-react';
+import {
+  ArrowLeftRight,
+  Bell,
+  LocateFixed,
+  MapPin,
+  Circle,
+} from 'lucide-react';
+import CorridorDiagram from './CorridorDiagram.jsx';
 import FreshnessChip from './FreshnessChip.jsx';
 import { getFreshness } from '../lib/journey.js';
 import { passengerTime, passengerTimeRange, t } from '../i18n.js';
@@ -130,73 +137,68 @@ export default function TripPlanner({
 
   return (
     <section className="trip-planner" aria-labelledby="planner-heading">
-      <h1 id="planner-heading">{t('plannerHeading')}</h1>
-      {canLocate && !fields.from.trim() && (
-        <p className="planner-origin-hint">{t('plannerOriginHint')}</p>
-      )}
-      <div className="planner-fields">
-        {['to', 'from'].map((field) => (
-          <div className={`planner-field planner-${field}`} key={field}>
-            <label htmlFor={`planner-${field}`}>{t(`planner${field}`)}</label>
-            <input
-              id={`planner-${field}`}
-              list="planner-stops"
-              autoComplete="off"
-              disabled={!stops.length}
-              placeholder={t('chooseStop')}
-              value={fields[field]}
-              onChange={(event) => changeStop(field, event.target.value)}
-            />
+      <div className="planner-top">
+        <div className="planner-search">
+          <h1 id="planner-heading">{t('plannerHeading')}</h1>
+          {canLocate && !fields.from.trim() && (
+            <p className="planner-origin-hint">{t('plannerOriginHint')}</p>
+          )}
+          <div className="planner-fields">
+            {['to', 'from'].map((field) => (
+              <div className={`planner-field planner-${field}`} key={field}>
+                <label htmlFor={`planner-${field}`}>
+                  {field === 'to' ? (
+                    <MapPin size={16} aria-hidden="true" />
+                  ) : (
+                    <Circle size={14} aria-hidden="true" />
+                  )}
+                  {t(`planner${field}`)}
+                </label>
+                <input
+                  id={`planner-${field}`}
+                  list="planner-stops"
+                  autoComplete="off"
+                  disabled={!stops.length}
+                  placeholder={t('chooseStop')}
+                  value={fields[field]}
+                  onChange={(event) => changeStop(field, event.target.value)}
+                />
+              </div>
+            ))}
+            <datalist id="planner-stops">
+              {stops.map((stop) => (
+                <option key={stop.id} value={stop.name} />
+              ))}
+            </datalist>
+            <button
+              type="button"
+              className="secondary-button planner-swap"
+              aria-label={t('swapStops')}
+              onClick={() => changeOrigin({ from: fields.to, to: fields.from })}
+              disabled={!fields.from && !fields.to}
+            >
+              <ArrowLeftRight size={20} aria-hidden="true" />
+            </button>
           </div>
-        ))}
-        <datalist id="planner-stops">
-          {stops.map((stop) => (
-            <option key={stop.id} value={stop.name} />
-          ))}
-        </datalist>
-        <button
-          type="button"
-          className="secondary-button planner-swap"
-          aria-label={t('swapStops')}
-          onClick={() => changeOrigin({ from: fields.to, to: fields.from })}
-          disabled={!fields.from && !fields.to}
-        >
-          <ArrowLeftRight size={20} aria-hidden="true" />
-        </button>
-      </div>
-      {canLocate && (
-        <button
-          className="ghost-button planner-locate"
-          onClick={locate}
-          disabled={locating}
-        >
-          <LocateFixed size={18} aria-hidden="true" />
-          {t(locating ? 'locating' : 'useLocation')}
-        </button>
-      )}
-      {locating && (
-        <span className="sr-only" role="status">
-          {t('locating')}
-        </span>
-      )}
-      {locationError && <p role="status">{t('locationUnavailable')}</p>}
-      {missedBus?.tripId && (
-        <div className="missed-bus-action">
-          <button
-            type="button"
-            className="secondary-button"
-            onClick={onMissedBus}
-            disabled={busy}
-          >
-            {t('missedBus')}
-          </button>
-          {missedBus.number && (
-            <span className="reminder-note">
-              {t('missedBusNumber', { number: missedBus.number })}
+          {canLocate && (
+            <button
+              className="ghost-button planner-locate"
+              onClick={locate}
+              disabled={locating}
+            >
+              <LocateFixed size={18} aria-hidden="true" />
+              {t(locating ? 'locating' : 'useLocation')}
+            </button>
+          )}
+          {locating && (
+            <span className="sr-only" role="status">
+              {t('locating')}
             </span>
           )}
+          {locationError && <p role="status">{t('locationUnavailable')}</p>}
         </div>
-      )}
+        <CorridorDiagram stops={stops} fields={fields} />
+      </div>
       {same ? (
         <p role="status">{t('sameStops')}</p>
       ) : invalid && fields.from && fields.to ? (
@@ -214,6 +216,28 @@ export default function TripPlanner({
           {t('replacementBus', { number: results[0].number })}
         </p>
       ) : null}
+      {(results.length > 0 || missedBus?.tripId) && (
+        <div className="results-toolbar">
+          <h2 className="results-heading">{t('tripOptions')}</h2>
+          {missedBus?.tripId && (
+            <div className="missed-bus-action">
+              <button
+                type="button"
+                className="secondary-button"
+                onClick={onMissedBus}
+                disabled={busy}
+              >
+                {t('missedBus')}
+              </button>
+              {missedBus.number && (
+                <span className="reminder-note">
+                  {t('missedBusNumber', { number: missedBus.number })}
+                </span>
+              )}
+            </div>
+          )}
+        </div>
+      )}
       {results.length > 0 && (
         <ol className="planner-results" aria-label={t('tripOptions')}>
           {results.map((option, index) => {
@@ -249,14 +273,18 @@ export default function TripPlanner({
                   <span className="trip-estimates">
                     {!stale && (
                       <>
-                        <span>
-                          {option.state === 'AT_STOP'
-                            ? t('atStopNow')
-                            : t('pickupRange', {
+                        {option.state === 'AT_STOP' ? (
+                          <strong>{t('atStopNow')}</strong>
+                        ) : (
+                          <span className="pickup-estimate">
+                            <strong>{t('pickupMinutes', option.pickup)}</strong>
+                            <span>
+                              {t('pickupAt', {
                                 stop: response.data.from.name,
-                                ...option.pickup,
                               })}
-                        </span>
+                            </span>
+                          </span>
+                        )}
                         <span>
                           {t('dropoffRange', {
                             stop: response.data.to.name,
@@ -285,7 +313,9 @@ export default function TripPlanner({
                     <FreshnessChip freshness={freshness} />
                     {option.incident && (
                       <span className="freshness-chip delayed">
-                        {t('incidentDelay', { reason: option.incident.reason })}
+                        {t('incidentDelay', {
+                          reason: option.incident.reason,
+                        })}
                       </span>
                     )}
                   </span>
@@ -295,7 +325,9 @@ export default function TripPlanner({
                     type="button"
                     className="ghost-button planner-reminder"
                     aria-describedby="planner-reminder-clock"
-                    aria-label={t('reminderForBus', { number: option.number })}
+                    aria-label={t('reminderForBus', {
+                      number: option.number,
+                    })}
                     disabled={
                       busy ||
                       stale ||

@@ -135,7 +135,8 @@ summary svg {
   align-items: center;
   gap: var(--space-8);
   text-decoration: none;
-  font-size: 20px;
+  font-size: 23px;
+  letter-spacing: -0.035em;
   font-weight: 700;
   min-height: var(--touch-target);
 }
@@ -143,8 +144,7 @@ summary svg {
   grid-column: 2 / 4;
   display: inline-flex;
   justify-self: end;
-  border-radius: var(--radius-button);
-  background: var(--red-600);
+  gap: var(--space-4);
 }
 .dashboard-switch a {
   display: inline-flex;
@@ -152,15 +152,16 @@ summary svg {
   justify-content: center;
   min-height: var(--touch-target);
   min-width: var(--touch-target);
-  padding-inline: var(--space-12);
-  border-radius: var(--radius-button);
+  padding-inline: var(--space-8);
+  font-size: var(--font-caption);
   color: var(--white);
   font-weight: 600;
   text-decoration: none;
 }
 .dashboard-switch a[aria-current='page'] {
-  background: var(--white);
-  color: var(--red-700);
+  text-decoration: underline;
+  text-underline-offset: 6px;
+  text-decoration-thickness: 2px;
 }
 .sim-clock {
   grid-column: 1 / 3;
@@ -194,17 +195,20 @@ summary svg {
 }
 .header-tabs {
   display: inline-flex;
-  align-self: flex-start;
-  margin-top: var(--space-8);
-  gap: var(--space-4);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-button);
+  background: var(--white);
 }
 .header-tabs button {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-8);
   color: var(--ink-600);
   padding-inline: var(--space-12);
 }
 .header-tabs button[aria-selected='true'] {
-  color: var(--red-700);
-  background: var(--red-100);
+  color: var(--white);
+  background: var(--ink-900);
 }
 .language-control button[aria-pressed='true'] {
   text-decoration: underline;
@@ -228,13 +232,170 @@ summary svg {
 }
 .trip-planner {
   margin-top: var(--space-16);
-  padding: var(--space-16);
+  padding: 0;
   border: 1px solid var(--line);
   border-radius: var(--radius-card);
   background: var(--white);
 }
 .trip-planner h1 {
-  margin-bottom: var(--space-12);
+  letter-spacing: -0.03em;
+  text-wrap: balance;
+  margin-bottom: var(--space-8);
+}
+.planner-top {
+  display: grid;
+  align-items: stretch;
+}
+.planner-search {
+  min-width: 0;
+  padding: var(--space-16);
+}
+.corridor {
+  display: grid;
+  align-content: center;
+  gap: var(--space-4);
+  margin: 0;
+  padding: var(--space-12) var(--space-16);
+  background: var(--ink-900);
+  color: var(--white);
+  border-radius: 0 0 var(--radius-card) var(--radius-card);
+  min-width: 0;
+}
+.corridor figcaption,
+.corridor strong {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-8);
+}
+.corridor figcaption {
+  justify-content: space-between;
+}
+.corridor figcaption span,
+.corridor text {
+  color: var(--line);
+  font-size: var(--font-caption);
+}
+.corridor > svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.corridor polyline {
+  fill: none;
+  stroke-width: 3;
+  stroke-linejoin: round;
+}
+.corridor-track {
+  stroke: var(--ink-600);
+}
+.corridor-active {
+  stroke: var(--route-on-dark);
+}
+.corridor circle {
+  fill: var(--ink-900);
+  stroke: var(--ink-400);
+  stroke-width: 2;
+}
+.corridor .in-trip circle {
+  stroke: var(--white);
+}
+.corridor text {
+  fill: currentColor;
+  font-weight: 500;
+}
+.trip-planner > :not(.planner-top) {
+  margin-inline: var(--space-16);
+}
+.trip-planner > :last-child:not(.planner-top) {
+  margin-bottom: var(--space-16);
+}
+.trip-planner:has(.planner-top + *) .corridor {
+  border-bottom-right-radius: 0;
+  border-bottom-left-radius: 0;
+}
+.results-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4) var(--space-16);
+  padding-top: var(--space-12);
+}
+.results-toolbar .missed-bus-action {
+  margin-block: 0;
+}
+.missed-bus-action .secondary-button {
+  border: 0;
+  padding-inline: 0;
+  font-size: var(--font-caption);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.tracker-toolbar,
+.tracker-view {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-8);
+}
+.tracker-toolbar {
+  margin-top: var(--space-24);
+  padding-bottom: var(--space-8);
+  border-bottom: 1px solid var(--line);
+}
+.tracker-view {
+  flex: 1 1 auto;
+  gap: var(--space-16);
+}
+.tracker-view h2 {
+  letter-spacing: -0.025em;
+}
+.planner-search:only-child {
+  grid-column: 1 / -1;
+}
+.passenger-controls + .passenger-workspace {
+  margin-top: var(--space-8);
+}
+::selection {
+  background: var(--red-100);
+  color: var(--ink-900);
+}
+input {
+  caret-color: var(--red-700);
+}
+.planner-reminder {
+  align-self: start;
+}
+.planner-fields .planner-swap {
+  border: 1px solid var(--line);
+  border-radius: var(--radius-chip);
+  height: var(--touch-target);
+  padding: 0;
+}
+.planner-fields .planner-swap:disabled {
+  background: var(--paper);
+}
+.tracker-toolbar .fleet-strip {
+  margin: 0;
+  width: auto;
+  gap: 0;
+  padding: 0;
+}
+.tracker-toolbar .fleet-strip button:hover {
+  color: var(--red-700);
+}
+.trip-planner > p[role='status'] {
+  padding-block: var(--space-8);
+}
+.planner-search .planner-locate {
+  padding-inline: 0;
+  font-weight: 600;
+}
+.planner-search .planner-origin-hint {
+  font-size: var(--font-caption);
+  line-height: var(--line-caption);
 }
 .planner-origin-hint {
   margin-bottom: var(--space-12);
@@ -264,7 +425,10 @@ summary svg {
   min-width: 0;
 }
 .planner-field label {
-  display: block;
+  display: flex;
+  align-items: center;
+  gap: var(--space-8);
+  font-size: var(--font-caption);
   margin-bottom: var(--space-4);
   font-weight: 600;
 }
@@ -298,7 +462,8 @@ summary svg {
 }
 .trip-option {
   display: grid;
-  gap: var(--space-4);
+  align-content: start;
+  gap: var(--space-8);
   width: 100%;
   flex: 1;
   border: 1px solid var(--line);
@@ -311,8 +476,21 @@ summary svg {
 }
 .trip-option[aria-pressed='true'] {
   border-color: var(--red-600);
-  box-shadow: inset 3px 0 var(--red-600);
   background: var(--paper);
+}
+.pickup-estimate {
+  display: grid;
+  gap: var(--space-4);
+}
+.pickup-estimate strong {
+  font-size: var(--font-h1);
+  line-height: var(--line-h1);
+  letter-spacing: -0.03em;
+  font-variant-numeric: tabular-nums;
+}
+.pickup-estimate span {
+  font-weight: 400;
+  font-size: var(--font-caption);
 }
 .trip-option-heading,
 .trip-option-meta {
@@ -332,6 +510,13 @@ summary svg {
 .trip-estimates {
   display: grid;
   gap: var(--space-4);
+}
+.trip-estimates > :first-child {
+  font-weight: 600;
+}
+.trip-estimates > :nth-child(2) {
+  color: var(--ink-600);
+  font-size: var(--font-caption);
 }
 .planner-reminder {
   display: flex;
@@ -432,10 +617,7 @@ summary svg {
     align-items: end;
   }
   .planner-results {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-  .planner-results > li:first-child {
-    grid-column: 1 / -1;
+    grid-template-columns: repeat(auto-fit, minmax(min(190px, 100%), 1fr));
   }
 }
 .admin-shell {
@@ -977,14 +1159,22 @@ summary svg {
   font-size: var(--font-h2);
   line-height: var(--line-h2);
 }
+.panel-bus-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-8);
+}
 .panel-bus-heading > div {
   display: flex;
   align-items: center;
   gap: var(--space-8);
-  margin-top: var(--space-8);
 }
 .panel-eta {
   padding: var(--space-24) 0;
+  margin-bottom: var(--space-16);
+  border-bottom: 1px solid var(--line);
 }
 .field-label {
   display: block;
@@ -1149,23 +1339,54 @@ summary svg {
 @media (min-width: 600px) {
   .karavali-header {
     padding-inline: var(--space-24);
-    grid-template-columns: minmax(0, 1fr) repeat(3, auto);
+    grid-template-columns: auto minmax(0, 1fr) auto auto;
     column-gap: var(--space-16);
   }
   .dashboard-switch,
   .sim-clock {
     grid-column: auto;
   }
+  .dashboard-switch {
+    justify-self: start;
+  }
+  .planner-top {
+    grid-template-columns: minmax(0, 1.55fr) minmax(220px, 1fr);
+  }
+  .corridor,
+  .trip-planner:has(.planner-top + *) .corridor {
+    border-radius: 0 var(--radius-card) var(--radius-card) 0;
+    padding: var(--space-24);
+    gap: var(--space-16);
+  }
+  .trip-planner:has(.planner-top + *) .corridor {
+    border-bottom-right-radius: 0;
+  }
+  .corridor figcaption {
+    display: grid;
+    justify-content: start;
+  }
+  .corridor strong {
+    font-size: var(--font-h2);
+  }
+  .corridor > svg {
+    height: auto;
+  }
+  .tracker-view {
+    flex: 0 1 auto;
+  }
+  .planner-search {
+    padding: var(--space-24);
+  }
   .passenger-shell {
     padding-inline: var(--space-24);
   }
   .passenger-controls {
-    max-width: 560px;
+    max-width: none;
     width: 100%;
     margin-inline: auto;
   }
   .passenger-workspace {
-    max-width: 560px;
+    max-width: none;
     width: 100%;
     margin-inline: auto;
   }
@@ -1186,12 +1407,14 @@ summary svg {
   .passenger-controls {
     max-width: none;
     display: grid;
-    grid-template-columns: 420px minmax(0, 1fr);
+    grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
     column-gap: var(--space-32);
     padding-top: var(--space-16);
   }
   .direction-control {
     grid-column: 1;
+    justify-content: flex-start;
+    gap: var(--space-12);
   }
   .bus-selector-area {
     grid-column: 2;
@@ -1205,8 +1428,8 @@ summary svg {
   .passenger-workspace {
     max-width: none;
     display: grid;
-    grid-template-columns: 420px minmax(0, 1fr);
-    gap: var(--space-32);
+    grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+    gap: var(--space-24);
     padding-bottom: var(--space-16);
   }
   .fleet-strip {
@@ -1260,6 +1483,29 @@ summary svg {
 .admin-grid h2,
 .admin-grid h3 {
   margin-block: var(--space-12);
+}
+.admin-grid section > h2:first-child {
+  margin-top: 0;
+  padding-bottom: var(--space-12);
+  border-bottom: 1px solid var(--line);
+}
+.admin-grid form > button[type='submit'],
+.admin-grid form > button:not([type]) {
+  background: var(--red-700);
+  color: var(--white);
+  padding-inline: var(--space-16);
+}
+.admin-grid th button {
+  width: 100%;
+  text-align: left;
+  font-weight: 600;
+  border-color: var(--transparent);
+}
+.admin-grid th[aria-sort='ascending'] button::after {
+  content: ' ↑';
+}
+.admin-grid th[aria-sort='descending'] button::after {
+  content: ' ↓';
 }
 .admin-grid button,
 .admin-grid select,
@@ -1455,5 +1701,41 @@ summary svg {
   .completed-segments,
   .bus-panel {
     transition: none;
+  }
+}
+@media (max-height: 440px) and (max-width: 1023px) {
+  .karavali-header,
+  .bus-panel {
+    position: static;
+  }
+  .bus-panel,
+  .bus-panel.is-expanded {
+    height: auto;
+    max-height: none;
+    margin-block: var(--space-16);
+    border-radius: var(--radius-card);
+    box-shadow: none;
+  }
+  .passenger-workspace {
+    padding-bottom: var(--space-16);
+  }
+}
+@media (min-height: 441px) {
+  html {
+    scroll-padding-block-start: calc(
+      var(--banner-height) + var(--header-height) + var(--space-12)
+    );
+  }
+}
+@media (min-height: 441px) and (max-width: 599px) {
+  html {
+    scroll-padding-block-start: calc(
+      var(--banner-height) + 2 * var(--touch-target) + var(--space-16)
+    );
+  }
+}
+@media (min-height: 441px) and (max-width: 1023px) {
+  html {
+    scroll-padding-block-end: calc(var(--collapsed-sheet) + var(--space-12));
   }
 }

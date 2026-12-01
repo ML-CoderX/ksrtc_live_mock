@@ -383,13 +383,58 @@ export default function App() {
           <p className="route-notice">{t('reminderTripChanged')}</p>
         )}
         {!finishedRide && (
-          <PassengerTabs
-            view={view}
-            onViewChange={(next) => {
-              setTileFailure(false);
-              setView(next);
-            }}
-          />
+          <div className="tracker-toolbar">
+            <div className="tracker-view">
+              <h2>{t('busTracker')}</h2>
+              <PassengerTabs
+                view={view}
+                onViewChange={(next) => {
+                  setTileFailure(false);
+                  setView(next);
+                }}
+              />
+            </div>
+            {fleet && (
+              <div
+                className="fleet-strip"
+                role="group"
+                aria-label={t(key ? 'fleetCounts' : 'fleetSummary')}
+              >
+                {['running', 'waiting', 'delayed', 'offline'].map((state) =>
+                  key ? (
+                    <span key={state}>
+                      {t(`fleet${state}`, {
+                        count:
+                          state === 'offline'
+                            ? offlineCount
+                            : fleet.summary[state],
+                      })}
+                    </span>
+                  ) : (
+                    <button
+                      key={state}
+                      aria-pressed={filter === state}
+                      onClick={() =>
+                        setFilter(filter === state ? 'all' : state)
+                      }
+                    >
+                      {t(`fleet${state}`, {
+                        count:
+                          state === 'offline'
+                            ? offlineCount
+                            : fleet.summary[state],
+                      })}
+                    </button>
+                  ),
+                )}
+                {!key && filter !== 'all' && (
+                  <button onClick={() => setFilter('all')}>
+                    {t('showAllBuses')}
+                  </button>
+                )}
+              </div>
+            )}
+          </div>
         )}
         {tileFailure && <p className="route-notice">{t('tilesFailed')}</p>}
         {!key && !ride && (
@@ -453,42 +498,6 @@ export default function App() {
         )}
         {fleet && !finishedRide && (
           <>
-            <div
-              className="fleet-strip"
-              role="group"
-              aria-label={t(key ? 'fleetCounts' : 'fleetSummary')}
-            >
-              {['running', 'waiting', 'delayed', 'offline'].map((state) =>
-                key ? (
-                  <span key={state}>
-                    {t(`fleet${state}`, {
-                      count:
-                        state === 'offline'
-                          ? offlineCount
-                          : fleet.summary[state],
-                    })}
-                  </span>
-                ) : (
-                  <button
-                    key={state}
-                    aria-pressed={filter === state}
-                    onClick={() => setFilter(filter === state ? 'all' : state)}
-                  >
-                    {t(`fleet${state}`, {
-                      count:
-                        state === 'offline'
-                          ? offlineCount
-                          : fleet.summary[state],
-                    })}
-                  </button>
-                ),
-              )}
-              {!key && filter !== 'all' && (
-                <button onClick={() => setFilter('all')}>
-                  {t('showAllBuses')}
-                </button>
-              )}
-            </div>
             <div
               className={`passenger-workspace view-${view}`}
               id="passenger-workspace"
