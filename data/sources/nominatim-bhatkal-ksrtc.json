@@ -1,0 +1,26 @@
+{
+  "fetchedAt": "2026-11-05T12:39:02.219Z",
+  "sourceUrl": "https://nominatim.openstreetmap.org/search?q=KSRTC+Bus+Station+Bhatkal&format=json&countrycodes=in&limit=8&viewbox=74.50%2C14.03%2C74.75%2C13.58&bounded=1&namedetails=1",
+  "results": [
+    {
+      "place_id": 254186564,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 1722528729,
+      "lat": "13.9942260",
+      "lon": "74.5498678",
+      "class": "amenity",
+      "type": "bus_station",
+      "place_rank": 30,
+      "importance": 0.0000458525978484324,
+      "addresstype": "amenity",
+      "name": "KSRTC Bus Station",
+      "display_name": "KSRTC Bus Station, NH66, Kokti, Bhatkal, Bhatkal taluk, Uttara Kannada, Karnataka, 581320, India",
+      "namedetails": {
+        "name": "KSRTC Bus Station",
+        "name:kn": "ಬಸ್ ನಿಲ್ದಾಣ"
+      },
+      "boundingbox": ["13.9941760", "13.9942760", "74.5498178", "74.5499178"]
+    }
+  ]
+}

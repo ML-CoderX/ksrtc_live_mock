@@ -1,0 +1,63 @@
+{
+  "confirmedBy": "user",
+  "confirmedOn": "2026-11-05",
+  "direction": "SOUTHBOUND",
+  "reverseDirection": "Reverse this exact sequence",
+  "stops": [
+    {
+      "id": "bhatkal-ksrtc",
+      "name": "Bhatkal Bus Stand (KSRTC stand)",
+      "query": "KSRTC Bus Station Bhatkal",
+      "match": "bhatkal|ksrtc"
+    },
+    {
+      "id": "purvarga",
+      "name": "Purvarga",
+      "query": "Purvarga Bhatkal",
+      "match": "purvarg|purwarg"
+    },
+    {
+      "id": "shiroor",
+      "name": "Shiroor",
+      "query": "Shiroor bus stand",
+      "match": "shiroor|shirur|siroor|sirur"
+    },
+    {
+      "id": "yedthere",
+      "name": "Yedthere",
+      "query": "Yedthere Byndoor",
+      "match": "yedth|yedte|yedtr|yedtere|yadth|yedt"
+    },
+    {
+      "id": "byndoor",
+      "name": "Byndoor",
+      "query": "Byndoor bus stand",
+      "match": "byndoor|baindur|byndur|baindoor"
+    },
+    {
+      "id": "uppunda",
+      "name": "Uppunda",
+      "query": "Uppunda bus stop",
+      "match": "uppund"
+    },
+    {
+      "id": "maravanthe",
+      "name": "Maravanthe",
+      "query": "Maravanthe bus stop",
+      "match": "maravant|maravanthe"
+    },
+    {
+      "id": "trasi",
+      "name": "Trasi",
+      "query": "Trasi bus stop",
+      "match": "trasi|thrasi"
+    },
+    {
+      "id": "kundapur-ksrtc",
+      "name": "Kundapur Bus Stand (KSRTC stand)",
+      "query": "KSRTC Bus Stand Kundapura",
+      "match": "kundapur|ksrtc"
+    }
+  ],
+  "changeNote": "Final nine-stop list approved by user; coordinates remain auto-selected, provisional."
+}

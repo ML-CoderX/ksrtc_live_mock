@@ -1,0 +1,2502 @@
+{
+  "fetchedAt": "2026-11-05T12:39:01.386Z",
+  "sourceUrl": "https://overpass-api.de/api/interpreter?data=%5Bout%3Ajson%5D%5Btimeout%3A60%5D%3B(nwr%5Bhighway%3Dbus_stop%5D(13.58%2C74.50%2C14.03%2C74.75)%3Bnwr%5Bamenity%3Dbus_station%5D(13.58%2C74.50%2C14.03%2C74.75)%3Bnwr%5Bpublic_transport%3Dplatform%5D(13.58%2C74.50%2C14.03%2C74.75)%3Bnwr%5Bbarrier%3Dtoll_booth%5D(13.58%2C74.50%2C14.03%2C74.75)%3Bnwr%5Bplace%5D(13.58%2C74.50%2C14.03%2C74.75)%3Bnwr%5Bname~%22Purvarg%7CPurwarg%7CSarpan%7CSodigad%7CGorte%7CShiroor%7CShirur%7CKarikal%7CKarnigad%7CYedth%7CYedte%7CByndoor%7CBaindur%7CUppund%7CMaravant%7CTrasi%7CThrasi%22%2Ci%5D(13.58%2C74.50%2C14.03%2C74.75)%3B)%3Bout%20center%20tags%3B",
+  "query": "[out:json][timeout:60];(nwr[highway=bus_stop](13.58,74.50,14.03,74.75);nwr[amenity=bus_station](13.58,74.50,14.03,74.75);nwr[public_transport=platform](13.58,74.50,14.03,74.75);nwr[barrier=toll_booth](13.58,74.50,14.03,74.75);nwr[place](13.58,74.50,14.03,74.75);nwr[name~\"Purvarg|Purwarg|Sarpan|Sodigad|Gorte|Shiroor|Shirur|Karikal|Karnigad|Yedth|Yedte|Byndoor|Baindur|Uppund|Maravant|Trasi|Thrasi\",i](13.58,74.50,14.03,74.75););out center tags;",
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-11-05T12:38:05Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 245623778,
+      "lat": 13.6250993,
+      "lon": 74.6915722,
+      "tags": {
+        "name": "Kundapura",
+        "name:kn": "ಕುಂದಾಪುರ",
+        "name:kn:iso15919": "Kundāpura",
+        "name:ml": "കുന്ദാപൂർ",
+        "name:te": "కుందాపుర",
+        "place": "town",
+        "population": "30000",
+        "postal_code": "576200",
+        "wikidata": "Q721359",
+        "wikimedia_commons": "Category:Kundapura",
+        "wikipedia": "en:Kundapur"
+      }
+    },
+    {
+      "type": "node",
+      "id": 245625219,
+      "lat": 13.8662536,
+      "lon": 74.6270036,
+      "tags": {
+        "alt_name": "Byndoor",
+        "name": "Bainduru",
+        "name:kn": "ಬೈಂದೂರು",
+        "name:ml": "ബൈന്ദൂർ",
+        "place": "town",
+        "postal_code": "576214",
+        "wikidata": "Q3595293",
+        "wikipedia": "en:Byndoor"
+      }
+    },
+    {
+      "type": "node",
+      "id": 245625418,
+      "lat": 13.9131173,
+      "lon": 74.600754,
+      "tags": {
+        "alt_name": "Shiruru",
+        "name": "Shiroor",
+        "name:kn": "ಶಿರೂರು",
+        "name:ml": "ശിരൂർ",
+        "place": "village",
+        "population": "5000",
+        "postal_code": "576228"
+      }
+    },
+    {
+      "type": "node",
+      "id": 245625781,
+      "lat": 13.9873619,
+      "lon": 74.5544089,
+      "tags": {
+        "name": "Bhatkal",
+        "name:en": "Bhatkal",
+        "name:kn": "ಭಟ್ಕಳ",
+        "name:kn:iso15919": "Bhaṭkaḷa",
+        "name:ml": "ഭട്കൽ",
+        "name:ta": "பட்கல்",
+        "name:te": "భట్కల",
+        "place": "town",
+        "population": "32000",
+        "postal_code": "581320",
+        "wikidata": "Q759255",
+        "wikimedia_commons": "Category:Bhatkal",
+        "wikipedia": "en:Bhatkal"
+      }
+    },
+    {
+      "type": "node",
+      "id": 245625876,
+      "lat": 14.0287378,
+      "lon": 74.5278223,
+      "tags": {
+        "name": "Shirali",
+        "name:kn": "ಶಿರಾಲಿ",
+        "name:kn:iso15919": "Śirāli",
+        "name:ml": "ശിരാലി",
+        "place": "village",
+        "postal_code": "581354",
+        "source": "State records and AMS maps"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1722528729,
+      "lat": 13.994226,
+      "lon": 74.5498678,
+      "tags": {
+        "amenity": "bus_station",
+        "is_in": "Bhatkal",
+        "name": "KSRTC Bus Station",
+        "name:kn": "ಬಸ್ ನಿಲ್ದಾಣ"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1990717815,
+      "lat": 13.5886831,
+      "lon": 74.6973331,
+      "tags": {
+        "name": "Koteshwara",
+        "name:kn": "ಕೊಟೇಶ್ವರ",
+        "place": "village"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1990744366,
+      "lat": 13.6774105,
+      "lon": 74.6967307,
+      "tags": {
+        "name": "Hemmadi",
+        "name:kn": "ಹೆಮ್ಮಾಡಿ",
+        "name:kn:iso15919": "Hemmāḍi",
+        "place": "village"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1990744367,
+      "lat": 13.6899769,
+      "lon": 74.6520586,
+      "tags": {
+        "name": "Trasi",
+        "name:kn": "ತ್ರಸಿ",
+        "place": "village"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1993275324,
+      "lat": 13.6239573,
+      "lon": 74.6914972,
+      "tags": {
+        "highway": "bus_stop",
+        "name": "Shastri Circle",
+        "name:kn": "ಶಾಸ್ತ್ರೀ ಸರ್ಕಲ್"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1993275325,
+      "lat": 13.6360236,
+      "lon": 74.6895419,
+      "tags": {
+        "amenity": "bus_station",
+        "bus": "yes",
+        "internet_access": "no",
+        "name": "New Kundapur Bus Terminal",
+        "name:kn": "ಹೊಸ ಬಸ್ ನಿಲ್ದಾಣ",
+        "public_transport": "station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1993275326,
+      "lat": 13.6286357,
+      "lon": 74.690522,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Parijata Circle",
+        "name:kn": "ಪಾರಿಜಾತ ಸರ್ಕಲ್",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1993275327,
+      "lat": 13.6238921,
+      "lon": 74.6917252,
+      "tags": {
+        "highway": "bus_stop",
+        "name": "Shastri Circle",
+        "name:kn": "ಶಾಸ್ತ್ರೀ ಸರ್ಕಲ್"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1993275328,
+      "lat": 13.628781,
+      "lon": 74.6906873,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Parijata Bus Stop",
+        "name:kn": "ಪಾರಿಜಾತ ಬಸ್ ಸ್ಟಾಪ್",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2248906780,
+      "lat": 13.6308299,
+      "lon": 74.7366769,
+      "tags": {
+        "name": "Basruru",
+        "name:kn": "ಬಸ್ರೂರು",
+        "name:kn:iso15919": "Basrūru",
+        "place": "village"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2455964111,
+      "lat": 13.6843298,
+      "lon": 74.7081453,
+      "tags": {
+        "name": "Kalikere",
+        "place": "village"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2455964127,
+      "lat": 13.751005,
+      "lon": 74.7272115,
+      "tags": {
+        "name": "Aluru",
+        "name:kn": "ಆಲೂರು",
+        "place": "village"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2455964589,
+      "lat": 13.6466541,
+      "lon": 74.7327001,
+      "tags": {
+        "name": "Hattiangadi",
+        "name:kn": "ಹಟ್ಟಿಯಂಗಡಿ",
+        "place": "village"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2455974207,
+      "lat": 13.8238246,
+      "lon": 74.7340651,
+      "tags": {
+        "name": "Balaguna",
+        "name:kn": "ಬಾಳಗುಣ",
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2455974211,
+      "lat": 13.8334164,
+      "lon": 74.7361154,
+      "tags": {
+        "name": "Jog Jeddu",
+        "name:kn": "ಜೆಡ್ಡು",
+        "place": "village"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2455974214,
+      "lat": 13.8126478,
+      "lon": 74.6853991,
+      "tags": {
+        "name": "Kalthodu",
+        "name:kn": "ಕಾಲ್ತೋಡು",
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2589910002,
+      "lat": 13.8718003,
+      "lon": 74.6327162,
+      "tags": {
+        "alt_name": "Byndoor",
+        "internet_access": "no",
+        "name": "Mookambika Road Byndoor",
+        "name:hi": "मुकाम्बिका रोड बैन्दूर",
+        "name:kn": "ಬ್ಯಂದೂರ್ ಮೂಕಾಂಬಿಕ ರಸ್ತೆ",
+        "network": "IR",
+        "operator": "KR",
+        "public_transport": "halt",
+        "railway": "halt",
+        "ref": "BYNR",
+        "train": "yes",
+        "wikidata": "Q25573828",
+        "wikipedia": "en:Mookambika Road Byndoor railway station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2789984079,
+      "lat": 13.9145807,
+      "lon": 74.6023824,
+      "tags": {
+        "name": "Grama Panchatayath Office, Shiroor",
+        "name:kn": "ಗ್ರಾಮ ಪಂಚಾಯಿತಿ ಕಾರ್ಯಾಲಯ",
+        "office": "government"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2790027192,
+      "lat": 13.9002246,
+      "lon": 74.6014168,
+      "tags": {
+        "amenity": "school",
+        "name": "Government Model Higher Primary School, Shiroor",
+        "name:kn": "ಸರ್ಕಾರಿ ಮಾದರಿ ಹಿರಿಯ ಪ್ರಾಥಮಿಕ ಶಾಲೆ"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2790030478,
+      "lat": 13.9001543,
+      "lon": 74.5994859,
+      "tags": {
+        "name": "Dasanadi",
+        "name:kn": "ದಸನದಿ",
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2790038796,
+      "lat": 13.8942075,
+      "lon": 74.6042707,
+      "tags": {
+        "name": "Melpankthi",
+        "name:en": "G H P, Melpankthi",
+        "name:kn": "ಮೇಲ್ಪಂಕ್ತಿ",
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2790042921,
+      "lat": 13.9082775,
+      "lon": 74.6066981,
+      "tags": {
+        "amenity": "school",
+        "name": "Government Higher primary School, Shiroor Melpankthi",
+        "name:kn": "ಸರ್ಕಾರಿ ಹಿರಿಯ ಪ್ರಾಥಮಿಕ ಶಾಲೆ"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2790061738,
+      "lat": 13.9159918,
+      "lon": 74.5884484,
+      "tags": {
+        "amenity": "school",
+        "name": "Government Higher Primary School, Shiroor Kalihitlu",
+        "name:kn": "ಸರ್ಕಾರಿ ಹಿರಿಯ ಪ್ರಾಥಮಿಕ ಶಾಲೆ"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2790068272,
+      "lat": 13.9164629,
+      "lon": 74.5891752,
+      "tags": {
+        "name": "Kalihitlu",
+        "name:kn": "ಕಲಿಹಿತ್ಲು",
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2790193300,
+      "lat": 13.9176619,
+      "lon": 74.5933309,
+      "tags": {
+        "name": "Hadavinakone",
+        "name:kn": "ಹಡವಿನಕೊನೆ",
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2790198128,
+      "lat": 13.9256625,
+      "lon": 74.5896618,
+      "tags": {
+        "name": "Kesarakodi",
+        "name:kn": "ಕೆಸರಕೊಡಿ",
+        "name:ml": "കേസരകൊടി",
+        "place": "village"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2790759327,
+      "lat": 13.8734495,
+      "lon": 74.6252188,
+      "tags": {
+        "amenity": "school",
+        "name": "Government Model Higher Primary School, Byndoor, Yedthare",
+        "name:kn": "ಸರ್ಕಾರಿ ಮಾದರಿ ಹಿರಿಯ ಪ್ರಾಥಮಿಕ ಶಾಲೆ"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2790764501,
+      "lat": 13.8635648,
+      "lon": 74.627456,
+      "tags": {
+        "amenity": "school",
+        "name": "Government Hindustani Higher primary School, Byndoor",
+        "name:kn": "ಸರ್ಕಾರಿ ಹಿಂದುಸ್ಥಾನಿ ಹಿರಿಯ ಪ್ರಾಥಮಿಕ ಶಾಲೆ"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2790766757,
+      "lat": 13.851674,
+      "lon": 74.6299987,
+      "tags": {
+        "amenity": "school",
+        "name": "Government Higher Primary School Yedthere, Byndoor",
+        "name:kn": "ಸರ್ಕಾರಿ ಹಿರಿಯ ಪ್ರಾಥಮಿಕ ಶಾಲೆ"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2792578325,
+      "lat": 13.8689602,
+      "lon": 74.6389294,
+      "tags": {
+        "amenity": "school",
+        "name": "Government Higher Primary School, Bada, Byndoor",
+        "name:kn": "ಸರ್ಕಾರಿ ಹಿರಿಯ ಪ್ರಾಥಮಿಕ ಶಾಲೆ"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2792580551,
+      "lat": 13.8559083,
+      "lon": 74.6414185,
+      "tags": {
+        "amenity": "school",
+        "name": "Sri Dharmastala Manjunatheshwara Aided Higher Primary School, Mayyadi, Byndoor",
+        "name:kn": "ಶ್ರೀ ಧರ್ಮಸ್ಥಳ ಮಂಜುನಾಥೇಶ್ವರ ಅನುದಾನಿತ ಹಿರಿಯ ಪ್ರಾಥಮಿಕ ಶಾಲೆ"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2792600826,
+      "lat": 13.9026682,
+      "lon": 74.6802533,
+      "tags": {
+        "amenity": "school",
+        "name": "Government Higher Primary School, Ganganadu, Byndoor",
+        "name:kn": "ಸರ್ಕಾರಿ ಹಿರಿಯ ಪ್ರಾಥಮಿಕ ಶಾಲೆ"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2792899993,
+      "lat": 13.8346738,
+      "lon": 74.6294717,
+      "tags": {
+        "amenity": "school",
+        "name": "Government Higher Primary School, Uppunda",
+        "name:kn": "ಸರ್ಕಾರಿ ಹಿರಿಯ ಪ್ರಾಥಮಿಕ ಶಾಲೆ"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2792907332,
+      "lat": 13.8420439,
+      "lon": 74.6317307,
+      "tags": {
+        "amenity": "school",
+        "name": "Government Lower Primary School, Uppunda",
+        "name:kn": "ಸರ್ಕಾರಿ ಕಿರಿಯ ಪ್ರಾಥಮಿಕ ಶಾಲೆ"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2792912595,
+      "lat": 13.8363979,
+      "lon": 74.6162817,
+      "tags": {
+        "amenity": "school",
+        "name": "Government Lower Primary School, Ammanavaratoplu, Uppunda",
+        "name:kn": "ಸರ್ಕಾರಿ ಕಿರಿಯ ಪ್ರಾಥಮಿಕ ಶಾಲೆ"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2792915372,
+      "lat": 13.8273213,
+      "lon": 74.6185695,
+      "tags": {
+        "amenity": "school",
+        "name": "Government Higher Primary School Madikal, Uppunda",
+        "name:kn": "ಸರ್ಕಾರಿ ಹಿರಿಯ ಪ್ರಾಥಮಿಕ ಶಾಲೆ"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2792918223,
+      "lat": 13.8277719,
+      "lon": 74.6324495,
+      "tags": {
+        "amenity": "college",
+        "name": "Government Junior College, Uppunda",
+        "name:kn": "ಸರ್ಕಾರಿ ಜೂನಿಯರ್ ಕಾಲೇಜು"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2792947626,
+      "lat": 13.8142517,
+      "lon": 74.6355447,
+      "tags": {
+        "name": "Naikanakatte, Kergal",
+        "name:kn": "ನಾಯಕನಕಟ್ಟೆ",
+        "place": "village"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2794717239,
+      "lat": 13.799791,
+      "lon": 74.6578875,
+      "tags": {
+        "name": "Heranjalu",
+        "name:kn": "ಹೇರಂಜಾಲು",
+        "place": "village"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2794734543,
+      "lat": 13.8039187,
+      "lon": 74.6397425,
+      "tags": {
+        "name": "Kambadakone",
+        "name:kn": "ಕಂಬದಕೋಣೆ",
+        "place": "village"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2794792763,
+      "lat": 13.7690671,
+      "lon": 74.6460237,
+      "tags": {
+        "name": "11 Ulluru",
+        "name:kn": "೧೧ನೇ ಉಳ್ಳೂರು",
+        "place": "village"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2794801823,
+      "lat": 13.7717839,
+      "lon": 74.6347606,
+      "tags": {
+        "name": "Kirimanjeshvara",
+        "name:kn": "ಕಿರಿಮಂಜೇಶ್ವರ",
+        "name:kn:iso15919": "Kirimañjēśvara",
+        "place": "village"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2794813683,
+      "lat": 13.753865,
+      "lon": 74.6563399,
+      "tags": {
+        "name": "Arehole Navunda",
+        "name:kn": "ಅರೆಹೊಳೆ ನಾವುಂದ",
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2794817746,
+      "lat": 13.7472121,
+      "lon": 74.6396805,
+      "tags": {
+        "name": "Navunda",
+        "name:kn": "ನಾವುಂದ",
+        "name:kn:iso15919": "Nāvunda",
+        "place": "village"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2794825394,
+      "lat": 13.7258052,
+      "lon": 74.6430764,
+      "tags": {
+        "amenity": "school",
+        "name": "Government Higher Primary School, Maravanthe",
+        "name:kn": "ಸರ್ಕಾರಿ ಹಿರಿಯ ಪ್ರಾಥಮಿಕ ಶಾಲೆ"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2794825397,
+      "lat": 13.7300105,
+      "lon": 74.6447662,
+      "tags": {
+        "name": "Maravante",
+        "name:kn": "ಮರವಂತೆ",
+        "name:kn:iso15919": "Maravante",
+        "place": "village"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2794833551,
+      "lat": 13.7316626,
+      "lon": 74.6480358,
+      "tags": {
+        "amenity": "school",
+        "name": "Nethaji Subhash Chandra Bose Government High School, Maravanthe",
+        "name:kn": "ನೇತಾಜಿ ಸುಭಾಷ್ ಚಂದ್ರ ಬೊಸ್ ಸರ್ಕಾರಿ ಪ್ರೌಡ ಶಾಲೆ"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2794835490,
+      "lat": 13.7325379,
+      "lon": 74.6403781,
+      "tags": {
+        "amenity": "school",
+        "name": "Government Higher Primary School, Karavali, Maravanthe",
+        "name:kn": "ಸರ್ಕಾರಿ ಹಿರಿಯ ಪ್ರಾಥಮಿಕ ಶಾಲೆ"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2794853014,
+      "lat": 13.71144,
+      "lon": 74.6537596,
+      "tags": {
+        "name": "Padukone",
+        "name:kn": "ಪಡುಕೊಣೆ",
+        "place": "village"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2794855645,
+      "lat": 13.7229494,
+      "lon": 74.6704403,
+      "tags": {
+        "name": "Guddeangadi",
+        "name:kn": "ಗುಡ್ಡೆಅಂಗಡಿ",
+        "place": "village"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2795809320,
+      "lat": 13.7065202,
+      "lon": 74.6673079,
+      "tags": {
+        "amenity": "school",
+        "name": "Government Higher Primary School, Movadi, Trasi",
+        "name:kn": "ಸರ್ಕಾರಿ ಹಿರಿಯ ಪ್ರಾಥಮಿಕ ಶಾಲೆ"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2795819043,
+      "lat": 13.6948749,
+      "lon": 74.6506999,
+      "tags": {
+        "amenity": "school",
+        "name": "Kallani Higher Primary School, Trasi",
+        "name:kn": "ಕಲ್ಲಾನಿ ಹಿರಿಯ ಪ್ರಾಥಮಿಕ ಶಾಲೆ"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2795826132,
+      "lat": 13.6893502,
+      "lon": 74.6754487,
+      "tags": {
+        "name": "Mullikatte",
+        "name:kn": "ಮುಳ್ಳಿಕಟ್ಟೆ",
+        "place": "village"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2795844684,
+      "lat": 13.6758156,
+      "lon": 74.6592403,
+      "tags": {
+        "name": "Gujjadi",
+        "name:kn": "ಗುಜ್ಜಡಿ",
+        "place": "village"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2795884410,
+      "lat": 13.6558161,
+      "lon": 74.7093296,
+      "tags": {
+        "name": "Talluru",
+        "name:kn": "ತಲ್ಲೂರು",
+        "place": "village"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3463574001,
+      "lat": 13.9554785,
+      "lon": 74.5778351,
+      "tags": {
+        "name": "Belake",
+        "name:kn": "ಬೆಳಕೆ",
+        "name:kn:iso15919": "Beḷake",
+        "place": "village"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3463574005,
+      "lat": 13.9774687,
+      "lon": 74.6461538,
+      "tags": {
+        "name": "Kekkoda",
+        "name:kn": "ಕೆಕ್ಕೋಡ",
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3463574007,
+      "lat": 13.9732235,
+      "lon": 74.5524274,
+      "tags": {
+        "name": "Mundalli",
+        "name:kn": "ಮುಂಡಳ್ಳಿ",
+        "name:kn:iso15919": "Muṇḍaḷḷi",
+        "place": "village"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3476854731,
+      "lat": 13.934026,
+      "lon": 74.7370871,
+      "tags": {
+        "name": "Karani",
+        "name:kn": "ಕಾರಣಿ",
+        "place": "village"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3476854733,
+      "lat": 13.9940197,
+      "lon": 74.7080307,
+      "tags": {
+        "name": "Kattinakaru",
+        "name:kn": "ಕಟ್ಟಿನಕಾರು",
+        "place": "village"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3824546661,
+      "lat": 13.7088543,
+      "lon": 74.6418646,
+      "tags": {
+        "name": "Maravanthe Beach",
+        "name:kn": "ಮರವಂತೆ ಸಮುದ್ರ ತೀರ",
+        "tourism": "viewpoint",
+        "wikidata": "Q6755087",
+        "wikimedia_commons": "Category:Maravanthe",
+        "wikipedia": "en:Maravanthe"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4035322439,
+      "lat": 13.8461951,
+      "lon": 74.6394256,
+      "tags": {
+        "name": "Bijuru",
+        "name:kn": "ಬಿಜೂರು",
+        "place": "village"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4035322442,
+      "lat": 13.9961161,
+      "lon": 74.5189877,
+      "tags": {
+        "name": "Jali",
+        "name:kn": "ಜಾಲಿ",
+        "place": "village"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4035322443,
+      "lat": 13.9808772,
+      "lon": 74.5275348,
+      "tags": {
+        "name": "Karikallu",
+        "name:kn": "ಕರಿಕಲ್ಲು",
+        "place": "village"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4035322444,
+      "lat": 14.0121865,
+      "lon": 74.6252796,
+      "tags": {
+        "name": "Marukeri",
+        "name:kn": "ಮಾರುಕೇರಿ",
+        "place": "village"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4035322445,
+      "lat": 13.8313398,
+      "lon": 74.6223048,
+      "tags": {
+        "name": "Uppunda",
+        "name:kn": "ಉಪ್ಪುಂದ",
+        "name:kn:iso15919": "Uppunda",
+        "place": "village"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4037149802,
+      "lat": 13.6410047,
+      "lon": 74.7295435,
+      "tags": {
+        "name": "Hattikudru",
+        "name:kn": "ಹಟ್ಟಿಕುದ್ರು",
+        "name:kn:iso15919": "Haṭṭikudru",
+        "place": "locality"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4037149803,
+      "lat": 13.643735,
+      "lon": 74.7006025,
+      "tags": {
+        "name": "Heridakudru",
+        "name:kn": "ಹೇರಿಡಕುದ್ರು",
+        "name:kn:iso15919": "Hēriḍakudru",
+        "place": "locality"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4037149804,
+      "lat": 13.6708405,
+      "lon": 74.6777221,
+      "tags": {
+        "name": "Kannadakudru",
+        "name:kn": "ಕನ್ನಡಕುದ್ರು",
+        "name:kn:iso15919": "Kannaḍakudru",
+        "place": "locality"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4037149805,
+      "lat": 13.6587767,
+      "lon": 74.6908524,
+      "tags": {
+        "name": "Uppinakudru",
+        "name:kn": "ಉಪ್ಪಿನಕುದ್ರು",
+        "name:kn:iso15919": "Uppinakudru",
+        "place": "village"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4040683641,
+      "lat": 13.880616,
+      "lon": 74.6006722,
+      "tags": {
+        "name": "Dombe",
+        "name:kn": "ದೊಂಬೆ",
+        "name:kn:iso15919": "Doṁbe",
+        "place": "village"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4040683642,
+      "lat": 13.7952961,
+      "lon": 74.6806196,
+      "tags": {
+        "name": "Mettinahole",
+        "name:kn": "ಮೆಟ್ಟಿನಹೊಳೆ",
+        "place": "village"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4040683643,
+      "lat": 13.8541582,
+      "lon": 74.6515557,
+      "tags": {
+        "name": "Teggarse",
+        "name:kn": "ತೆಗ್ಗರ್ಸೆ",
+        "name:kn:iso15919": "Teggarse",
+        "place": "village"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4040683644,
+      "lat": 13.8457412,
+      "lon": 74.707385,
+      "tags": {
+        "name": "Yalajit",
+        "name:kn": "ಯಳಜಿತ್",
+        "name:kn:iso15919": "Yaḷajit",
+        "place": "village"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4044338366,
+      "lat": 13.6345338,
+      "lon": 74.7183989,
+      "tags": {
+        "name": "Anagalli",
+        "name:kn": "ಆನಗಳ್ಳಿ",
+        "name:kn:iso15919": "Ānagaḷḷi",
+        "place": "village"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4044338367,
+      "lat": 13.6028393,
+      "lon": 74.6927469,
+      "tags": {
+        "name": "Ankadakatte",
+        "name:kn": "ಅಂಕದಕಟ್ಟೆ",
+        "name:kn:iso15919": "Aṅkadakaṭṭe",
+        "place": "village"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4044338372,
+      "lat": 13.6192978,
+      "lon": 74.6712009,
+      "tags": {
+        "name": "Kodi",
+        "name:kn": "ಕೋಡಿ",
+        "place": "village"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4044338373,
+      "lat": 13.6078203,
+      "lon": 74.7176681,
+      "tags": {
+        "name": "Koni",
+        "name:kn": "ಕೋಣಿ",
+        "place": "village"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4044338374,
+      "lat": 13.6169126,
+      "lon": 74.6935149,
+      "tags": {
+        "name": "Vaderahobali",
+        "name:kn": "ವಡೇರಹೋಬಳಿ",
+        "place": "suburb"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5239591121,
+      "lat": 13.9309723,
+      "lon": 74.5942465,
+      "tags": {
+        "internet_access": "no",
+        "name": "Shiroor",
+        "name:kn": "ಶಿರೂರು",
+        "network": "IR",
+        "operator": "KR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "SHMI",
+        "train": "yes",
+        "wikidata": "Q25573829",
+        "wikipedia": "en:Shiroor railway station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5578939261,
+      "lat": 13.650741,
+      "lon": 74.6686542,
+      "tags": {
+        "name": "Gangolli",
+        "name:kn": "ಗಂಗೊಳ್ಳಿ",
+        "place": "village"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5891481310,
+      "lat": 14.0171698,
+      "lon": 74.5288896,
+      "tags": {
+        "name": "Venkatapura",
+        "name:kn": "ವೆಂಕಟಾಪುರ",
+        "place": "village"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5891481311,
+      "lat": 13.9961836,
+      "lon": 74.5263147,
+      "tags": {
+        "name": "Taggaragoda",
+        "name:kn": "ತಗ್ಗರಗೋಡ",
+        "place": "village"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5891680847,
+      "lat": 14.0135265,
+      "lon": 74.515543,
+      "tags": {
+        "name": "Tenginagundi",
+        "name:kn": "ತೆಂಗಿನಗುಂಡಿ",
+        "place": "village"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6187818298,
+      "lat": 13.9956318,
+      "lon": 74.5450258,
+      "tags": {
+        "name": "Kokti",
+        "name:kn": "ಕೋಕ್ತಿ",
+        "place": "suburb"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6187818300,
+      "lat": 13.9700001,
+      "lon": 74.533385,
+      "tags": {
+        "name": "Mavinakurve",
+        "name:kn": "ಮಾವಿನಕುರ್ವೆ",
+        "place": "village"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6187818301,
+      "lat": 13.9997959,
+      "lon": 74.538331,
+      "tags": {
+        "name": "Rangikatte",
+        "name:kn": "ರಂಗಿಕಟ್ಟೆ",
+        "place": "suburb"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6190470703,
+      "lat": 13.8755381,
+      "lon": 74.6444606,
+      "tags": {
+        "name": "Tondemakki",
+        "name:kn": "ತೊಂಡೆಮಕ್ಕಿ",
+        "place": "village"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6190470704,
+      "lat": 13.8778295,
+      "lon": 74.6298265,
+      "tags": {
+        "name": "Yojana Nagara",
+        "name:kn": "ಯೋಜನಾನಗರ",
+        "place": "suburb"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6190470721,
+      "lat": 13.8634554,
+      "lon": 74.6127355,
+      "tags": {
+        "name": "Paduvari",
+        "name:kn": "ಪಡುವರಿ",
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6190815227,
+      "lat": 13.8286142,
+      "lon": 74.6321923,
+      "tags": {
+        "amenity": "clinic",
+        "name": "Uppunda A Health subcentre",
+        "name:kn": "ಆರೋಗ್ಯ ಉಪಕೇಂದ್ರ",
+        "postal_code": "576232"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6190815228,
+      "lat": 13.8361117,
+      "lon": 74.6195879,
+      "tags": {
+        "amenity": "clinic",
+        "name": "Uppunda B Health Subcentre",
+        "name:kn": "ಆರೋಗ್ಯ ಉಪಕೇಂದ್ರ",
+        "postal_code": "576232"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6199346752,
+      "lat": 13.9212587,
+      "lon": 74.6651459,
+      "tags": {
+        "name": "Nagaramakki",
+        "name:kn": "ನಾಗರಮಕ್ಕಿ",
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6199346764,
+      "lat": 13.8979464,
+      "lon": 74.6453619,
+      "tags": {
+        "name": "Maddodi",
+        "name:kn": "ಮದ್ದೋಡಿ",
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6199348698,
+      "lat": 13.9163056,
+      "lon": 74.6002874,
+      "tags": {
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Shiruru B Health Subcentre",
+        "name:kn": "ಆರೋಗ್ಯ ಉಪಕೇಂದ್ರ",
+        "postal_code": "576228"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6218216650,
+      "lat": 13.8615597,
+      "lon": 74.6736216,
+      "tags": {
+        "name": "Halamberu",
+        "name:kn": "ಹಾಲಂಬೇರು",
+        "place": "village"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6218216651,
+      "lat": 13.8906196,
+      "lon": 74.6315968,
+      "tags": {
+        "name": "Heneberu Paduvari",
+        "name:kn": "ಹೆನಬೇರು ಪಡುವರಿ",
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6218216652,
+      "lat": 13.8900363,
+      "lon": 74.6256208,
+      "tags": {
+        "name": "Paduvari",
+        "name:kn": "ಪಡುವರಿ",
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6218427226,
+      "lat": 13.7921554,
+      "lon": 74.7175348,
+      "tags": {
+        "name": "Bolamballi",
+        "name:kn": "ಬೋಳಂಬಳ್ಳಿ",
+        "place": "village"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6218725351,
+      "lat": 13.7813814,
+      "lon": 74.6550822,
+      "tags": {
+        "name": "Upparahalli",
+        "name:kn": "ಉಪ್ಪರಹಳ್ಳಿ",
+        "place": "village"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6218725352,
+      "lat": 13.6772497,
+      "lon": 74.6491653,
+      "tags": {
+        "name": "Benagere",
+        "name:kn": "ಬೆಣಗೆರೆ",
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6218725353,
+      "lat": 13.6613959,
+      "lon": 74.6607578,
+      "tags": {
+        "name": "Melandi",
+        "name:kn": "ಮೇಲಂಡಿ",
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6219087855,
+      "lat": 13.6829962,
+      "lon": 74.7241974,
+      "tags": {
+        "name:kn": "ಕಟ್ಟೆ ಬೆಲ್ತೂರು",
+        "place": "village"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6224620564,
+      "lat": 13.7045631,
+      "lon": 74.6656394,
+      "tags": {
+        "name": "Movadi",
+        "name:kn": "ಮೋವಾಡಿ",
+        "place": "village"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6224620565,
+      "lat": 13.7406357,
+      "lon": 74.6530437,
+      "tags": {
+        "name": "Badakere",
+        "name:kn": "ಬಡಾಕೆರೆ",
+        "place": "village"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6224620566,
+      "lat": 13.7767757,
+      "lon": 74.6371436,
+      "tags": {
+        "name:kn": "ನಾಗೂರು",
+        "place": "village"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6224620580,
+      "lat": 13.8030539,
+      "lon": 74.6279168,
+      "tags": {
+        "name": "Koderi",
+        "name:kn": "ಕೊಡೇರಿ",
+        "place": "village"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6224621715,
+      "lat": 13.9411792,
+      "lon": 74.6687078,
+      "tags": {
+        "name": "Atyadi",
+        "name:kn": "ಅತ್ಯಾಡಿ",
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6224621716,
+      "lat": 13.9445842,
+      "lon": 74.6522927,
+      "tags": {
+        "name": "Tudalli",
+        "name:kn": "ತೂದಳ್ಳಿ",
+        "place": "village"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6397536898,
+      "lat": 13.8711603,
+      "lon": 74.6259321,
+      "tags": {
+        "amenity": "school",
+        "name": "Higher Primary School Byndoor",
+        "name:kn": "ಹಿರಿಯ ಪ್ರಾಥಮಿಕ ಶಾಲೆ"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6398553874,
+      "lat": 13.8672749,
+      "lon": 74.6264411,
+      "tags": {
+        "amenity": "police",
+        "name": "CPI Office, Byndoor"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6398561009,
+      "lat": 13.8673034,
+      "lon": 74.6268014,
+      "tags": {
+        "amenity": "police",
+        "name": "Byndoor Police Station."
+      }
+    },
+    {
+      "type": "node",
+      "id": 6398561093,
+      "lat": 13.9395899,
+      "lon": 74.5953793,
+      "tags": {
+        "amenity": "post_office",
+        "name": "Shiroor Check Post"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7202876186,
+      "lat": 13.7262924,
+      "lon": 74.6420533,
+      "tags": {
+        "addr:district": "Udupi",
+        "addr:full": "NH 66, Maravanthe",
+        "addr:postcode": "576224",
+        "addr:state": "Karnataka",
+        "addr:subdistrict": "Kundapura",
+        "contact:phone": "08254-255333",
+        "description": "Primary Health Centre",
+        "healthcare": "centre",
+        "name": "Maravanthe PHC",
+        "name:kn": "ಮರವಂತೆ ಪ್ರಾಥಮಿಕ ಆರೋಗ್ಯ ಕೇಂದ್ರ",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7822994904,
+      "lat": 13.9335543,
+      "lon": 74.5966852,
+      "tags": {
+        "barrier": "toll_booth"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7822994993,
+      "lat": 13.9335622,
+      "lon": 74.596433,
+      "tags": {
+        "barrier": "toll_booth"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9470873455,
+      "lat": 13.6919988,
+      "lon": 74.6445581,
+      "tags": {
+        "addr:city": "Kundapura",
+        "addr:street": "Trasi",
+        "leisure": "beach_resort",
+        "name": "Trasi Beach Park",
+        "opening_hours": "Mo-Su 09:00-21:00"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11034167040,
+      "lat": 13.883325,
+      "lon": 74.619466,
+      "tags": {
+        "highway": "bus_stop"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11034167041,
+      "lat": 13.7850444,
+      "lon": 74.6389015,
+      "tags": {
+        "highway": "bus_stop",
+        "name": "Nagiir"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11034195147,
+      "lat": 13.8560809,
+      "lon": 74.6299216,
+      "tags": {
+        "highway": "bus_stop"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11034197496,
+      "lat": 13.7957263,
+      "lon": 74.6409574,
+      "tags": {
+        "highway": "bus_stop"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11034230600,
+      "lat": 13.9068213,
+      "lon": 74.6065044,
+      "tags": {
+        "highway": "bus_stop"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11034230601,
+      "lat": 13.8516979,
+      "lon": 74.6305985,
+      "tags": {
+        "highway": "bus_stop"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11034230602,
+      "lat": 13.7994772,
+      "lon": 74.6389154,
+      "tags": {
+        "highway": "bus_stop"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11034251559,
+      "lat": 13.87574,
+      "lon": 74.6281916,
+      "tags": {
+        "highway": "bus_stop"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11034254375,
+      "lat": 13.9694123,
+      "lon": 74.5742529,
+      "tags": {
+        "highway": "bus_stop"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11034254376,
+      "lat": 13.8033822,
+      "lon": 74.6377439,
+      "tags": {
+        "highway": "bus_stop"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11034254377,
+      "lat": 13.7759548,
+      "lon": 74.6364967,
+      "tags": {
+        "highway": "bus_stop"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11034259140,
+      "lat": 13.7508369,
+      "lon": 74.637751,
+      "tags": {
+        "highway": "bus_stop"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11034266194,
+      "lat": 13.8342518,
+      "lon": 74.6332132,
+      "tags": {
+        "highway": "bus_stop"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11947725786,
+      "lat": 13.5943643,
+      "lon": 74.7298898,
+      "tags": {
+        "addr:district": "Udupi",
+        "name": "Kalavara",
+        "name:kn": "ಕಾಳಾವರ",
+        "place": "village"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11960779632,
+      "lat": 13.6095037,
+      "lon": 74.6928414,
+      "tags": {
+        "addr:district": "udupi",
+        "addr:postcode": "576217",
+        "name": "Hangluru",
+        "name:kn": "ಹಂಗ್ಳೂರು",
+        "place": "village"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12125777386,
+      "lat": 13.7020396,
+      "lon": 74.7048536,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Hakladi Bus Stop",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12184607591,
+      "lat": 13.6839646,
+      "lon": 74.7280221,
+      "tags": {
+        "highway": "bus_stop"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12184621400,
+      "lat": 13.6823765,
+      "lon": 74.7057828,
+      "tags": {
+        "highway": "bus_stop"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12184637559,
+      "lat": 13.6812761,
+      "lon": 74.7182875,
+      "tags": {
+        "highway": "bus_stop"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12184639461,
+      "lat": 13.6555191,
+      "lon": 74.7090221,
+      "tags": {
+        "highway": "bus_stop"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12184639570,
+      "lat": 13.6839638,
+      "lon": 74.7451632,
+      "tags": {
+        "highway": "bus_stop"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12184639998,
+      "lat": 13.7476346,
+      "lon": 74.7234844,
+      "tags": {
+        "highway": "bus_stop"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12184639999,
+      "lat": 13.6328652,
+      "lon": 74.7008196,
+      "tags": {
+        "highway": "bus_stop"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12184640211,
+      "lat": 13.6563073,
+      "lon": 74.7086029,
+      "tags": {
+        "highway": "bus_stop"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12184645024,
+      "lat": 13.6774145,
+      "lon": 74.6990969,
+      "tags": {
+        "highway": "bus_stop"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12184645804,
+      "lat": 13.6772125,
+      "lon": 74.699257,
+      "tags": {
+        "highway": "bus_stop"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12395668797,
+      "lat": 13.7136793,
+      "lon": 74.7397309,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Noojadi bus Stand",
+        "public_transport": "platform",
+        "shelter": "yes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13232391563,
+      "lat": 13.7520752,
+      "lon": 74.7340497,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Saraswati Shaale Bus Stop",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "way",
+      "id": 19854056,
+      "center": {
+        "lat": 13.6848074,
+        "lon": 74.6362325
+      },
+      "tags": {
+        "natural": "coastline",
+        "place": "islet",
+        "source": "PGS"
+      }
+    },
+    {
+      "type": "way",
+      "id": 19854060,
+      "center": {
+        "lat": 13.6585882,
+        "lon": 74.6523597
+      },
+      "tags": {
+        "natural": "coastline",
+        "place": "islet",
+        "source": "PGS"
+      }
+    },
+    {
+      "type": "way",
+      "id": 19854061,
+      "center": {
+        "lat": 13.6421059,
+        "lon": 74.7195297
+      },
+      "tags": {
+        "place": "islet"
+      }
+    },
+    {
+      "type": "way",
+      "id": 19854069,
+      "center": {
+        "lat": 13.6912742,
+        "lon": 74.7003869
+      },
+      "tags": {
+        "place": "islet",
+        "source": "PGS"
+      }
+    },
+    {
+      "type": "way",
+      "id": 19854077,
+      "center": {
+        "lat": 13.6433623,
+        "lon": 74.685165
+      },
+      "tags": {
+        "name:kn": "ಬಬ್ಬುಕುದ್ರು",
+        "place": "islet"
+      }
+    },
+    {
+      "type": "way",
+      "id": 19854078,
+      "center": {
+        "lat": 13.6573568,
+        "lon": 74.6521951
+      },
+      "tags": {
+        "natural": "coastline",
+        "place": "islet",
+        "source": "PGS"
+      }
+    },
+    {
+      "type": "way",
+      "id": 19854082,
+      "center": {
+        "lat": 13.7774256,
+        "lon": 74.6276392
+      },
+      "tags": {
+        "natural": "coastline",
+        "place": "islet",
+        "source": "PGS"
+      }
+    },
+    {
+      "type": "way",
+      "id": 19854085,
+      "center": {
+        "lat": 13.6707271,
+        "lon": 74.6773619
+      },
+      "tags": {
+        "name": "Kannadakudru",
+        "name:kn": "ಕನ್ನಡಕುದ್ರು",
+        "place": "islet"
+      }
+    },
+    {
+      "type": "way",
+      "id": 19854090,
+      "center": {
+        "lat": 13.6392815,
+        "lon": 74.7165366
+      },
+      "tags": {
+        "place": "islet"
+      }
+    },
+    {
+      "type": "way",
+      "id": 19854093,
+      "center": {
+        "lat": 13.6435143,
+        "lon": 74.7142353
+      },
+      "tags": {
+        "place": "islet"
+      }
+    },
+    {
+      "type": "way",
+      "id": 19854116,
+      "center": {
+        "lat": 13.6357002,
+        "lon": 74.7258219
+      },
+      "tags": {
+        "place": "islet"
+      }
+    },
+    {
+      "type": "way",
+      "id": 19854118,
+      "center": {
+        "lat": 13.6406208,
+        "lon": 74.7128197
+      },
+      "tags": {
+        "place": "islet"
+      }
+    },
+    {
+      "type": "way",
+      "id": 19854125,
+      "center": {
+        "lat": 13.6472997,
+        "lon": 74.6945056
+      },
+      "tags": {
+        "place": "islet"
+      }
+    },
+    {
+      "type": "way",
+      "id": 19854132,
+      "center": {
+        "lat": 13.6397678,
+        "lon": 74.7076587
+      },
+      "tags": {
+        "place": "islet"
+      }
+    },
+    {
+      "type": "way",
+      "id": 19854133,
+      "center": {
+        "lat": 13.6465339,
+        "lon": 74.6932183
+      },
+      "tags": {
+        "place": "islet",
+        "source": "PGS"
+      }
+    },
+    {
+      "type": "way",
+      "id": 19854135,
+      "center": {
+        "lat": 13.6356507,
+        "lon": 74.7293056
+      },
+      "tags": {
+        "place": "islet"
+      }
+    },
+    {
+      "type": "way",
+      "id": 19854136,
+      "center": {
+        "lat": 13.6453667,
+        "lon": 74.6931644
+      },
+      "tags": {
+        "place": "islet",
+        "source": "PGS"
+      }
+    },
+    {
+      "type": "way",
+      "id": 19854138,
+      "center": {
+        "lat": 13.6370223,
+        "lon": 74.7362662
+      },
+      "tags": {
+        "place": "islet",
+        "source": "PGS"
+      }
+    },
+    {
+      "type": "way",
+      "id": 19854145,
+      "center": {
+        "lat": 13.6359425,
+        "lon": 74.7283548
+      },
+      "tags": {
+        "place": "islet"
+      }
+    },
+    {
+      "type": "way",
+      "id": 19854147,
+      "center": {
+        "lat": 13.6403849,
+        "lon": 74.7108468
+      },
+      "tags": {
+        "place": "islet"
+      }
+    },
+    {
+      "type": "way",
+      "id": 19854148,
+      "center": {
+        "lat": 13.6360701,
+        "lon": 74.7228642
+      },
+      "tags": {
+        "place": "islet"
+      }
+    },
+    {
+      "type": "way",
+      "id": 19854152,
+      "center": {
+        "lat": 13.8897786,
+        "lon": 74.581235
+      },
+      "tags": {
+        "natural": "coastline",
+        "place": "islet",
+        "source": "PGS"
+      }
+    },
+    {
+      "type": "way",
+      "id": 19854153,
+      "center": {
+        "lat": 13.650001,
+        "lon": 74.6973103
+      },
+      "tags": {
+        "place": "islet"
+      }
+    },
+    {
+      "type": "way",
+      "id": 19854154,
+      "center": {
+        "lat": 13.6416267,
+        "lon": 74.717617
+      },
+      "tags": {
+        "place": "islet"
+      }
+    },
+    {
+      "type": "way",
+      "id": 19854159,
+      "center": {
+        "lat": 13.6500408,
+        "lon": 74.6997444
+      },
+      "tags": {
+        "place": "islet"
+      }
+    },
+    {
+      "type": "way",
+      "id": 19854160,
+      "center": {
+        "lat": 13.6412579,
+        "lon": 74.7315756
+      },
+      "tags": {
+        "name:kn": "ಹಟ್ಟಿಕುದ್ರು",
+        "place": "island"
+      }
+    },
+    {
+      "type": "way",
+      "id": 19854164,
+      "center": {
+        "lat": 13.6517444,
+        "lon": 74.7002591
+      },
+      "tags": {
+        "place": "islet"
+      }
+    },
+    {
+      "type": "way",
+      "id": 19854171,
+      "center": {
+        "lat": 13.6452117,
+        "lon": 74.7403283
+      },
+      "tags": {
+        "place": "islet",
+        "source": "PGS"
+      }
+    },
+    {
+      "type": "way",
+      "id": 19854187,
+      "center": {
+        "lat": 13.6439684,
+        "lon": 74.7023722
+      },
+      "tags": {
+        "name": "Herikudru",
+        "name:kn": "ಹೇರಿಕುದ್ರು",
+        "place": "islet"
+      }
+    },
+    {
+      "type": "way",
+      "id": 19854188,
+      "center": {
+        "lat": 13.6596299,
+        "lon": 74.6900174
+      },
+      "tags": {
+        "name": "Uppinakudru",
+        "name:kn": "ಉಪ್ಪಿನಕುದ್ರು",
+        "place": "island"
+      }
+    },
+    {
+      "type": "way",
+      "id": 19854361,
+      "center": {
+        "lat": 14.0234879,
+        "lon": 74.520575
+      },
+      "tags": {
+        "place": "islet"
+      }
+    },
+    {
+      "type": "way",
+      "id": 45078229,
+      "center": {
+        "lat": 13.8545071,
+        "lon": 74.6407366
+      },
+      "tags": {
+        "bridge": "yes",
+        "electrified": "contact_line",
+        "frequency": "50",
+        "gauge": "1676",
+        "layer": "1",
+        "name": "Uppunda Bridge",
+        "name:kn": "ಉಪ್ಪುಂದ ಸೇತುವೆ",
+        "passenger_lines": "1",
+        "railway": "rail",
+        "source": "GPS",
+        "usage": "main",
+        "voltage": "25000"
+      }
+    },
+    {
+      "type": "way",
+      "id": 154968177,
+      "center": {
+        "lat": 13.8310436,
+        "lon": 74.7341871
+      },
+      "tags": {
+        "highway": "trunk",
+        "lanes": "2",
+        "name": "Byndoor-Kollur Road",
+        "name:kn": "ಬೈಂದೂರು ಕೊಲ್ಲೂರು ರಸ್ತೆ",
+        "ref": "NH766C",
+        "surface": "asphalt"
+      }
+    },
+    {
+      "type": "way",
+      "id": 160215574,
+      "center": {
+        "lat": 13.6331529,
+        "lon": 74.6775383
+      },
+      "tags": {
+        "place": "islet"
+      }
+    },
+    {
+      "type": "way",
+      "id": 188446896,
+      "center": {
+        "lat": 13.6269549,
+        "lon": 74.6953395
+      },
+      "tags": {
+        "amenity": "bus_station",
+        "name": "KSRTC Bus Station",
+        "name:kn": "ಕ.ರಾ.ರ.ಸಾ.ನಿ. ಬಸ್ ನಿಲ್ದಾಣ"
+      }
+    },
+    {
+      "type": "way",
+      "id": 237914412,
+      "center": {
+        "lat": 14.0255127,
+        "lon": 74.5189346
+      },
+      "tags": {
+        "place": "islet"
+      }
+    },
+    {
+      "type": "way",
+      "id": 247958964,
+      "center": {
+        "lat": 13.8838567,
+        "lon": 74.6224275
+      },
+      "tags": {
+        "electrified": "contact_line",
+        "frequency": "50",
+        "gauge": "1676",
+        "layer": "-1",
+        "name": "T91 : Byndoor Tunnel",
+        "name:kn": "ಬೈಂದೂರು ಸುರಂಗ",
+        "passenger_lines": "1",
+        "railway": "rail",
+        "source": "GPS",
+        "tunnel": "yes",
+        "usage": "main",
+        "voltage": "25000"
+      }
+    },
+    {
+      "type": "way",
+      "id": 274235793,
+      "center": {
+        "lat": 13.9181281,
+        "lon": 74.6001896
+      },
+      "tags": {
+        "amenity": "college",
+        "name": "Samyuktha Pre University College Shiroor",
+        "name:kn": "ಸಮ್ಯುಕ್ತ ಪದವಿ ಪೂರ್ವ ಕಾಲೇಜು"
+      }
+    },
+    {
+      "type": "way",
+      "id": 274256597,
+      "center": {
+        "lat": 13.9174278,
+        "lon": 74.5947201
+      },
+      "tags": {
+        "amenity": "school",
+        "name": "Government Higher Primary School, Shiroor Hadavinakone",
+        "name:kn": "ಸರ್ಕಾರಿ ಹಿರಿಯ ಪ್ರಾಥಮಿಕ ಶಾಲೆ, ಹಡವಿನಕೊನೆ"
+      }
+    },
+    {
+      "type": "way",
+      "id": 274256889,
+      "center": {
+        "lat": 13.9230161,
+        "lon": 74.5899525
+      },
+      "tags": {
+        "amenity": "school",
+        "name": "Government Higher Primary School Kesarakodi, Shiroor",
+        "name:kn": "ಸರ್ಕಾರಿ ಹಿರಿಯ ಪ್ರಾಥಮಿಕ ಶಾಲೆ, ಕೆಸರಕೊಡಿ"
+      }
+    },
+    {
+      "type": "way",
+      "id": 662180158,
+      "center": {
+        "lat": 13.8711432,
+        "lon": 74.6259058
+      },
+      "tags": {
+        "amenity": "college",
+        "name": "Government Junior college, Byndoor",
+        "name:kn": "ಸರ್ಕಾರಿ ಜೂನಿಯರ್ ಕಾಲೇಜು, ಬೈಂದೂರು"
+      }
+    },
+    {
+      "type": "way",
+      "id": 662180159,
+      "center": {
+        "lat": 13.8711562,
+        "lon": 74.6265851
+      },
+      "tags": {
+        "addr:district": "Udupi",
+        "addr:full": "Baindur",
+        "addr:location": "Baindoor",
+        "addr:state": "Karnataka",
+        "addr:subdistrict": "Kundapura",
+        "description": "Community Health Centre",
+        "healthcare": "centre",
+        "name": "CHC, Baindur",
+        "name:kn": "ಬೈಂದೂರು ಸಮುದಾಯ ಆರೋಗ್ಯ ಕೇಂದ್ರ",
+        "postal_code": "576214",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "way",
+      "id": 662180160,
+      "center": {
+        "lat": 13.9144852,
+        "lon": 74.6027617
+      },
+      "tags": {
+        "addr:district": "Udupi",
+        "addr:full": "NH 66, Armane Haklu, Shiroor",
+        "addr:state": "Karnataka",
+        "addr:subdistrict": "Kundapura",
+        "contact:phone": "08254-253502",
+        "description": "Primary Health Centre",
+        "healthcare": "centre",
+        "name": "PHC, Shiroor",
+        "name:kn": "ಶಿರೂರು ಪ್ರಾಥಮಿಕ ಆರೋಗ್ಯ ಕೇಂದ್ರ",
+        "postal_code": "576124",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "way",
+      "id": 802910592,
+      "center": {
+        "lat": 13.8525628,
+        "lon": 74.6502753
+      },
+      "tags": {
+        "highway": "trunk",
+        "lanes": "2",
+        "name": "Byndoor-Kollur Road",
+        "name:kn": "ಬೈಂದೂರು ಕೊಲ್ಲೂರು ರಸ್ತೆ",
+        "ref": "NH766C",
+        "surface": "asphalt"
+      }
+    },
+    {
+      "type": "way",
+      "id": 802910593,
+      "center": {
+        "lat": 13.8484001,
+        "lon": 74.6709969
+      },
+      "tags": {
+        "bridge": "yes",
+        "highway": "trunk",
+        "lanes": "2",
+        "layer": "1",
+        "name": "Byndoor-Kollur Road",
+        "name:kn": "ಬೈಂದೂರು ಕೊಲ್ಲೂರು ರಸ್ತೆ",
+        "ref": "NH766C",
+        "surface": "asphalt"
+      }
+    },
+    {
+      "type": "way",
+      "id": 802926965,
+      "center": {
+        "lat": 13.9113488,
+        "lon": 74.5946093
+      },
+      "tags": {
+        "place": "islet"
+      }
+    },
+    {
+      "type": "way",
+      "id": 912556628,
+      "center": {
+        "lat": 13.9883549,
+        "lon": 74.5664546
+      },
+      "tags": {
+        "name": "Bhatkal",
+        "public_transport": "platform",
+        "railway": "platform",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 912556629,
+      "center": {
+        "lat": 13.9881697,
+        "lon": 74.5663011
+      },
+      "tags": {
+        "name": "Bhatkal",
+        "public_transport": "platform",
+        "railway": "platform",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1154320464,
+      "center": {
+        "lat": 13.9060308,
+        "lon": 74.5901953
+      },
+      "tags": {
+        "alt_name": "Shiruru Beach",
+        "name": "Shiroor Beach",
+        "natural": "beach"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1447938738,
+      "center": {
+        "lat": 13.7299322,
+        "lon": 74.7143122
+      },
+      "tags": {
+        "name": "NaduBettu Check Dam 16",
+        "place": "nadubettu",
+        "waterway": "dam"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1468629749,
+      "center": {
+        "lat": 13.8730287,
+        "lon": 74.6318596
+      },
+      "tags": {
+        "alt_name": "Byndoor",
+        "name": "Mookambika Road Byndoor",
+        "name:hi": "मुकाम्बिका रोड बैन्दूर",
+        "name:kn": "ಬ್ಯಂದೂರ್ ಮೂಕಾಂಬಿಕ ರಸ್ತೆ",
+        "public_transport": "platform",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1492685037,
+      "center": {
+        "lat": 13.6130915,
+        "lon": 74.7287857
+      },
+      "tags": {
+        "name": "Kundapura",
+        "name:hi": "कुन्दापुरा",
+        "name:kn": "ಕುಂದಾಪುರ",
+        "public_transport": "platform",
+        "railway": "platform",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1492685041,
+      "center": {
+        "lat": 13.6133468,
+        "lon": 74.7289804
+      },
+      "tags": {
+        "name": "Kundapura",
+        "name:hi": "कुन्दापुरा",
+        "name:kn": "ಕುಂದಾಪುರ",
+        "public_transport": "platform",
+        "railway": "platform",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 9328390,
+      "center": {
+        "lat": 7.0249083,
+        "lon": 76.1439242
+      },
+      "tags": {
+        "alt_name:en": "Lakshadweep Sea",
+        "alt_name:eo": "Lakŝadiva Maro",
+        "alt_name:fa": "دریای لاکشادویپ",
+        "boundary": "place",
+        "gns:dsg": "SEA",
+        "gns:uni": "-2149841",
+        "name": "Laccadive Sea",
+        "name:ar": "بحر لكديف",
+        "name:az-Arab": "لاکادیو دنیزی",
+        "name:azb": "لاکادیو دنیزی",
+        "name:be": "Лакадыўскае мора",
+        "name:bg": "Лакадивско море",
+        "name:ca": "Mar de les Lacadives",
+        "name:cs": "Lakadivské moře",
+        "name:de": "Lakkadivensee",
+        "name:en": "Laccadive Sea",
+        "name:eo": "Lakediva Maro",
+        "name:es": "Mar de Laquedivas",
+        "name:eu": "Lakadiveetako itsasoa",
+        "name:fa": "دریای لاکادیو",
+        "name:fi": "Lakkadiivienmeri",
+        "name:fr": "Mer des Laquedives",
+        "name:hr": "Lakadivsko more",
+        "name:hu": "Laccadive-tenger",
+        "name:hy": "Լաքադիվա ծով",
+        "name:ia": "Mar del Laccadivas",
+        "name:kk": "Лаккадив теңізі",
+        "name:kk-Arab": "لاككادىيۆ تەڭىزى",
+        "name:kn": "ಲಕ್ಷದ್ವೀಪ ಸಾಗರ",
+        "name:ko": "래카다이브 해",
+        "name:ks": "بحیرہ لاکادیو",
+        "name:lt": "Lakadyvų jūra",
+        "name:mk": "Лакадивско Море",
+        "name:ml": "ലക്ഷദ്വീപ കടല്",
+        "name:nl": "Laccadivenzee",
+        "name:no": "Lakkadivhavet",
+        "name:pa": "ਲਕਸ਼ਦੀਪ ਸਮੁੰਦਰ",
+        "name:pl": "Morze Lakkadiwskie",
+        "name:pt": "Mar das Laquedivas",
+        "name:ru": "Лаккадивское море",
+        "name:sk": "Lakadivské more",
+        "name:sr": "Лакадивско море",
+        "name:ta": "இலட்சத்தீவுக் கடல்",
+        "name:uk": "Лаккадівське море",
+        "name:ur": "بحیرہ لاکادیو",
+        "name:zh": "拉克代夫海",
+        "place": "sea",
+        "source": "GNS",
+        "type": "boundary",
+        "wikidata": "Q544914",
+        "wikipedia": "pa:ਲਕਸ਼ਦੀਪ ਸਮੁੰਦਰ",
+        "wikipedia:ta": "இலட்சத்தீவுக் கடல்",
+        "wikipedia:ur": "بحیرہ لاکادیو"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 14934531,
+      "center": {
+        "lat": 13.8390773,
+        "lon": 74.7685328
+      },
+      "tags": {
+        "admin_level": "6",
+        "boundary": "administrative",
+        "name": "Bainduru taluku",
+        "name:kn": "ಬೈಂದೂರು ತಾಲೂಕು",
+        "ref:LGD:subdistrict": "7066",
+        "type": "boundary",
+        "wikidata": "Q123257446"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 17999635,
+      "center": {
+        "lat": 13.7015029,
+        "lon": 74.6608222
+      },
+      "tags": {
+        "admin_level": "9",
+        "boundary": "administrative",
+        "name": "Thrasi",
+        "type": "boundary"
+      }
+    }
+  ]
+}

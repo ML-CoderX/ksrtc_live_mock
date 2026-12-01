@@ -1,0 +1,1959 @@
+{
+  "fetchedAt": "2026-11-05T12:41:19.830Z",
+  "sourceUrl": "https://overpass-api.de/api/interpreter?data=%5Bout%3Ajson%5D%5Btimeout%3A60%5D%3Bnwr%5Bname%5D(13.84%2C74.53%2C14.00%2C74.65)%3Bout%20center%20tags%3B",
+  "query": "[out:json][timeout:60];nwr[name](13.84,74.53,14.00,74.65);out center tags;",
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-11-05T12:40:09Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+    {
+      "type": "node",
+      "id": 245625219,
+      "lat": 13.8662536,
+      "lon": 74.6270036,
+      "tags": {
+        "alt_name": "Byndoor",
+        "name": "Bainduru",
+        "name:kn": "ಬೈಂದೂರು",
+        "name:ml": "ബൈന്ദൂർ",
+        "place": "town",
+        "postal_code": "576214",
+        "wikidata": "Q3595293",
+        "wikipedia": "en:Byndoor"
+      }
+    },
+    {
+      "type": "node",
+      "id": 245625418,
+      "lat": 13.9131173,
+      "lon": 74.600754,
+      "tags": {
+        "alt_name": "Shiruru",
+        "name": "Shiroor",
+        "name:kn": "ಶಿರೂರು",
+        "name:ml": "ശിരൂർ",
+        "place": "village",
+        "population": "5000",
+        "postal_code": "576228"
+      }
+    },
+    {
+      "type": "node",
+      "id": 245625781,
+      "lat": 13.9873619,
+      "lon": 74.5544089,
+      "tags": {
+        "name": "Bhatkal",
+        "name:en": "Bhatkal",
+        "name:kn": "ಭಟ್ಕಳ",
+        "name:kn:iso15919": "Bhaṭkaḷa",
+        "name:ml": "ഭട്കൽ",
+        "name:ta": "பட்கல்",
+        "name:te": "భట్కల",
+        "place": "town",
+        "population": "32000",
+        "postal_code": "581320",
+        "wikidata": "Q759255",
+        "wikimedia_commons": "Category:Bhatkal",
+        "wikipedia": "en:Bhatkal"
+      }
+    },
+    {
+      "type": "node",
+      "id": 571579127,
+      "lat": 13.9893566,
+      "lon": 74.5656301,
+      "tags": {
+        "internet_access": "no",
+        "name": "Bhatkal",
+        "name:hi": "भटकल",
+        "name:kn": "ಭಟ್ಕಳ",
+        "network": "IR",
+        "operator": "KR",
+        "platforms": "2",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "BTJL",
+        "train": "yes",
+        "wikidata": "Q25549324",
+        "wikipedia": "en:Bhatkal railway station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1709841585,
+      "lat": 13.9972679,
+      "lon": 74.5575274,
+      "tags": {
+        "amenity": "college",
+        "is_in": "Bhatkal",
+        "name": "Anjuman Engineering College",
+        "name:kn": "ಅಂಜುಮನ್ ಇಂಜಿನಿಯರಿಂಗ್ ಕಾಲೇಜು"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1710901872,
+      "lat": 13.9955804,
+      "lon": 74.5565464,
+      "tags": {
+        "name": "Anjuman Engineering College Hostel",
+        "name:kn": "ಅಂಜುಮನ್ ಇಂಜಿನಿಯರಿಂಗ್ ಕಾಲೇಜು ವಸತಿನಿಲಯ",
+        "tourism": "hostel"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1722528728,
+      "lat": 13.9938552,
+      "lon": 74.5502137,
+      "tags": {
+        "amenity": "place_of_worship",
+        "name": "Noor Masjid",
+        "name:kn": "ನೂರ್ ಮಸೀದಿ",
+        "religion": "muslim"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1722528729,
+      "lat": 13.994226,
+      "lon": 74.5498678,
+      "tags": {
+        "amenity": "bus_station",
+        "is_in": "Bhatkal",
+        "name": "KSRTC Bus Station",
+        "name:kn": "ಬಸ್ ನಿಲ್ದಾಣ"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1724884651,
+      "lat": 13.9936232,
+      "lon": 74.5541934,
+      "tags": {
+        "name": "UGC Staff Hostel - AEC",
+        "name:kn": "ಯುಜಿಸಿ ಸಿಬ್ಬಂದಿ ವಸತಿನಿಲಯ - ಎಇಸಿ",
+        "tourism": "hostel"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1724884716,
+      "lat": 13.9959537,
+      "lon": 74.555074,
+      "tags": {
+        "amenity": "college",
+        "name": "Anjuman Degree and PG Centre",
+        "name:kn": "ಅಂಜುಮನ್ ಪದವಿ ಕಾಲೇಜು"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1724886352,
+      "lat": 13.9976131,
+      "lon": 74.5575228,
+      "tags": {
+        "amenity": "library",
+        "name": "AEC reference room",
+        "name:kn": "ಎಇಸಿ ಪರಾಮರ್ಶೆ ಕೋಣೆ"
+      }
+    },
+    {
+      "type": "node",
+      "id": 1724886750,
+      "lat": 13.9968057,
+      "lon": 74.5577131,
+      "tags": {
+        "amenity": "research_institute",
+        "name": "AEC CS LAB",
+        "name:kn": "ಎಇಸಿ ಸಿಎಸ್ ಪ್ರಯೋಗಾಲಯ"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2589910002,
+      "lat": 13.8718003,
+      "lon": 74.6327162,
+      "tags": {
+        "alt_name": "Byndoor",
+        "internet_access": "no",
+        "name": "Mookambika Road Byndoor",
+        "name:hi": "मुकाम्बिका रोड बैन्दूर",
+        "name:kn": "ಬ್ಯಂದೂರ್ ಮೂಕಾಂಬಿಕ ರಸ್ತೆ",
+        "network": "IR",
+        "operator": "KR",
+        "public_transport": "halt",
+        "railway": "halt",
+        "ref": "BYNR",
+        "train": "yes",
+        "wikidata": "Q25573828",
+        "wikipedia": "en:Mookambika Road Byndoor railway station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2789984079,
+      "lat": 13.9145807,
+      "lon": 74.6023824,
+      "tags": {
+        "name": "Grama Panchatayath Office, Shiroor",
+        "name:kn": "ಗ್ರಾಮ ಪಂಚಾಯಿತಿ ಕಾರ್ಯಾಲಯ",
+        "office": "government"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2790027192,
+      "lat": 13.9002246,
+      "lon": 74.6014168,
+      "tags": {
+        "amenity": "school",
+        "name": "Government Model Higher Primary School, Shiroor",
+        "name:kn": "ಸರ್ಕಾರಿ ಮಾದರಿ ಹಿರಿಯ ಪ್ರಾಥಮಿಕ ಶಾಲೆ"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2790030478,
+      "lat": 13.9001543,
+      "lon": 74.5994859,
+      "tags": {
+        "name": "Dasanadi",
+        "name:kn": "ದಸನದಿ",
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2790038796,
+      "lat": 13.8942075,
+      "lon": 74.6042707,
+      "tags": {
+        "name": "Melpankthi",
+        "name:en": "G H P, Melpankthi",
+        "name:kn": "ಮೇಲ್ಪಂಕ್ತಿ",
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2790042921,
+      "lat": 13.9082775,
+      "lon": 74.6066981,
+      "tags": {
+        "amenity": "school",
+        "name": "Government Higher primary School, Shiroor Melpankthi",
+        "name:kn": "ಸರ್ಕಾರಿ ಹಿರಿಯ ಪ್ರಾಥಮಿಕ ಶಾಲೆ"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2790061738,
+      "lat": 13.9159918,
+      "lon": 74.5884484,
+      "tags": {
+        "amenity": "school",
+        "name": "Government Higher Primary School, Shiroor Kalihitlu",
+        "name:kn": "ಸರ್ಕಾರಿ ಹಿರಿಯ ಪ್ರಾಥಮಿಕ ಶಾಲೆ"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2790068272,
+      "lat": 13.9164629,
+      "lon": 74.5891752,
+      "tags": {
+        "name": "Kalihitlu",
+        "name:kn": "ಕಲಿಹಿತ್ಲು",
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2790193300,
+      "lat": 13.9176619,
+      "lon": 74.5933309,
+      "tags": {
+        "name": "Hadavinakone",
+        "name:kn": "ಹಡವಿನಕೊನೆ",
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2790198128,
+      "lat": 13.9256625,
+      "lon": 74.5896618,
+      "tags": {
+        "name": "Kesarakodi",
+        "name:kn": "ಕೆಸರಕೊಡಿ",
+        "name:ml": "കേസരകൊടി",
+        "place": "village"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2790271605,
+      "lat": 13.8883567,
+      "lon": 74.6247494,
+      "tags": {
+        "amenity": "school",
+        "name": "Government Lower Primary School Henaberu Paduvri",
+        "name:kn": "ಸರ್ಕಾರಿ ಕಿರಿಯ ಪ್ರಾಥಮಿಕ ಶಾಲೆ"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2790273073,
+      "lat": 13.8816778,
+      "lon": 74.6029245,
+      "tags": {
+        "amenity": "school",
+        "name": "Government Higher Primary School, Dombe, Paduvari",
+        "name:kn": "ಸರ್ಕಾರಿ ಹಿರಿಯ ಪ್ರಾಥಮಿಕ ಶಾಲೆ"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2790297012,
+      "lat": 13.8627653,
+      "lon": 74.6195942,
+      "tags": {
+        "amenity": "school",
+        "name": "Holicross Higher Primary School, Paduvary",
+        "name:kn": "ಹೊಲಿಕ್ರಾಸ್ ಹಿರಿಯ ಪ್ರಾಥಮಿಕ ಶಾಲೆ"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2790731653,
+      "lat": 13.8457155,
+      "lon": 74.6135568,
+      "tags": {
+        "amenity": "school",
+        "name": "Government Higher Primary School, Tharapathi",
+        "name:kn": "ಸರ್ಕಾರಿ ಹಿರಿಯ ಪ್ರಾಥಮಿಕ ಶಾಲೆ"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2790748964,
+      "lat": 13.9279232,
+      "lon": 74.6140876,
+      "tags": {
+        "amenity": "school",
+        "name": "Government Higher Primary School, Alandur",
+        "name:kn": "ಸರ್ಕಾರಿ ಹಿರಿಯ ಪ್ರಾಥಮಿಕ ಶಾಲೆ"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2790759327,
+      "lat": 13.8734495,
+      "lon": 74.6252188,
+      "tags": {
+        "amenity": "school",
+        "name": "Government Model Higher Primary School, Byndoor, Yedthare",
+        "name:kn": "ಸರ್ಕಾರಿ ಮಾದರಿ ಹಿರಿಯ ಪ್ರಾಥಮಿಕ ಶಾಲೆ"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2790764501,
+      "lat": 13.8635648,
+      "lon": 74.627456,
+      "tags": {
+        "amenity": "school",
+        "name": "Government Hindustani Higher primary School, Byndoor",
+        "name:kn": "ಸರ್ಕಾರಿ ಹಿಂದುಸ್ಥಾನಿ ಹಿರಿಯ ಪ್ರಾಥಮಿಕ ಶಾಲೆ"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2790766757,
+      "lat": 13.851674,
+      "lon": 74.6299987,
+      "tags": {
+        "amenity": "school",
+        "name": "Government Higher Primary School Yedthere, Byndoor",
+        "name:kn": "ಸರ್ಕಾರಿ ಹಿರಿಯ ಪ್ರಾಥಮಿಕ ಶಾಲೆ"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2792578325,
+      "lat": 13.8689602,
+      "lon": 74.6389294,
+      "tags": {
+        "amenity": "school",
+        "name": "Government Higher Primary School, Bada, Byndoor",
+        "name:kn": "ಸರ್ಕಾರಿ ಹಿರಿಯ ಪ್ರಾಥಮಿಕ ಶಾಲೆ"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2792580551,
+      "lat": 13.8559083,
+      "lon": 74.6414185,
+      "tags": {
+        "amenity": "school",
+        "name": "Sri Dharmastala Manjunatheshwara Aided Higher Primary School, Mayyadi, Byndoor",
+        "name:kn": "ಶ್ರೀ ಧರ್ಮಸ್ಥಳ ಮಂಜುನಾಥೇಶ್ವರ ಅನುದಾನಿತ ಹಿರಿಯ ಪ್ರಾಥಮಿಕ ಶಾಲೆ"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2792896691,
+      "lat": 13.8423643,
+      "lon": 74.6395413,
+      "tags": {
+        "amenity": "school",
+        "name": "Government High School, Bijuru",
+        "name:kn": "ಸರ್ಕಾರಿ ಪ್ರೌಡ ಶಾಲೆ"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2792897187,
+      "lat": 13.8422055,
+      "lon": 74.6391899,
+      "tags": {
+        "amenity": "school",
+        "name": "Government Higher Primary School, Bijuru",
+        "name:kn": "ಸರ್ಕಾರಿ ಹಿರಿಯ ಪ್ರಾಥಮಿಕ ಶಾಲೆ"
+      }
+    },
+    {
+      "type": "node",
+      "id": 2792907332,
+      "lat": 13.8420439,
+      "lon": 74.6317307,
+      "tags": {
+        "amenity": "school",
+        "name": "Government Lower Primary School, Uppunda",
+        "name:kn": "ಸರ್ಕಾರಿ ಕಿರಿಯ ಪ್ರಾಥಮಿಕ ಶಾಲೆ"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3463574001,
+      "lat": 13.9554785,
+      "lon": 74.5778351,
+      "tags": {
+        "name": "Belake",
+        "name:kn": "ಬೆಳಕೆ",
+        "name:kn:iso15919": "Beḷake",
+        "place": "village"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3463574005,
+      "lat": 13.9774687,
+      "lon": 74.6461538,
+      "tags": {
+        "name": "Kekkoda",
+        "name:kn": "ಕೆಕ್ಕೋಡ",
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "node",
+      "id": 3463574007,
+      "lat": 13.9732235,
+      "lon": 74.5524274,
+      "tags": {
+        "name": "Mundalli",
+        "name:kn": "ಮುಂಡಳ್ಳಿ",
+        "name:kn:iso15919": "Muṇḍaḷḷi",
+        "place": "village"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4035322439,
+      "lat": 13.8461951,
+      "lon": 74.6394256,
+      "tags": {
+        "name": "Bijuru",
+        "name:kn": "ಬಿಜೂರು",
+        "place": "village"
+      }
+    },
+    {
+      "type": "node",
+      "id": 4040683641,
+      "lat": 13.880616,
+      "lon": 74.6006722,
+      "tags": {
+        "name": "Dombe",
+        "name:kn": "ದೊಂಬೆ",
+        "name:kn:iso15919": "Doṁbe",
+        "place": "village"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5239586024,
+      "lat": 13.995621,
+      "lon": 74.5502581,
+      "tags": {
+        "addr:postcode": "581320",
+        "addr:street": "Shamsuddin Circle, Opposite Govt Bus Stand",
+        "internet_access": "wlan",
+        "name": "Hotel Kola paradise",
+        "opening_hours": "24/7",
+        "tourism": "motel"
+      }
+    },
+    {
+      "type": "node",
+      "id": 5239591121,
+      "lat": 13.9309723,
+      "lon": 74.5942465,
+      "tags": {
+        "internet_access": "no",
+        "name": "Shiroor",
+        "name:kn": "ಶಿರೂರು",
+        "network": "IR",
+        "operator": "KR",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "SHMI",
+        "train": "yes",
+        "wikidata": "Q25573829",
+        "wikipedia": "en:Shiroor railway station"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6187818298,
+      "lat": 13.9956318,
+      "lon": 74.5450258,
+      "tags": {
+        "name": "Kokti",
+        "name:kn": "ಕೋಕ್ತಿ",
+        "place": "suburb"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6187818300,
+      "lat": 13.9700001,
+      "lon": 74.533385,
+      "tags": {
+        "name": "Mavinakurve",
+        "name:kn": "ಮಾವಿನಕುರ್ವೆ",
+        "place": "village"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6187818301,
+      "lat": 13.9997959,
+      "lon": 74.538331,
+      "tags": {
+        "name": "Rangikatte",
+        "name:kn": "ರಂಗಿಕಟ್ಟೆ",
+        "place": "suburb"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6188291314,
+      "lat": 13.9687,
+      "lon": 74.5339,
+      "tags": {
+        "addr:street": "Near Mavinkurve Grama Panchayath",
+        "amenity": "clinic",
+        "name": "Mavinkurve Health Subcentre",
+        "postal_code": "581320"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6188291315,
+      "lat": 13.9564104,
+      "lon": 74.5797825,
+      "tags": {
+        "addr:district": "Uttara Kannada",
+        "addr:full": "Near Syndicate Bank, Belke, Behind Grama Panchayath",
+        "addr:landmark": "Near Syndicate Bank",
+        "addr:location": "Belke",
+        "addr:postcode": "581320",
+        "addr:state": "Karnataka",
+        "addr:street": "Behind Grama Panchayath Karyalaya",
+        "addr:subdistrict": "Bhatkal",
+        "amenity": "hospital",
+        "contact:phone": "08385-279133",
+        "name": "Government Hospital, Belke",
+        "name:kn": "ಬೆಳಕೆ ಪ್ರಾಥಮಿಕ ಆರೋಗ್ಯ ಕೇಂದ್ರ",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6188291316,
+      "lat": 13.956813,
+      "lon": 74.5801148,
+      "tags": {
+        "addr:landmark": "Near Grama Panchayat Building",
+        "addr:location": "Belke",
+        "amenity": "clinic",
+        "name": "Belke Health subcentre",
+        "name:kn": "ಬೆಳಕೆ ಆರೋಗ್ಯ ಉಪಕೇಂದ್ರ",
+        "postal_code": "581320"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6188608672,
+      "lat": 13.9714356,
+      "lon": 74.5532307,
+      "tags": {
+        "addr:location": "Bhatkal",
+        "amenity": "clinic",
+        "name": "Mundalli Health Subcentre",
+        "name:kn": "ಮುಂಡಳ್ಳಿ ಆರೋಗ್ಯ ಉಪಕೇಂದ್ರ",
+        "postal_code": "581320"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6190470703,
+      "lat": 13.8755381,
+      "lon": 74.6444606,
+      "tags": {
+        "name": "Tondemakki",
+        "name:kn": "ತೊಂಡೆಮಕ್ಕಿ",
+        "place": "village"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6190470704,
+      "lat": 13.8778295,
+      "lon": 74.6298265,
+      "tags": {
+        "name": "Yojana Nagara",
+        "name:kn": "ಯೋಜನಾನಗರ",
+        "place": "suburb"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6190470721,
+      "lat": 13.8634554,
+      "lon": 74.6127355,
+      "tags": {
+        "name": "Paduvari",
+        "name:kn": "ಪಡುವರಿ",
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6190470722,
+      "lat": 13.975958,
+      "lon": 74.5673847,
+      "tags": {
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Health Subcentre",
+        "name:kn": "ಆರೋಗ್ಯ ಉಪಕೇಂದ್ರ",
+        "postal_code": "581320"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6199346764,
+      "lat": 13.8979464,
+      "lon": 74.6453619,
+      "tags": {
+        "name": "Maddodi",
+        "name:kn": "ಮದ್ದೋಡಿ",
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6199348698,
+      "lat": 13.9163056,
+      "lon": 74.6002874,
+      "tags": {
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Shiruru B Health Subcentre",
+        "name:kn": "ಆರೋಗ್ಯ ಉಪಕೇಂದ್ರ",
+        "postal_code": "576228"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6199348699,
+      "lat": 13.9147852,
+      "lon": 74.6029052,
+      "tags": {
+        "amenity": "clinic",
+        "healthcare": "clinic",
+        "name": "Health Subcentre",
+        "name:kn": "ಆರೋಗ್ಯ ಉಪಕೇಂದ್ರ",
+        "postal_code": "576228"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6218216651,
+      "lat": 13.8906196,
+      "lon": 74.6315968,
+      "tags": {
+        "name": "Heneberu Paduvari",
+        "name:kn": "ಹೆನಬೇರು ಪಡುವರಿ",
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6218216652,
+      "lat": 13.8900363,
+      "lon": 74.6256208,
+      "tags": {
+        "name": "Paduvari",
+        "name:kn": "ಪಡುವರಿ",
+        "place": "hamlet"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6218217656,
+      "lat": 13.9991713,
+      "lon": 74.5555186,
+      "tags": {
+        "amenity": "college",
+        "name": "Anjuman IM and CA",
+        "name:kn": "ಅಂಜುಮನ್ ಕಾಲೇಜು",
+        "note": "what is IM and CA?"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6397536898,
+      "lat": 13.8711603,
+      "lon": 74.6259321,
+      "tags": {
+        "amenity": "school",
+        "name": "Higher Primary School Byndoor",
+        "name:kn": "ಹಿರಿಯ ಪ್ರಾಥಮಿಕ ಶಾಲೆ"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6397537688,
+      "lat": 13.9001083,
+      "lon": 74.6011359,
+      "tags": {
+        "amenity": "school",
+        "name": "Anganavadi Centre, Dasanadi",
+        "name:kn": "ಅಂಗನವಾಡಿ"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6398553874,
+      "lat": 13.8672749,
+      "lon": 74.6264411,
+      "tags": {
+        "amenity": "police",
+        "name": "CPI Office, Byndoor"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6398561009,
+      "lat": 13.8673034,
+      "lon": 74.6268014,
+      "tags": {
+        "amenity": "police",
+        "name": "Byndoor Police Station."
+      }
+    },
+    {
+      "type": "node",
+      "id": 6398561092,
+      "lat": 13.9315886,
+      "lon": 74.595723,
+      "tags": {
+        "amenity": "school",
+        "name": "Government Higher Primary school, Bappanabylu",
+        "name:kn": "ಸರ್ಕಾರಿ ಹಿರಿಯ ಪ್ರಾಥಮಿಕ ಶಾಲೆ"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6398561093,
+      "lat": 13.9395899,
+      "lon": 74.5953793,
+      "tags": {
+        "amenity": "post_office",
+        "name": "Shiroor Check Post"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6411719986,
+      "lat": 13.8725172,
+      "lon": 74.6051256,
+      "tags": {
+        "name": "Vathinane Sun Set View Point",
+        "tourism": "attraction"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6411752685,
+      "lat": 13.8711284,
+      "lon": 74.6051363,
+      "tags": {
+        "name": "Someshwara. Beach",
+        "tourism": "attraction"
+      }
+    },
+    {
+      "type": "node",
+      "id": 6422184485,
+      "lat": 13.8764634,
+      "lon": 74.6034603,
+      "tags": {
+        "name": "Sai Vishram Resort",
+        "tourism": "attraction"
+      }
+    },
+    {
+      "type": "node",
+      "id": 7762441177,
+      "lat": 13.9851749,
+      "lon": 74.5547197,
+      "tags": {
+        "addr:city": "Bhatkal",
+        "addr:housenumber": "ICON Designer Boutique",
+        "addr:postcode": "581320",
+        "addr:street": "Sultan Street",
+        "clothes": "women;men;suits;fashion;wedding;children",
+        "name": "ICON Designer Boutique",
+        "opening_hours": "Mo-Su 10:00-21:30",
+        "operator": "Naseh Mohtesham",
+        "payment:cash": "yes",
+        "payment:contactless": "yes",
+        "shop": "clothes"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8007733599,
+      "lat": 13.9985113,
+      "lon": 74.5380458,
+      "tags": {
+        "addr:street": "Jali Road",
+        "amenity": "cafe",
+        "description": "Best Shakes in Town!",
+        "name": "Cafe Downtown",
+        "opening_hours": "Mo-Th, Sa, Su 11:00-00:00; Fr 05:00-00:00",
+        "phone": "9148741437",
+        "website": "https://g.page/cafeDT2020"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8171395217,
+      "lat": 13.9988027,
+      "lon": 74.5376113,
+      "tags": {
+        "addr:postcode": "581320",
+        "addr:street": "Jali Road",
+        "amenity": "cafe",
+        "cuisine": "burger;cake;chicken;coffee_shop;diner;donut;ice_cream",
+        "email": "cafedowntown2020@gmail.com",
+        "internet_access": "wlan",
+        "name": "Cafe Downtown",
+        "opening_hours": "Sa-Th 11:00-00:00; Fr 05:00-00:00",
+        "phone": "+919148741437",
+        "website": "https://g.page/cafeDT2020"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8187960556,
+      "lat": 13.997804,
+      "lon": 74.540169,
+      "tags": {
+        "addr:full": "Education Trust, Sagar State Highway, Devinagar, Bhatkal, Karnataka",
+        "addr:state": "Karnataka",
+        "amenity": "bank",
+        "name": "Axis Bank",
+        "name:kn": "ಆಕ್ಸಿಸ್ ಬ್ಯಾಂಕ್"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8187960558,
+      "lat": 13.9977991,
+      "lon": 74.547074,
+      "tags": {
+        "addr:full": "Kargedde, Rangikatte, Karnataka",
+        "addr:state": "karnataka",
+        "amenity": "bank",
+        "name": "Union Bank of India",
+        "name:kn": "ಯೂನಿಯನ್ ಬ್ಯಾಂಕ್"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8187960570,
+      "lat": 13.9890599,
+      "lon": 74.5657064,
+      "tags": {
+        "addr:full": "Kola Towers, main road, Nh-17 Bhatkal, Belalkanda, Bhatkal, Karnataka",
+        "addr:state": "karnataka",
+        "amenity": "bank",
+        "atm": "yes",
+        "branch": "Bhatkal",
+        "name": "ICICI Bank"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8188054799,
+      "lat": 13.9850722,
+      "lon": 74.5551354,
+      "tags": {
+        "addr:full": "Sultan St, Soosgadi, Bhatkal, Karnataka",
+        "addr:state": "Karnataka",
+        "amenity": "restaurant",
+        "name": "Mamu Chicken Bhatkal"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8196826024,
+      "lat": 13.9631174,
+      "lon": 74.5766833,
+      "tags": {
+        "addr:full": "Bhatkal, Karnataka",
+        "addr:state": "Karnataka",
+        "name": "Sree Mahasati Store And Tea Hotel",
+        "tourism": "hotel"
+      }
+    },
+    {
+      "type": "node",
+      "id": 8196835372,
+      "lat": 13.96354,
+      "lon": 74.540506,
+      "tags": {
+        "addr:full": "Nastar مسجد الفلاح، نستار, Nastar Beach, Mundalli, Bhatkal, Karnataka",
+        "addr:state": "Karnataka",
+        "amenity": "place_of_worship",
+        "name": "Masjid Alfalah",
+        "religion": "muslim"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11003121086,
+      "lat": 13.9197317,
+      "lon": 74.6001226,
+      "tags": {
+        "amenity": "bank",
+        "brand": "Bank of Baroda",
+        "brand:wikidata": "Q2003797",
+        "name": "Bank of Baroda",
+        "name:kn": "ಬ್ಯಾಂಕ್ ಆಫ್ ಬರೋಡ"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11003121237,
+      "lat": 13.9114004,
+      "lon": 74.6027654,
+      "tags": {
+        "amenity": "place_of_worship",
+        "name": "Pete Shri Venkataramana Temple",
+        "religion": "hindu"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11034195146,
+      "lat": 13.9398467,
+      "lon": 74.595848,
+      "tags": {
+        "amenity": "police",
+        "name": "Udupi checkpost"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11034196975,
+      "lat": 13.8992452,
+      "lon": 74.6147097,
+      "tags": {
+        "amenity": "fuel",
+        "brand": "Indian Oil",
+        "brand:wikidata": "Q1289348",
+        "name": "Indian Oil",
+        "name:kn": "ಇಂಡಿಯನ್ ಆಯಿಲ್"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11034229595,
+      "lat": 13.8731702,
+      "lon": 74.6288572,
+      "tags": {
+        "amenity": "fuel",
+        "brand": "Indian Oil",
+        "brand:wikidata": "Q1289348",
+        "name": "Indian Oil"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11034245252,
+      "lat": 13.9118249,
+      "lon": 74.6031586,
+      "tags": {
+        "amenity": "fuel",
+        "brand": "Indian Oil",
+        "brand:wikidata": "Q1289348",
+        "name": "Indian Oil",
+        "name:kn": "ಇಂಡಿಯನ್ ಆಯಿಲ್"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11034250479,
+      "lat": 13.9169706,
+      "lon": 74.6012803,
+      "tags": {
+        "amenity": "bank",
+        "brand": "Karnataka Bank",
+        "brand:wikidata": "Q2042632",
+        "name": "Karnataka Bank",
+        "name:kn": "ಕರ್ನಾಟಕ ಬ್ಯಾಂಕ್"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11034261222,
+      "lat": 13.9903265,
+      "lon": 74.5612368,
+      "tags": {
+        "name": "Bharatgas",
+        "shop": "gas"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11034261586,
+      "lat": 13.9922581,
+      "lon": 74.5588612,
+      "tags": {
+        "amenity": "fuel",
+        "name": "Indian Oil",
+        "name:kn": "ಇಂಡಿಯನ್ ಆಯಿಲ್"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11034262191,
+      "lat": 13.9061204,
+      "lon": 74.607553,
+      "tags": {
+        "amenity": "place_of_worship",
+        "name": "Mosque"
+      }
+    },
+    {
+      "type": "way",
+      "id": 45078229,
+      "center": {
+        "lat": 13.8545071,
+        "lon": 74.6407366
+      },
+      "tags": {
+        "bridge": "yes",
+        "electrified": "contact_line",
+        "frequency": "50",
+        "gauge": "1676",
+        "layer": "1",
+        "name": "Uppunda Bridge",
+        "name:kn": "ಉಪ್ಪುಂದ ಸೇತುವೆ",
+        "passenger_lines": "1",
+        "railway": "rail",
+        "source": "GPS",
+        "usage": "main",
+        "voltage": "25000"
+      }
+    },
+    {
+      "type": "way",
+      "id": 158979832,
+      "center": {
+        "lat": 13.9944581,
+        "lon": 74.552894
+      },
+      "tags": {
+        "highway": "tertiary",
+        "maxspeed": "50",
+        "name": "Anjumanbad"
+      }
+    },
+    {
+      "type": "way",
+      "id": 237841340,
+      "center": {
+        "lat": 13.9965619,
+        "lon": 74.5560482
+      },
+      "tags": {
+        "highway": "residential",
+        "maxspeed": "50",
+        "motor_vehicle": "yes",
+        "name": "Anjumanbad"
+      }
+    },
+    {
+      "type": "way",
+      "id": 237936746,
+      "center": {
+        "lat": 13.9988464,
+        "lon": 74.5585681
+      },
+      "tags": {
+        "electrified": "contact_line",
+        "frequency": "50",
+        "gauge": "1676",
+        "layer": "-1",
+        "name": "T90 : Bhatkal Tunnel",
+        "name:kn": "ಭಟ್ಕಳ ರೈಲ್ವೇ ಸುರಂಗ",
+        "passenger_lines": "1",
+        "railway": "rail",
+        "source": "GPS",
+        "tunnel": "yes",
+        "usage": "main",
+        "voltage": "25000"
+      }
+    },
+    {
+      "type": "way",
+      "id": 237947111,
+      "center": {
+        "lat": 13.955667,
+        "lon": 74.6589257
+      },
+      "tags": {
+        "name": "Sankadagundi",
+        "name:kn": "ಸಂಕದಗುಂಡಿ",
+        "waterway": "river"
+      }
+    },
+    {
+      "type": "way",
+      "id": 237947931,
+      "center": {
+        "lat": 13.9131955,
+        "lon": 74.5971332
+      },
+      "tags": {
+        "name": "Kumbarahole",
+        "name:kn": "ಕುಂಬಾರಹೊಳೆ",
+        "waterway": "river"
+      }
+    },
+    {
+      "type": "way",
+      "id": 247958964,
+      "center": {
+        "lat": 13.8838567,
+        "lon": 74.6224275
+      },
+      "tags": {
+        "electrified": "contact_line",
+        "frequency": "50",
+        "gauge": "1676",
+        "layer": "-1",
+        "name": "T91 : Byndoor Tunnel",
+        "name:kn": "ಬೈಂದೂರು ಸುರಂಗ",
+        "passenger_lines": "1",
+        "railway": "rail",
+        "source": "GPS",
+        "tunnel": "yes",
+        "usage": "main",
+        "voltage": "25000"
+      }
+    },
+    {
+      "type": "way",
+      "id": 252996830,
+      "center": {
+        "lat": 13.8504132,
+        "lon": 74.6333194
+      },
+      "tags": {
+        "name": "Sumanavati",
+        "name:kn": "ಸುಮನಾವತಿ",
+        "waterway": "river"
+      }
+    },
+    {
+      "type": "way",
+      "id": 274235793,
+      "center": {
+        "lat": 13.9181281,
+        "lon": 74.6001896
+      },
+      "tags": {
+        "amenity": "college",
+        "name": "Samyuktha Pre University College Shiroor",
+        "name:kn": "ಸಮ್ಯುಕ್ತ ಪದವಿ ಪೂರ್ವ ಕಾಲೇಜು"
+      }
+    },
+    {
+      "type": "way",
+      "id": 274256597,
+      "center": {
+        "lat": 13.9174278,
+        "lon": 74.5947201
+      },
+      "tags": {
+        "amenity": "school",
+        "name": "Government Higher Primary School, Shiroor Hadavinakone",
+        "name:kn": "ಸರ್ಕಾರಿ ಹಿರಿಯ ಪ್ರಾಥಮಿಕ ಶಾಲೆ, ಹಡವಿನಕೊನೆ"
+      }
+    },
+    {
+      "type": "way",
+      "id": 274256889,
+      "center": {
+        "lat": 13.9230161,
+        "lon": 74.5899525
+      },
+      "tags": {
+        "amenity": "school",
+        "name": "Government Higher Primary School Kesarakodi, Shiroor",
+        "name:kn": "ಸರ್ಕಾರಿ ಹಿರಿಯ ಪ್ರಾಥಮಿಕ ಶಾಲೆ, ಕೆಸರಕೊಡಿ"
+      }
+    },
+    {
+      "type": "way",
+      "id": 339524437,
+      "center": {
+        "lat": 13.993833,
+        "lon": 74.5502063
+      },
+      "tags": {
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "name": "Noor Masjid",
+        "name:kn": "ನೂರ್ ಮಸ್ಜಿದ್",
+        "religion": "muslim"
+      }
+    },
+    {
+      "type": "way",
+      "id": 401063854,
+      "center": {
+        "lat": 13.9942846,
+        "lon": 74.5434196
+      },
+      "tags": {
+        "landuse": "reservoir",
+        "name": "Kokti Kere",
+        "name:kn": "ಕೋಕ್ತಿ ಕೆರೆ"
+      }
+    },
+    {
+      "type": "way",
+      "id": 401283051,
+      "center": {
+        "lat": 13.9152311,
+        "lon": 74.6206825
+      },
+      "tags": {
+        "name": "Kumbarahole",
+        "name:kn": "ಕುಂಬಾರಹೊಳೆ",
+        "waterway": "river"
+      }
+    },
+    {
+      "type": "way",
+      "id": 401283052,
+      "center": {
+        "lat": 13.932601,
+        "lon": 74.6081158
+      },
+      "tags": {
+        "name": "Sankadagundi",
+        "name:kn": "ಸಂಕದಗುಂಡಿ",
+        "waterway": "river"
+      }
+    },
+    {
+      "type": "way",
+      "id": 401993640,
+      "center": {
+        "lat": 13.9881936,
+        "lon": 74.5988105
+      },
+      "tags": {
+        "name": "Bhatkala river",
+        "name:kn": "ಭಟ್ಕಳ ನದಿ",
+        "waterway": "river"
+      }
+    },
+    {
+      "type": "way",
+      "id": 662180151,
+      "center": {
+        "lat": 13.8975569,
+        "lon": 74.6460206
+      },
+      "tags": {
+        "amenity": "school",
+        "name": "Government Higher Primary School, Maddodi",
+        "name:kn": "ಸರ್ಕಾರಿ ಹಿರಿಯ ಪ್ರಾಥಮಿಕ ಶಾಲೆ, ಮದ್ದೋಡಿ"
+      }
+    },
+    {
+      "type": "way",
+      "id": 662180158,
+      "center": {
+        "lat": 13.8711432,
+        "lon": 74.6259058
+      },
+      "tags": {
+        "amenity": "college",
+        "name": "Government Junior college, Byndoor",
+        "name:kn": "ಸರ್ಕಾರಿ ಜೂನಿಯರ್ ಕಾಲೇಜು, ಬೈಂದೂರು"
+      }
+    },
+    {
+      "type": "way",
+      "id": 662180159,
+      "center": {
+        "lat": 13.8711562,
+        "lon": 74.6265851
+      },
+      "tags": {
+        "addr:district": "Udupi",
+        "addr:full": "Baindur",
+        "addr:location": "Baindoor",
+        "addr:state": "Karnataka",
+        "addr:subdistrict": "Kundapura",
+        "description": "Community Health Centre",
+        "healthcare": "centre",
+        "name": "CHC, Baindur",
+        "name:kn": "ಬೈಂದೂರು ಸಮುದಾಯ ಆರೋಗ್ಯ ಕೇಂದ್ರ",
+        "postal_code": "576214",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "way",
+      "id": 662180160,
+      "center": {
+        "lat": 13.9144852,
+        "lon": 74.6027617
+      },
+      "tags": {
+        "addr:district": "Udupi",
+        "addr:full": "NH 66, Armane Haklu, Shiroor",
+        "addr:state": "Karnataka",
+        "addr:subdistrict": "Kundapura",
+        "contact:phone": "08254-253502",
+        "description": "Primary Health Centre",
+        "healthcare": "centre",
+        "name": "PHC, Shiroor",
+        "name:kn": "ಶಿರೂರು ಪ್ರಾಥಮಿಕ ಆರೋಗ್ಯ ಕೇಂದ್ರ",
+        "postal_code": "576124",
+        "source": "OpenGovernmentData"
+      }
+    },
+    {
+      "type": "way",
+      "id": 802910592,
+      "center": {
+        "lat": 13.8525628,
+        "lon": 74.6502753
+      },
+      "tags": {
+        "highway": "trunk",
+        "lanes": "2",
+        "name": "Byndoor-Kollur Road",
+        "name:kn": "ಬೈಂದೂರು ಕೊಲ್ಲೂರು ರಸ್ತೆ",
+        "ref": "NH766C",
+        "surface": "asphalt"
+      }
+    },
+    {
+      "type": "way",
+      "id": 807429516,
+      "center": {
+        "lat": 13.9751749,
+        "lon": 74.5460644
+      },
+      "tags": {
+        "name": "Bhatkala river",
+        "name:kn": "ಭಟ್ಕಳ ನದಿ",
+        "waterway": "river"
+      }
+    },
+    {
+      "type": "way",
+      "id": 807429520,
+      "center": {
+        "lat": 13.9811276,
+        "lon": 74.563202
+      },
+      "tags": {
+        "name": "Bhatkala river",
+        "name:kn": "ಭಟ್ಕಳ ನದಿ",
+        "waterway": "river"
+      }
+    },
+    {
+      "type": "way",
+      "id": 807429521,
+      "center": {
+        "lat": 13.9830574,
+        "lon": 74.5688723
+      },
+      "tags": {
+        "layer": "-1",
+        "name": "Bhatkala river",
+        "name:kn": "ಭಟ್ಕಳ ನದಿ",
+        "tunnel": "culvert",
+        "waterway": "river"
+      }
+    },
+    {
+      "type": "way",
+      "id": 912556628,
+      "center": {
+        "lat": 13.9883549,
+        "lon": 74.5664546
+      },
+      "tags": {
+        "name": "Bhatkal",
+        "public_transport": "platform",
+        "railway": "platform",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 912556629,
+      "center": {
+        "lat": 13.9881697,
+        "lon": 74.5663011
+      },
+      "tags": {
+        "name": "Bhatkal",
+        "public_transport": "platform",
+        "railway": "platform",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1154320464,
+      "center": {
+        "lat": 13.9060308,
+        "lon": 74.5901953
+      },
+      "tags": {
+        "alt_name": "Shiruru Beach",
+        "name": "Shiroor Beach",
+        "natural": "beach"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1362778396,
+      "center": {
+        "lat": 13.9853304,
+        "lon": 74.5437124
+      },
+      "tags": {
+        "highway": "residential",
+        "name": "Azad street A Block"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1362778399,
+      "center": {
+        "lat": 13.9856594,
+        "lon": 74.5455679
+      },
+      "tags": {
+        "highway": "unclassified",
+        "name": "national road",
+        "surface": "asphalt"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1387934415,
+      "center": {
+        "lat": 13.8535506,
+        "lon": 74.6304461
+      },
+      "tags": {
+        "amenity": "fuel",
+        "name": "Bharat Petroleum",
+        "name:kn": "ಭಾರತ್ ಪೆಟ್ರೋಲಿಯಂ"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1468629749,
+      "center": {
+        "lat": 13.8730287,
+        "lon": 74.6318596
+      },
+      "tags": {
+        "alt_name": "Byndoor",
+        "name": "Mookambika Road Byndoor",
+        "name:hi": "मुकाम्बिका रोड बैन्दूर",
+        "name:kn": "ಬ್ಯಂದೂರ್ ಮೂಕಾಂಬಿಕ ರಸ್ತೆ",
+        "public_transport": "platform",
+        "train": "yes"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1561710099,
+      "center": {
+        "lat": 13.9663039,
+        "lon": 74.5331099
+      },
+      "tags": {
+        "building": "yes",
+        "height": "14",
+        "man_made": "lighthouse",
+        "name": "Bhatkal Lighthouse",
+        "name:en": "Bhatkal Lighthouse",
+        "operator": "DGLL Mumbai",
+        "start_date": "1959-04-15",
+        "wikidata": "Q141542539"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 337228,
+      "center": {
+        "lat": 15.6554,
+        "lon": 74.0113051
+      },
+      "tags": {
+        "name": "Konkan Railway",
+        "name:kn": "ಕೊಂಕಣ ರೈಲ್ವೆ",
+        "network": "IN-rails",
+        "operator": "Ministry of Railways",
+        "ref": "KR",
+        "route": "railway",
+        "type": "route",
+        "wikidata": "Q1706472",
+        "wikipedia": "en:Konkan Railway"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 2019939,
+      "center": {
+        "lat": 15.035604,
+        "lon": 76.3209834
+      },
+      "tags": {
+        "ISO3166-2": "IN-KA",
+        "admin_level": "4",
+        "boundary": "administrative",
+        "is_in:country_code": "IN",
+        "name": "Karnataka",
+        "name:br": "Karnataka",
+        "name:cs": "Karnátaka",
+        "name:en": "Karnataka",
+        "name:fr": "Karnataka",
+        "name:he": "קרנטקה",
+        "name:hi": "कर्नाटक",
+        "name:ja": "カルナータカ州",
+        "name:kn": "ಕರ್ನಾಟಕ",
+        "name:ko": "카르나타카",
+        "name:ku": "Karnataka",
+        "name:ml": "കർണാടക",
+        "name:mr": "कर्नाटक",
+        "name:pa": "ਕਰਨਾਟਕ",
+        "name:ru": "Карнатака",
+        "name:ta": "கருநாடகம்",
+        "name:te": "కర్ణాటక",
+        "name:uk": "Карнатака",
+        "name:zh": "卡纳塔克邦",
+        "ref": "KA",
+        "ref:LGD:state": "29",
+        "type": "boundary",
+        "wikidata": "Q1185",
+        "wikipedia": "en:Karnataka"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 2020529,
+      "center": {
+        "lat": 13.5267842,
+        "lon": 74.8942395
+      },
+      "tags": {
+        "admin_level": "5",
+        "boundary": "administrative",
+        "name": "Udupi",
+        "name:kn": "ಉಡುಪಿ ಜಿಲ್ಲೆ",
+        "official_name": "Udupi District",
+        "ref:LGD:district": "549",
+        "type": "boundary",
+        "wikidata": "Q1483337",
+        "wikipedia": "en:Udupi district"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 2020650,
+      "center": {
+        "lat": 14.7253875,
+        "lon": 74.5786557
+      },
+      "tags": {
+        "admin_level": "5",
+        "boundary": "administrative",
+        "name": "Uttara Kannada",
+        "name:kn": "ಉತ್ತರ ಕನ್ನಡ",
+        "official_name": "Uttara Kannada District",
+        "ref:LGD:district": "550",
+        "type": "boundary",
+        "wikidata": "Q579205",
+        "wikipedia": "en:Uttara Kannada"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 2750727,
+      "center": {
+        "lat": 13.0274796,
+        "lon": 75.2672755
+      },
+      "tags": {
+        "distance": "364",
+        "name": "Karnataka State Highway 27",
+        "name:kn": "ರಾಜ್ಯ ಹೆದ್ದಾರಿ ೨೭",
+        "network": "IN:SH:KA",
+        "ref": "27",
+        "route": "road",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 3796337,
+      "center": {
+        "lat": 14.1999975,
+        "lon": 74.8048257
+      },
+      "tags": {
+        "name": "Karnataka State Highway 50",
+        "name:kn": "ರಾಜ್ಯ ಹೆದ್ದಾರಿ ೫೦",
+        "network": "IN:SH:KA",
+        "ref": "50",
+        "route": "road",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 4176384,
+      "center": {
+        "lat": 14.04415,
+        "lon": 74.5785188
+      },
+      "tags": {
+        "admin_level": "6",
+        "boundary": "administrative",
+        "name": "Bhatkal taluk",
+        "name:kn": "ಭಟ್ಕಳ ತಾಲೂಕು ಆಸ್ಪತ್ರೆ",
+        "ref:LGD:subdistrict": "5488",
+        "type": "boundary",
+        "wikidata": "Q25566713",
+        "wikipedia": "sv:Bhatkal Taluk"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 6027997,
+      "center": {
+        "lat": 13.9134274,
+        "lon": 74.6114479
+      },
+      "tags": {
+        "name": "Kumbarahole",
+        "name:kn": "ಕುಂಬಾರಹೊಳೆ",
+        "type": "waterway",
+        "waterway": "river"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 6027999,
+      "center": {
+        "lat": 13.9462178,
+        "lon": 74.6363731
+      },
+      "tags": {
+        "name": "Sankadagundi",
+        "name:kn": "ಸಂಕದಗುಂಡಿ",
+        "type": "waterway",
+        "waterway": "river"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 9190859,
+      "center": {
+        "lat": 13.9973081,
+        "lon": 74.5530122
+      },
+      "tags": {
+        "addr:district": "Uttara Kannada",
+        "addr:full": "Near Anand Ashram Convent, Bhatkal, Sunday Market Road",
+        "addr:postcode": "581320",
+        "addr:state": "Karnataka",
+        "amenity": "hospital",
+        "description": "Sub-District Hospital",
+        "is_in": "Bhatkal",
+        "name": "Taluka Hospital, Bhatkal",
+        "name:kn": "ಸರ್ಕಾರಿ ಆಸ್ಪತ್ರೆ",
+        "source": "OpenGovernmentData",
+        "type": "multipolygon"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 9193504,
+      "center": {
+        "lat": 13.8674765,
+        "lon": 74.6128056
+      },
+      "tags": {
+        "amenity": "school",
+        "name": "Government Higher Primary School, Kotebagilu, Paduvari",
+        "name:kn": "ಸರ್ಕಾರಿ ಹಿರಿಯ ಪ್ರಾಥಮಿಕ ಶಾಲೆ",
+        "type": "multipolygon"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 9328390,
+      "center": {
+        "lat": 7.0249083,
+        "lon": 76.1439242
+      },
+      "tags": {
+        "alt_name:en": "Lakshadweep Sea",
+        "alt_name:eo": "Lakŝadiva Maro",
+        "alt_name:fa": "دریای لاکشادویپ",
+        "boundary": "place",
+        "gns:dsg": "SEA",
+        "gns:uni": "-2149841",
+        "name": "Laccadive Sea",
+        "name:ar": "بحر لكديف",
+        "name:az-Arab": "لاکادیو دنیزی",
+        "name:azb": "لاکادیو دنیزی",
+        "name:be": "Лакадыўскае мора",
+        "name:bg": "Лакадивско море",
+        "name:ca": "Mar de les Lacadives",
+        "name:cs": "Lakadivské moře",
+        "name:de": "Lakkadivensee",
+        "name:en": "Laccadive Sea",
+        "name:eo": "Lakediva Maro",
+        "name:es": "Mar de Laquedivas",
+        "name:eu": "Lakadiveetako itsasoa",
+        "name:fa": "دریای لاکادیو",
+        "name:fi": "Lakkadiivienmeri",
+        "name:fr": "Mer des Laquedives",
+        "name:hr": "Lakadivsko more",
+        "name:hu": "Laccadive-tenger",
+        "name:hy": "Լաքադիվա ծով",
+        "name:ia": "Mar del Laccadivas",
+        "name:kk": "Лаккадив теңізі",
+        "name:kk-Arab": "لاككادىيۆ تەڭىزى",
+        "name:kn": "ಲಕ್ಷದ್ವೀಪ ಸಾಗರ",
+        "name:ko": "래카다이브 해",
+        "name:ks": "بحیرہ لاکادیو",
+        "name:lt": "Lakadyvų jūra",
+        "name:mk": "Лакадивско Море",
+        "name:ml": "ലക്ഷദ്വീപ കടല്",
+        "name:nl": "Laccadivenzee",
+        "name:no": "Lakkadivhavet",
+        "name:pa": "ਲਕਸ਼ਦੀਪ ਸਮੁੰਦਰ",
+        "name:pl": "Morze Lakkadiwskie",
+        "name:pt": "Mar das Laquedivas",
+        "name:ru": "Лаккадивское море",
+        "name:sk": "Lakadivské more",
+        "name:sr": "Лакадивско море",
+        "name:ta": "இலட்சத்தீவுக் கடல்",
+        "name:uk": "Лаккадівське море",
+        "name:ur": "بحیرہ لاکادیو",
+        "name:zh": "拉克代夫海",
+        "place": "sea",
+        "source": "GNS",
+        "type": "boundary",
+        "wikidata": "Q544914",
+        "wikipedia": "pa:ਲਕਸ਼ਦੀਪ ਸਮੁੰਦਰ",
+        "wikipedia:ta": "இலட்சத்தீவுக் கடல்",
+        "wikipedia:ur": "بحیرہ لاکادیو"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 11319035,
+      "center": {
+        "lat": 18.5390485,
+        "lon": 75.2009817
+      },
+      "tags": {
+        "check_date": "2024-08-27",
+        "duration": "45:50",
+        "from": "Thiruvananthapuram Central",
+        "name": "Rajdhani Express 12431: Thiruvananthapuram Central → Hazrat Nizamuddin",
+        "network": "Rajdhani Express",
+        "network:wikidata": "Q379605",
+        "operator": "Northern Railway",
+        "passenger": "main",
+        "public_transport:version": "2",
+        "ref": "12431",
+        "route": "train",
+        "sleeping_car": "yes",
+        "to": "Hazrat Nizamuddin",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 11319036,
+      "center": {
+        "lat": 18.5391068,
+        "lon": 75.2010381
+      },
+      "tags": {
+        "check_date": "2024-08-27",
+        "duration": "43:34",
+        "from": "Hazrat Nizamuddin",
+        "name": "Rajdhani Express 12432: Hazrat Nizamuddin → Thiruvananthapuram Central",
+        "network": "Rajdhani Express",
+        "network:wikidata": "Q379605",
+        "operator": "Northern Railway",
+        "passenger": "national",
+        "public_transport:version": "2",
+        "ref": "12432",
+        "route": "train",
+        "sleeping_car": "yes",
+        "to": "Thiruvananthapuram Central",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 14934531,
+      "center": {
+        "lat": 13.8390773,
+        "lon": 74.7685328
+      },
+      "tags": {
+        "admin_level": "6",
+        "boundary": "administrative",
+        "name": "Bainduru taluku",
+        "name:kn": "ಬೈಂದೂರು ತಾಲೂಕು",
+        "ref:LGD:subdistrict": "7066",
+        "type": "boundary",
+        "wikidata": "Q123257446"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 14994344,
+      "center": {
+        "lat": 15.6577037,
+        "lon": 74.0215443
+      },
+      "tags": {
+        "multipolygon": "IR zones",
+        "name": "Konkan Railway",
+        "name:kn": "ಕೊಂಕಣ ರೈಲ್ವೆ",
+        "name:short": "KR",
+        "type": "multipolygon"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 16088083,
+      "center": {
+        "lat": 13.997095,
+        "lon": 79.410097
+      },
+      "tags": {
+        "boundary": "administrative_cooperation",
+        "name": "Southern Zonal Council",
+        "type": "boundary"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 21037481,
+      "center": {
+        "lat": 16.0206307,
+        "lon": 73.8824782
+      },
+      "tags": {
+        "from": "Lokmanya Tilak Terminus",
+        "name": "Train 12619 Matsyagandha Superfast Express",
+        "public_transport:version": "2",
+        "ref": "12619",
+        "route": "train",
+        "to": "Mangaluru Central",
+        "type": "route"
+      }
+    },
+    {
+      "type": "relation",
+      "id": 21099191,
+      "center": {
+        "lat": 16.1249694,
+        "lon": 73.8617182
+      },
+      "tags": {
+        "air_conditioning": "yes",
+        "from": "Mangaluru Junction",
+        "name": "Train 19058 Mangaluru Junction Surat Express",
+        "operator": "Western Railways",
+        "passenger": "national",
+        "public_transport:version": "2",
+        "ref": "19058",
+        "route": "train",
+        "to": "Surat",
+        "type": "route"
+      }
+    }
+  ]
+}

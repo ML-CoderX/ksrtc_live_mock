@@ -1,0 +1,14 @@
+{
+  "selections": {
+    "bhatkal-ksrtc": "C01",
+    "purvarga": "C02",
+    "shiroor": "C11",
+    "yedthere": "C13",
+    "byndoor": "C18",
+    "uppunda": "C19",
+    "maravanthe": "C21",
+    "trasi": "C23",
+    "kundapur-ksrtc": "C24"
+  },
+  "note": "User-selected final candidate list; provisional OSM coordinates."
+}

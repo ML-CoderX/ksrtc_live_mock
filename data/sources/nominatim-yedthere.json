@@ -1,0 +1,26 @@
+{
+  "fetchedAt": "2026-11-05T12:39:20.441Z",
+  "sourceUrl": "https://nominatim.openstreetmap.org/search?q=Yedthere+Byndoor&format=json&countrycodes=in&limit=8&viewbox=74.50%2C14.03%2C74.75%2C13.58&bounded=1&namedetails=1",
+  "results": [
+    {
+      "place_id": 252315113,
+      "licence": "Data © OpenStreetMap contributors, ODbL 1.0. http://osm.org/copyright",
+      "osm_type": "node",
+      "osm_id": 2790766757,
+      "lat": "13.8516740",
+      "lon": "74.6299987",
+      "class": "amenity",
+      "type": "school",
+      "place_rank": 30,
+      "importance": 0.00003929732204161162,
+      "addresstype": "amenity",
+      "name": "Government Higher Primary School Yedthere, Byndoor",
+      "display_name": "Government Higher Primary School Yedthere, Byndoor, NH66, Yojana Nagara, Bainduru, Bainduru taluku, Udupi, Karnataka, 576214, India",
+      "namedetails": {
+        "name": "Government Higher Primary School Yedthere, Byndoor",
+        "name:kn": "ಸರ್ಕಾರಿ ಹಿರಿಯ ಪ್ರಾಥಮಿಕ ಶಾಲೆ"
+      },
+      "boundingbox": ["13.8516240", "13.8517240", "74.6299487", "74.6300487"]
+    }
+  ]
+}

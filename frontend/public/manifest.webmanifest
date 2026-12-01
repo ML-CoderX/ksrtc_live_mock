@@ -1,0 +1,7 @@
+{
+  "id": "/",
+  "name": "Karavali Bus Tracker",
+  "short_name": "Karavali",
+  "start_url": "/#/user",
+  "display": "standalone"
+}
