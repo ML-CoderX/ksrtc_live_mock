@@ -1,0 +1,161 @@
+.review-page {
+  padding: 30px 28px;
+  max-width: 1500px;
+  margin: auto;
+}
+.review-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+.review-header a {
+  font-size: 12px;
+}
+.review-header h1 {
+  margin-top: 18px;
+  font-size: 26px;
+}
+.review-header p {
+  color: var(--muted);
+  margin-top: 8px;
+  line-height: 1.6;
+}
+.review-instructions {
+  line-height: 1.7;
+  padding: 18px 0;
+  max-width: 960px;
+}
+/* Full width = 300px stop list + 12px gutter + remaining map/details column. */
+.review-grid {
+  display: grid;
+  grid-template-columns: 300px minmax(0, 1fr);
+  gap: 12px;
+  align-items: start;
+}
+.review-stop-list {
+  display: flex;
+  flex-direction: column;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 6px;
+}
+.review-stop-list button {
+  display: flex;
+  align-items: start;
+  text-align: left;
+  gap: 14px;
+  padding: 12px;
+  border: 0;
+  border-radius: 4px;
+  background: var(--transparent);
+  line-height: 1.5;
+}
+.review-stop-list button[aria-pressed='true'] {
+  background: var(--line);
+}
+.review-stop-list button > span:first-child {
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+  padding-top: 1px;
+}
+.review-stop-list small {
+  display: block;
+  font-size: 11px;
+  color: var(--muted);
+  margin-top: 2px;
+}
+.review-detail {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  overflow: hidden;
+  min-width: 0;
+}
+.review-stop-title {
+  padding: 20px;
+}
+.review-stop-title h2 {
+  font-size: 18px;
+}
+.review-stop-title p {
+  font-size: 13px;
+  line-height: 1.7;
+  color: var(--muted);
+  margin-top: 10px;
+}
+.review-map {
+  height: 420px;
+  background: var(--line);
+}
+.review-pin span {
+  background: var(--route);
+  border: 2px solid var(--white);
+  color: var(--white);
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 30px;
+  border-radius: 5px;
+  font:
+    500 11px 'Geist',
+    sans-serif;
+}
+.candidate-list {
+  padding: 0 20px;
+}
+.candidate-list article {
+  padding: 18px 0;
+  border-bottom: 1px solid var(--border);
+}
+.candidate-list article:last-child {
+  border: 0;
+}
+.candidate-list strong {
+  font-size: 12px;
+  color: var(--route);
+}
+.candidate-list h3 {
+  font-size: 14px;
+  margin: 5px 0;
+}
+.candidate-list small {
+  font-size: 11px;
+  color: var(--muted);
+}
+.candidate-list p {
+  font-size: 12px;
+  margin: 10px 0;
+  font-variant-numeric: tabular-nums;
+}
+.candidate-list a {
+  font-size: 12px;
+}
+.review-footer {
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.7;
+  margin-top: 20px;
+}
+@media (max-width: 800px) {
+  .review-page {
+    padding: 24px 16px;
+  }
+  .review-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .review-stop-list {
+    max-height: 220px;
+    overflow-y: auto;
+  }
+  .review-map {
+    height: 360px;
+  }
+  .review-header .demo-label {
+    display: none;
+  }
+  .review-header h1 {
+    font-size: 24px;
+  }
+}
